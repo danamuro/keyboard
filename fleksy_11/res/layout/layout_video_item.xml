@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@id/image" android:padding="2.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" />
+    <TextView android:textSize="@dimen/duration_text_size" android:textColor="@android:color/white" android:layout_gravity="bottom" android:id="@id/duration" android:background="@drawable/duration_round_background" android:padding="@dimen/duration_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/duration_margin" />
+</FrameLayout>

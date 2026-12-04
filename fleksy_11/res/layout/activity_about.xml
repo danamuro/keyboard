@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/host_activity_background_color" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_small" android:layout_marginBottom="@dimen/spacing_small">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/aboutActivityCloseButton" android:padding="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="@color/host_activity_secondary_color" app:srcCompat="@drawable/ic_icon_close_thin" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/about_activity_title_text_size" android:textColor="@color/host_activity_secondary_color" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/about_activity_title" android:fontFamily="@font/gilroy_medium" android:layout_marginStart="@dimen/spacing_x_large" />
+    </LinearLayout>
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/font_xx_large" android:textStyle="bold" android:textColor="@color/host_activity_secondary_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:text="@string/about_activity_local_languages" android:fontFamily="@font/gilroy_semibold" android:layout_marginStart="@dimen/about_activity_languages_margin_start" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/aboutLocalLanguages" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/font_xx_large" android:textStyle="bold" android:textColor="@color/host_activity_secondary_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_xx_large" android:text="@string/about_activity_remote_languages" android:fontFamily="@font/gilroy_semibold" android:layout_marginStart="@dimen/about_activity_languages_margin_start" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/aboutRemoteLanguages" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+            <androidx.appcompat.widget.AppCompatButton android:layout_gravity="center" android:id="@id/licensesButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_x_large" android:text="@string/about_activity_license_button" style="@style/FleksyPinkButton" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/aboutActivityFirebaseId" android:padding="@dimen/spacing_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textIsSelectable="true" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

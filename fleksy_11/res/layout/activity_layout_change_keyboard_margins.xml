@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/flwhite_true" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@color/flwhite_true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.google.android.material.appbar.AppBarLayout android:id="@id/appbar" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:layout_width="match_parent" android:layout_height="?actionBarSize" />
+        </com.google.android.material.appbar.AppBarLayout>
+        <TextView android:textAppearance="@style/TextAppearance.AppCompat.Caption" android:id="@id/explanation" android:padding="@dimen/settings_screen_padding" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <ScrollView android:id="@id/frame_container" android:background="@color/flwhite_true" android:padding="@dimen/settings_screen_padding" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:background="@color/flwhite_true" android:layout_width="match_parent" android:layout_height="match_parent">
+                <TextView android:textAppearance="@style/TextAppearance.AppCompat.Menu" android:id="@id/sideSettingsTitle" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <View android:layout_width="match_parent" android:layout_height="@dimen/settings_screen_title_content_spacing" />
+                <RadioGroup android:id="@id/sideSettingsGroup" android:paddingLeft="@dimen/settings_padding" android:paddingRight="@dimen/settings_padding" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <View android:layout_width="match_parent" android:layout_height="@dimen/settings_screen_intersection_spacing" />
+                <TextView android:textAppearance="@style/TextAppearance.AppCompat.Menu" android:id="@id/chinSettingsTitle" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <View android:layout_width="match_parent" android:layout_height="@dimen/settings_screen_title_content_spacing" />
+                <RadioGroup android:id="@id/chinSettingsGroup" android:paddingLeft="@dimen/settings_padding" android:paddingRight="@dimen/settings_padding" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</RelativeLayout>

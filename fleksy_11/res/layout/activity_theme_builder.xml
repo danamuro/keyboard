@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/themeBuilderContainer" android:background="@color/host_activity_background_color" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/themeBuilderBackButton" android:padding="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="?homeAsUpIndicator" app:tint="@color/host_activity_secondary_color" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/achievement_activity_title_text_size" android:textColor="@color/host_activity_secondary_color" android:id="@id/themeBuilderTitle" android:paddingTop="@dimen/spacing_large" android:paddingBottom="@dimen/spacing_large" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/themeBuilder" android:fontFamily="@font/gilroy_medium" android:layout_marginStart="@dimen/spacing_xx_large" />
+        </LinearLayout>
+        <com.google.android.material.tabs.TabLayout android:id="@id/themeBuilderTabLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/spacing_normal" android:layout_marginEnd="@dimen/spacing_normal" app:tabIndicatorColor="@color/host_activity_primary_color" app:tabIndicatorHeight="@dimen/theme_builder_tab_indicator_height" app:tabPaddingEnd="0.0dp" app:tabPaddingStart="0.0dp" app:tabSelectedTextColor="@color/host_activity_primary_color" app:tabTextAppearance="@style/CustomTabText" app:tabTextColor="@color/host_activity_secondary_color" />
+        <com.syntellia.fleksy.ui.views.pagers.FLViewPager android:id="@id/themeBuilderViewPager" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+        <androidx.emoji.widget.EmojiAppCompatEditText android:textColorHint="@color/darkgray" android:id="@id/hostActivityEditText" android:background="@color/host_activity_background_color" android:padding="@dimen/spacing_small" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/host_activity_field_hint" android:maxLines="1" android:inputType="textCapSentences">
+            <requestFocus />
+        </androidx.emoji.widget.EmojiAppCompatEditText>
+    </LinearLayout>
+</FrameLayout>

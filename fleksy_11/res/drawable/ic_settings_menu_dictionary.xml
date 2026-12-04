@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$ic_settings_menu_dictionary__0" android:pathData="M31.8065,1.2982L14.676,13.4006L45.5383,13.4001C47.1145,16.5967 48,20.1949 48,24C48,37.2548 37.2548,48 24,48C19.7178,48 15.6976,46.8785 12.217,44.9132L12.2173,13.4139L29.4481,0.6211C30.2504,0.8073 31.0373,1.0337 31.8065,1.2982ZM24,-0L24.3969,0.0032C25.6102,0.0229 26.8017,0.1326 27.9649,0.326L10.414,13.356L10.3377,13.356L10.3372,43.734C4.0905,39.401 0,32.1782 0,24C0,10.7452 10.7452,-0 24,-0ZM42.2905,28.3927L19.7356,28.3927L19.7356,30.2723L42.2905,30.2723L42.2905,28.3927ZM42.2905,20.8744L19.7356,20.8744L19.7356,26.5131L42.2905,26.5131L42.2905,20.8744Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+</vector>

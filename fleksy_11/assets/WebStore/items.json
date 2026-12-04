@@ -1,0 +1,85 @@
+{
+	"bundle0000": {
+		"name": "Spring",
+		"theme_keys": [
+			"Forrest Green",
+			"Key Lime",
+			"Sun Kiss",
+			"Gold Member"
+		],
+		"design": {
+			"background": "#bfdc9c",
+			"bundle_name_color": "#404040",
+			"byline": {
+				"text": "Unlock 3 Spring Themes",
+				"text_color": "#404040"
+			},
+			"discount": {
+				"text": "-50%",
+				"text_color": "#FFFFFF",
+				"background": "#d81b60"
+			}
+		}
+	},
+	"bundle0001": {
+		"name": "Mixed",
+		"theme_keys": [
+			"Darkside",
+			"Spiderman",
+			"Deep Blue"
+		],
+		"design": {
+			"background": "#bcdef1",
+			"bundle_name_color": "#404040",
+			"byline": {
+				"text": "Unlock 3 Mixed Themes",
+				"text_color": "#404040"
+			},
+			"discount": {
+				"text": "NEW!",
+				"text_color": "#FFFFFF",
+				"background": "#0096ff"
+			}
+		}
+	},
+	"bundle0002": {
+		"name": "Frozen",
+		"theme_keys": [
+			"Frozen",
+			"Frozen 2"
+		],
+		"design": {
+			"background": "#3bb9e1",
+			"bundle_name_color": "#404040",
+			"byline": {
+				"text": "Unlock 2 Frozen Themes",
+				"text_color": "#404040"
+			},
+			"discount": {
+				"text": "NEW!",
+				"text_color": "#FFFFFF",
+				"background": "#e74c3c"
+			}
+		}
+	},
+	"bundle0003": {
+		"name": "Mixed Branded",
+		"theme_keys": [
+			"Frozen",
+			"Spiderman"
+		],
+		"design": {
+			"background": "#78909c",
+			"bundle_name_color": "#404040",
+			"byline": {
+				"text": "Unlock 2 Branded Themes",
+				"text_color": "#404040"
+			},
+			"discount": {
+				"text": "NEW!",
+				"text_color": "#FFFFFF",
+				"background": "#e74c3c"
+			}
+		}
+	}
+}

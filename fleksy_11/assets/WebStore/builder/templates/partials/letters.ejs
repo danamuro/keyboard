@@ -1,0 +1,49 @@
+<li class="dragend-page">
+	<div class="controls">
+		<div class="control control-picker" data-action="keyColor">
+			<p class="control-name">Key Color</p>
+
+			<span class="control-color" style="background-color: <%= tinycolor(theme.colors.letters).toRgbString() %>"></span>
+		</div>
+
+		<div class="control control-picker" data-action="outlineColor">
+			<p class="control-name">Key Outline</p>
+
+			<span class="control-color" style="background-color: <%= tinycolor(theme.colors.outline).toRgbString() %>"></span>
+		</div>
+
+		<div class="control control-dropdown" data-action="tileIcon">
+			<p class="control-name">Key Pop Icon</p>
+
+			<span class="control-color control-icon" style="background-color: rgba(255,255,255, 0)"><%= theme.icons.tile %></span>
+
+			<div class="dropdown-select">
+				<div class="pop-icons">
+					<% for (var i=0; i < icons.length; i++) {%>
+					   <span class="<%= icons[i] === theme.icons.tile ? 'active' : '' %>"><%= icons[i] %></span>
+					<% } %>
+				</div>
+
+				<a href="#" class="dropdown-select-close">&times;</a>
+			</div>
+		</div>
+
+		<div class="control control-picker" data-action="tileColor">
+			<p class="control-name">Key Pop Background</p>
+
+			<span class="control-color" style="background-color: <%= tinycolor(theme.colors.tile).toRgbString() %>"></span>
+		</div>
+
+		<div class="control control-picker" data-action="candyFocusColor">
+			<p class="control-name">Autocorrected Word</p>
+
+			<span class="control-color" style="background-color: <%= tinycolor(theme.colors.candyfocus).toRgbString() %>"></span>
+		</div>
+
+		<div class="control control-picker" data-action="candyColor">
+			<p class="control-name">Suggestion Words</p>
+
+			<span class="control-color" style="background-color: <%= tinycolor(theme.colors.candy).toRgbString() %>"></span>
+		</div>
+	</div>
+</li>

@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="31" android:compileSdkVersionCodename="12" coreApp="true" package="com.syntellia.fleksy.keyboard" platformBuildVersionCode="31" platformBuildVersionName="12">
+    <permission android:name="com.syntellia.fleksy.keyboard.permission.C2D_MESSAGE" android:protectionLevel="signature"/>
+    <uses-feature android:name="android.hardware.telephony" android:required="false"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.READ_PROFILE"/>
+    <uses-permission android:name="com.android.vending.CHECK_LICENSE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.READ_USER_DICTIONARY"/>
+    <uses-permission android:name="com.android.vending.BILLING"/>
+    <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.USE_CREDENTIALS"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <queries>
+        <intent>
+            <action android:name="android.speech.RecognitionService"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="https"/>
+        </intent>
+    </queries>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:clipChildren="false" android:clipToPadding="false" android:icon="@mipmap/fleksy_icon" android:label="@string/app_name" android:largeHeap="true" android:name="com.syntellia.fleksy.FleksyApplication" android:restoreAnyVersion="true">
+        <meta-data android:name="com.google.android.backup.api_key" android:value="AEdPqrEAAAAIhbOB9OIokaJdot8rZD27A2IjcpWLMWCj-AJPqA"/>
+        <activity android:configChanges="orientation" android:label="@string/app_name" android:launchMode="singleTop" android:name="com.syntellia.fleksy.launcher.LauncherActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Settings" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="com.theartofdev.edmodo.cropper.CropImageActivity" android:theme="@style/Base.Theme.AppCompat"/>
+        <activity android:configChanges="orientation" android:label="@string/app_name" android:launchMode="singleTop" android:name="com.syntellia.fleksy.launcher.PrivacyActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Settings" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.syntellia.fleksy.deeplinks.DeeplinkActivity" android:theme="@style/HostAppTheme">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="flk.app.link" android:scheme="https"/>
+                <data android:host="fleksy.io" android:pathPrefix="/Bz7Cb" android:scheme="https"/>
+                <data android:host="fleksy.io" android:pathPrefix="/aA7Cb" android:scheme="https"/>
+                <data android:host="fleksy.io" android:pathPrefix="/earnCoinShare" android:scheme="https"/>
+                <data android:host="fleksy.io" android:pathPrefix="/earnCoin" android:scheme="https"/>
+                <data android:host="fleksy.io" android:pathPrefix="/privacyLink" android:scheme="https"/>
+                <data android:host="fleksy.io" android:pathPrefix="/mainPage" android:scheme="https"/>
+                <data android:host="fleksy.io" android:pathPrefix="/mainPageMenu" android:scheme="https"/>
+                <data android:host="fleksy.io" android:pathPrefix="/mainPageExtensions" android:scheme="https"/>
+                <data android:host="fleksy.io" android:pathPrefix="/mainPageThemes" android:scheme="https"/>
+                <data android:host="fleksy.io" android:pathPrefix="/mainPageOpenKeyboard" android:scheme="https"/>
+                <data android:host="fleksy.io" android:pathPrefix="/login" android:scheme="https"/>
+                <data android:host="fleksy.io" android:pathPrefix="/dictionary" android:scheme="https"/>
+                <data android:host="fleksy.io" android:pathPrefix="/settings" android:scheme="https"/>
+                <data android:host="fleksy.io" android:pathPrefix="/openFleksyApp" android:scheme="https"/>
+                <data android:host="fleksy.io" android:pathPrefix="/openSettingsCategory" android:scheme="https"/>
+                <data android:host="fleksy.io" android:pathPrefix="/openUrl" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/aboutYourPrivacy" android:name="com.syntellia.fleksy.settings.activities.PrivacySettingsActivity" android:parentActivityName="com.syntellia.fleksy.hostpage.hostactivity.HostActivity" android:theme="@style/Theme.Settings" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:label="@string/privacy_consent" android:name="com.syntellia.fleksy.privacy.PrivacyConsentActivity" android:parentActivityName="com.syntellia.fleksy.hostpage.hostactivity.HostActivity" android:theme="@style/Theme.Settings" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:label="@string/settings_title_cloud_sync" android:name="com.syntellia.fleksy.settings.activities.CloudActivity" android:theme="@style/Theme.Settings" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:label="@string/coins_purchase_label" android:name="com.syntellia.fleksy.coins.CoinsPurchaseActivity" android:parentActivityName="com.syntellia.fleksy.hostpage.hostactivity.HostActivity" android:theme="@style/Theme.Settings" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:name="com.syntellia.fleksy.about.AboutActivity" android:theme="@style/HostAppTheme" android:windowSoftInputMode="stateHidden"/>
+        <activity android:name="com.google.android.gms.oss.licenses.OssLicensesActivity" android:theme="@style/LicenseActivityStyle" android:windowSoftInputMode="stateHidden"/>
+        <activity android:label="@string/oss_license_title" android:name="com.google.android.gms.oss.licenses.OssLicensesMenuActivity" android:theme="@style/LicenseActivityStyle" android:windowSoftInputMode="stateHidden"/>
+        <activity android:label="@string/shortcuts" android:name="com.syntellia.fleksy.settings.activities.ShortcutsActivity" android:parentActivityName="com.syntellia.fleksy.hostpage.hostactivity.HostActivity" android:theme="@style/Theme.Settings" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:label="@string/hotkeys" android:name="com.syntellia.fleksy.settings.activities.HotKeysActivity" android:parentActivityName="com.syntellia.fleksy.hostpage.hostactivity.HostActivity" android:theme="@style/Theme.Settings" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:name="com.syntellia.fleksy.appstore.FleksyAppStoreActivity" android:theme="@style/HostAppTheme" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:label="@string/hotkey" android:name="com.syntellia.fleksy.settings.activities.HotKeyEditActivity" android:parentActivityName="com.syntellia.fleksy.settings.activities.HotKeysActivity" android:theme="@style/Theme.Settings" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:name="com.syntellia.fleksy.achievements.AchievementsActivity" android:theme="@style/HostAppTheme" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:name="com.syntellia.fleksy.dictionary.DictionaryActivity" android:theme="@style/HostAppTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="com.syntellia.fleksy.themebuilder.ThemeBuilderActivity" android:theme="@style/HostAppTheme" android:windowSoftInputMode="stateAlwaysVisible|adjustResize"/>
+        <activity android:launchMode="singleTop" android:name="com.syntellia.fleksy.onboarding.page.OnboardingActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Onboarding"/>
+        <activity android:name="com.syntellia.fleksy.onboarding.page.WelcomeActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Onboarding" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.syntellia.fleksy.hostpage.hostactivity.HostActivity" android:screenOrientation="portrait" android:theme="@style/HostAppTheme" android:windowSoftInputMode="stateVisible|adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="open" android:scheme="fleksy"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="true" android:finishOnTaskLaunch="true" android:name="com.syntellia.fleksy.permissions.RequestPermissionsActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen">
+            <intent-filter>
+                <action android:name="com.syntellia.fleksy.permissions.RequestPermissionsActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:name="com.syntellia.fleksy.utils.notifications.ShareIntentChooser" android:noHistory="true" android:taskAffinity="@string/custom_share_affinity" android:theme="@android:style/Theme.Holo.Light.Dialog"/>
+        <activity android:name="com.syntellia.fleksy.testing.KeyboardTestingActivity"/>
+        <activity android:name="com.soundcloud.android.crop.CropImageActivity"/>
+        <meta-data android:name="com.google.android.gms.wallet.api.enabled" android:value="true"/>
+        <meta-data android:name="io.branch.sdk.BranchKey" android:value="@string/branch_key"/>
+        <meta-data android:name="io.branch.sdk.BranchKey.test" android:value="@string/branch_key_test"/>
+        <meta-data android:name="io.branch.sdk.TestMode" android:value="false"/>
+        <meta-data android:name="com.facebook.sdk.ApplicationId" android:value="@string/facebook_app_id"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <meta-data android:name="com.google.android.maps.v2.API_KEY" android:value="@string/google_maps_api_key"/>
+        <meta-data android:name="com.crashlytics.ApiKey" android:value="fe9da98f44769da4b1c980bd04991fc83641b26f"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@drawable/fleksy_logo"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_color" android:resource="@color/highlight_blue"/>
+        <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="@string/key_app_appmob"/>
+        <provider android:authorities="com.syntellia.fleksy.keyboard" android:exported="true" android:grantUriPermissions="true" android:name="com.syntellia.fleksy.utils.notifications.ShareContentProvider"/>
+        <provider android:authorities="com.syntellia.fleksy.keyboard.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+        </provider>
+        <receiver android:exported="true" android:name="com.syntellia.fleksy.utils.receivers.GcmBroadcastReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+                <action android:name="com.google.android.c2dm.intent.REGISTRATION"/>
+                <category android:name="com.syntellia.fleksy.keyboard"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.syntellia.fleksy.keyboard.Fleksy" android:permission="android.permission.BIND_INPUT_METHOD">
+            <intent-filter>
+                <action android:name="android.view.InputMethod"/>
+            </intent-filter>
+            <meta-data android:name="android.view.im" android:resource="@xml/method"/>
+        </service>
+        <service android:exported="false" android:name="com.syntellia.fleksy.notifications.FleksyFirebaseMessagingService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="true" android:icon="@mipmap/fleksy_icon" android:label="@string/app_name" android:name="com.syntellia.fleksy.personalization.PersonalizationService"/>
+        <service android:enabled="true" android:name="com.amazonaws.mobileconnectors.s3.transferutility.TransferService"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.unsplash.pickerandroid.photopicker.presentation.UnsplashPickerActivity" android:theme="@style/AppTheme.NoActionBar"/>
+        <activity android:name="com.unsplash.pickerandroid.photopicker.presentation.PhotoShowActivity" android:theme="@style/AppTheme.NoActionBar.Transparent"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.inappmessaging.display.FirebaseInAppMessagingDisplayRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.inappmessaging.FirebaseInAppMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <activity android:excludeFromRecents="true" android:name="com.intentfilter.androidpermissions.PermissionsActivity" android:theme="@style/AppTheme.Transparent"/>
+        <provider android:authorities="com.syntellia.fleksy.keyboard.com.squareup.picasso" android:exported="false" android:name="com.squareup.picasso.PicassoProvider"/>
+        <service android:directBootAware="false" android:exported="@bool/enable_gcm_scheduler_default" android:name="androidx.work.impl.background.gcm.WorkManagerGcmService" android:permission="com.google.android.gms.permission.BIND_NETWORK_TASK_SERVICE">
+            <intent-filter>
+                <action android:name="com.google.android.gms.gcm.ACTION_TASK_READY"/>
+            </intent-filter>
+        </service>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <provider android:authorities="com.syntellia.fleksy.keyboard.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <provider android:authorities="com.syntellia.fleksy.keyboard.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <provider android:authorities="com.syntellia.fleksy.keyboard.lifecycle-process" android:exported="false" android:multiprocess="true" android:name="androidx.lifecycle.ProcessLifecycleOwnerInitializer"/>
+        <activity android:enabled="false" android:exported="false" android:launchMode="singleInstance" android:name="com.google.android.play.core.missingsplits.PlayCoreMissingSplitsActivity" android:process=":playcore_missing_splits_activity" android:stateNotNeeded="true"/>
+        <activity android:enabled="false" android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <service android:enabled="false" android:exported="true" android:name="com.google.android.play.core.assetpacks.AssetPackExtractionService"/>
+        <meta-data android:name="com.google.android.play.billingclient.version" android:value="5.0.0"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+    </application>
+</manifest>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="efficient">
+        <item quantity="other">&lt;b>-&lt;/> a rendu vos saisies &lt;b>%1$s&lt;/b> plus efficaces</item>
+    </plurals>
+    <plurals name="in_days">
+        <item quantity="other">"&lt;br/>En l'espace de &lt;b>%1$s&lt;/b> jours, Fleksy&lt;br/>"</item>
+    </plurals>
+    <plurals name="keystrokes">
+        <item quantity="other">&lt;b>-&lt;/> et a permis la saisie automatique de &lt;b>%1$s&lt;/b> caractères</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nouvelle notification</item>
+        <item quantity="other">%d nouvelles notifications</item>
+    </plurals>
+    <plurals name="typos">
+        <item quantity="other">&lt;b>-&lt;/> a corrigé vos &lt;b>%1$s&lt;/b> fautes de frappe</item>
+    </plurals>
+</resources>

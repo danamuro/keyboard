@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@color/facebook_primary" android:layout_width="match_parent" android:layout_height="match_parent" android:weightSum="1.0">
+        <com.google.android.material.appbar.AppBarLayout android:id="@id/appbar" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:layout_width="match_parent" android:layout_height="?actionBarSize" />
+        </com.google.android.material.appbar.AppBarLayout>
+        <FrameLayout android:id="@id/input_bar" android:layout_width="match_parent" android:layout_height="0.0dp" android:alpha="0.0" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/languageView" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/languageViewBackButton" android:padding="@dimen/settings_back_button_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_settings_back_button" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/font_xx_large" android:textColor="@color/palette_indigo" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/languageSettingsLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settings_menu_languages" android:textAllCaps="true" android:layout_marginStart="@dimen/spacing_normal" />
+        </LinearLayout>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="48.0dp">
+            <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/languageRecyclerView" android:paddingTop="@dimen/spacing_small" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+                    <LinearLayout android:orientation="horizontal" android:id="@id/legacyLayoutButton" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/font_large" android:id="@id/legacyLayoutLabel" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_x_large" android:layout_marginBottom="@dimen/spacing_x_large" android:text="@string/language_legacy_layout" android:layout_weight="1.0" android:fontFamily="sans-serif-medium" android:layout_marginStart="@dimen/language_legacy_layout_margin_start" />
+                        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/legacyLayoutToggle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_xx_small" />
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+            <ImageView android:layout_gravity="bottom" android:id="@id/languageBottomGradient" android:layout_width="match_parent" android:layout_height="24.0dp" />
+        </FrameLayout>
+    </LinearLayout>
+    <ProgressBar android:layout_gravity="center" android:id="@id/languagesViewLoader" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <include android:id="@id/connectionErrorView" android:visibility="gone" layout="@layout/connection_error_view" />
+</merge>

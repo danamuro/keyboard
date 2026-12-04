@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:background="@color/host_activity_primary_color" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/storeBack" android:padding="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="@color/fapp_store_activity_title_color" android:layout_marginStart="@dimen/spacing_small" app:srcCompat="?homeAsUpIndicator" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/achievement_activity_title_text_size" android:textColor="@color/fapp_store_activity_title_color" android:id="@id/storeTitle" android:paddingTop="@dimen/spacing_large" android:paddingBottom="@dimen/spacing_large" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/fapp_store_activity_title" android:layout_weight="1.0" android:fontFamily="@font/roboto_medium" android:paddingStart="@dimen/spacing_large" />
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/storeDelete" android:padding="@dimen/spacing_normal" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="@color/white" app:srcCompat="@drawable/ic_delete" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/appsRecyclerView" android:background="@color/app_store_disabled_background" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

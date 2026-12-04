@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="@dimen/keypop_preview_size" android:layout_height="@dimen/keypop_preview_size"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/keypopImage" android:layout_width="@dimen/keypop_preview_size" android:layout_height="@dimen/keypop_preview_size" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/keypopSelected" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/button_round_background_outline_medium" />
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:id="@id/hostAppTabIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/host_activity_tab_icons_margin_top" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/host_activity_tab_font_size" android:textColor="@color/host_app_tab_color_selector" android:layout_gravity="center|bottom" android:id="@id/hostAppTabLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/host_activity_tab_title_margin_bottom" android:textAllCaps="true" android:fontFamily="@font/gilroy_semibold" />
+</merge>

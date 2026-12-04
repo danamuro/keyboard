@@ -1,0 +1,23 @@
+<li class="dragend-page">
+	<div class="controls">
+		<div class="control-wrap">
+			<div class="control control-bg-image">
+				<p class="control-name">Background Image</p>
+
+				<span class="control-btn btn-small">Choose</span>
+			</div>
+			<span class="control-edit bg-image-edit" style="right: 124px;"><i class="icon_ext_editor"></i></span>
+			<span class="control-remove bg-image-remove" style="right: 90px;">&times;</span>
+		</div>
+
+		<div class="control">
+			<div id="bg-image-opacity-slider" data-start="<%= theme.background['image-alpha'] || 1 %>"></div>
+		</div>
+
+		<div class="control">
+			<% var bgPosition = theme.background.position ? theme.background.position : 'scale'; %>
+			<a href="#" class="bg-image-position btn-small scale <%= bgPosition === 'center' ? 'inactive' : '' %>">Scale</a>
+			<a href="#" class="bg-image-position btn-small center <%= bgPosition === 'scale' ? 'inactive' : '' %>">Center</a>
+		</div>
+	</div>
+</li>

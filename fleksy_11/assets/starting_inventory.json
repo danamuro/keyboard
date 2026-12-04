@@ -1,0 +1,49 @@
+{
+  "starting_free_themes": 1,
+  "starting_extension_slots": 3,
+  "starting_themes": [
+    "Jet Black",
+    "Deep Blue",
+    "Fresh",
+    "Key Lime",
+    "Sunflower",
+    "Hot Pink",
+    "New Light"
+  ],
+  "packages": {
+    "com.syntellia.fleksy.samsung.gifts.keyboard": {
+      "starting_skus": [
+        "slot0001",
+        "slot0002",
+        "slot0003",
+        "bundle0091",
+        "bundle0092",
+        "bundle0014",
+        "bundle0013",
+        "bundle0004",
+        "bundle0009",
+        "bundle0008",
+        "bundle0011",
+        "bundle0005",
+        "bundle_themes_premium"
+      ]
+    }
+  },
+  "partners": {
+    "starting_skus": [
+      "slot0001",
+      "slot0002",
+      "slot0003",
+      "bundle0091",
+      "bundle0092",
+      "bundle0014",
+      "bundle0013",
+      "bundle0004",
+      "bundle0009",
+      "bundle0008",
+      "bundle0011",
+      "bundle0005",
+      "bundle_themes_premium"
+    ]
+  }
+}

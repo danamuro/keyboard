@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/onboardingMenu" android:layout_width="match_parent" android:layout_height="@dimen/framework_height_extended"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/onboardingsRecyclerView" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/onboardingsCategories" android:layout_width="match_parent" android:layout_height="@dimen/base_categories_height" />
+    <FrameLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/onboardingIcon" android:layout_width="@dimen/base_icon_size" android:layout_height="@dimen/base_icon_size" android:layout_margin="@dimen/app_icon_margin" app:srcCompat="@drawable/ic_fleksy_app_onboarding" />
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end|center" android:id="@id/onboardingClose" android:layout_width="@dimen/base_icon_size" android:layout_height="@dimen/base_icon_size" android:layout_margin="8.0dp" android:src="@drawable/ic_back" />
+    </FrameLayout>
+</LinearLayout>

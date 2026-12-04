@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:baselineAligned="false" android:layout_marginEnd="6.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:gravity="center" android:id="@id/container_left" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:animateLayoutChanges="false" />
+    <FrameLayout android:gravity="center" android:id="@id/container_middle" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:animateLayoutChanges="false" />
+    <FrameLayout android:gravity="center" android:id="@id/container_right" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:animateLayoutChanges="false" />
+</LinearLayout>

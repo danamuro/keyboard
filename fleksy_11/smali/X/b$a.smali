@@ -1,0 +1,25 @@
+.class interface abstract LX/b$a;
+.super Ljava/lang/Object;
+.source "CursorFilter.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = LX/b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x608
+    name = "a"
+.end annotation
+
+
+# virtual methods
+.method public abstract a(Landroid/database/Cursor;)V
+.end method
+
+.method public abstract c(Landroid/database/Cursor;)Ljava/lang/String;
+.end method
+
+.method public abstract d(Ljava/lang/CharSequence;)Landroid/database/Cursor;
+.end method

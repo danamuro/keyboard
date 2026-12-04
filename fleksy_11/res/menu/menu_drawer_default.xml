@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="none">
+        <item android:id="@id/nav_dictionary" android:title="@string/dictionary" />
+        <item android:id="@id/nav_badgesAndStats" android:title="@string/badgesAndStats" />
+    </group>
+    <group android:id="@id/divider" android:checkableBehavior="none">
+        <item android:id="@id/nav_tutorial" android:title="@string/tips" />
+        <item android:id="@id/nav_restore" android:title="@string/restorePurchases" />
+        <item android:id="@id/nav_help" android:title="@string/helpAndFeedback" />
+        <item android:id="@id/nav_follow" android:title="@string/followAt" />
+        <item android:id="@id/nav_privacy_settings" android:title="@string/aboutYourPrivacy" />
+    </group>
+    <group android:checkableBehavior="none">
+        <item android:id="@id/nav_version" android:title="" />
+    </group>
+</menu>

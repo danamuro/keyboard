@@ -1,0 +1,128 @@
+<!doctype html>
+<html>
+<head>
+
+	<meta charset="utf-8">
+	<title>Fleksy Store</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+	<link rel="stylesheet" type="text/css" href="css/flicon.css">
+	<link rel="stylesheet" type="text/css" href="css/flsettings.css">
+	<link rel="stylesheet" type="text/css" href="css/font-awesome.min.css">
+	<link rel="stylesheet" type="text/css" href="css/swiper.css">
+	<link rel="stylesheet" type="text/css" href="js/lib/alertify/themes/alertify.core.css">
+	<link rel="stylesheet" type="text/css" href="js/lib/alertify/themes/alertify.default.css">
+  <link rel="stylesheet" type="text/css" href="style.css">
+
+</head>
+<body>
+<div id="page">
+	 <!--<a href="#" class="refresh">Refresh page</a>-->
+	 <!--<div class="data"></div>-->
+  <!-- Featured Store Banners -->
+  <div class="featured">
+    <div class="swiper-featured swiper-container">
+      <div class="swiper-wrapper"></div>
+    </div>
+  </div>
+
+	<!-- Notifications drawer -->
+	<div class="notifications_drawer">
+		<div class="notification_row">
+			<div class="notification_elem notification_logo">
+				<div>
+					<img src=""/>
+				</div>
+			</div>
+			<div class="notification_elem notification_text">
+				<div>
+					<u>Join here</u> our crowdfunding campaign!
+				</div>
+			</div>
+			<div class="notification_elem notification_close">
+				<div>
+					<img src="img/close.png"/>
+				</div>
+			</div>
+		</div>
+	</div>
+
+  <!-- Theme Builder UI Unlocked -->
+  <div class="user-themes-wrap theme-builder">
+    <h3 class="section-title">My Themes</h3>
+    <div class="user-themes-wrapper">
+      <div class="user-themes themes-custom"><!-- Themes injected by JS --></div>
+      <div class="user-theme-controls">
+        <a class="btn btn-share-user-theme" href="#"><i class="fa fa-send-o"></i></a>
+        <a class="btn btn-edit-user-theme" href="#"><i class="fa fa-pencil"></i></a>
+        <a class="btn btn-delete-user-theme" href="#"><i class="fa fa-trash"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- User Purchased Themes -->
+  <div class="themes-purchased-wrap">
+    <h3 class="section-title">Unlocked Themes</h3>
+	  <div class="themes-purchased"><!-- Themes injected by JS --></div>
+  </div>
+
+  <!-- Bundles IAP -->
+	<div id="boxes">
+		<div id="free-inventory">
+			<div class="box promo">
+				<div class="group"></div>
+
+				<div class="box-foot">
+					<h3 class="box-title" data-i18n="themes.free_theme_callout">Select your Free Theme</h3>
+					<span class="box-purchase">
+						<span class="box-callout">Unlock <b></b> theme</span>
+						<a class="btn btn-purchase" href="#" data-i18n="themes.free_button">Free</a>
+					</span>
+				</div>
+			</div>
+		</div>
+
+    <!-- Bundles injected by JS -->
+	</div>
+
+  <!-- End of main app -->
+	<div class="box template">
+		<div class="group">
+			<p class="theme-descriptor"></p>
+      <div class="box-slots"></div>
+		</div>
+		<span class="box-badge"></span>
+		<div class="box-foot">
+			<h3 class="box-title"><span data-i18n="themes.unlock_label" class="unlock">Unlock</span>
+
+                <span class="box-purchase">
+                    <span class="box-callout"></span>
+                    <a class="btn btn-purchase" href="#" data-i18n="themes.bundle_buy_button">Get</a>
+                </span>
+                <span class="box-purchase-fc">
+                    <span class="box-callout-fc"></span>
+                    <a class="btn btn-purchase-fc" href="#">0fc</a>
+                </span>
+
+            </h3>
+
+		</div>
+	</div>
+
+</div> <!-- #page -->
+
+<script src="js/lib/jquery-3.4.1.min.js"></script>
+<script src="js/lib/velocity.min.js"></script>
+<script src="js/lib/underscore-min.js"></script>
+<script src="js/lib/tinycolor.js"></script>
+<script src="js/lib/swiper.jquery.min.js"></script>
+<script src="js/lib/jquery.appear.js"></script>
+<script src="js/lib/alertify/alertify.min.js"></script>
+<script src="js/test_data.js"></script>
+<script src="js/fleksy_interface/fleksy-api-android.js"></script>
+<script src="js/fleksy_interface/fleksy-api-ios.js"></script>
+<script src="js/actions.js"></script>
+<script src="js/store.js"></script>
+
+</body>
+</html>

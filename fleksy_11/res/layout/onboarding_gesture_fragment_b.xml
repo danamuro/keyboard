@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/charcoal" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="@dimen/onboarding_activity_gesture_b_margin_top" android:layout_weight="1.0">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/spacing_x_large" android:layout_marginEnd="@dimen/spacing_large" app:srcCompat="@drawable/onboarding_swipe_left_b" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/onboarding_activity_gesture_b_subtitle_text_size" android:textColor="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/onboarding_activity_gesture_left_subtitle_b" android:fontFamily="@font/gilroy_semibold" android:layout_marginEnd="@dimen/spacing_xxx_large" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/spacing_x_large" android:layout_marginEnd="@dimen/spacing_large" app:srcCompat="@drawable/onboarding_swipe_spacebar_b" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/onboarding_activity_gesture_b_subtitle_text_size" android:textColor="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/onboarding_activity_gesture_sides_subtitle_b" android:fontFamily="@font/gilroy_semibold" android:layout_marginEnd="@dimen/spacing_xxx_large" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginBottom="@dimen/onboarding_activity_gesture_b_margin_bottom" android:layout_weight="1.0">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/spacing_x_large" android:layout_marginEnd="@dimen/spacing_large" app:srcCompat="@drawable/onboarding_swipe_up_b" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/onboarding_activity_gesture_b_subtitle_text_size" android:textColor="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/onboarding_activity_gesture_up_subtitle" android:fontFamily="@font/gilroy_semibold" android:layout_marginEnd="@dimen/spacing_xxx_large" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/onboarding_activity_title_text_size" android:textColor="@color/white" android:gravity="center" android:padding="@dimen/spacing_xxx_large" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_xxx_large" android:text="@string/onboarding_activity_gesture_title" android:fontFamily="@font/gilroy_semibold" />
+</LinearLayout>

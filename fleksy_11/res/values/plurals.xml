@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="efficient">
+        <item quantity="other">&lt;b>-&lt;/> made you &lt;b>%1$s&lt;/b> more efficient</item>
+    </plurals>
+    <plurals name="freshness_days_ago">
+        <item quantity="one">%d day ago</item>
+        <item quantity="other">%d days ago</item>
+    </plurals>
+    <plurals name="freshness_hours_ago">
+        <item quantity="one">%d hour ago</item>
+        <item quantity="other">%d hours ago</item>
+    </plurals>
+    <plurals name="freshness_minutes_ago">
+        <item quantity="one">%d minute ago</item>
+        <item quantity="other">%d minutes ago</item>
+    </plurals>
+    <plurals name="freshness_months_ago">
+        <item quantity="one">%d month ago</item>
+        <item quantity="other">%d months ago</item>
+    </plurals>
+    <plurals name="freshness_seconds_ago">
+        <item quantity="one">%d second ago</item>
+        <item quantity="other">%d seconds ago</item>
+    </plurals>
+    <plurals name="freshness_years_ago">
+        <item quantity="one">%d year ago</item>
+        <item quantity="other">%d years ago</item>
+    </plurals>
+    <plurals name="in_days">
+        <item quantity="other">&lt;br/>In &lt;b>%1$s&lt;/b> days, Fleksy&lt;br/></item>
+    </plurals>
+    <plurals name="keystrokes">
+        <item quantity="other">&lt;b>-&lt;/> saved you &lt;b>%1$s&lt;/b> keystrokes</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d new notification</item>
+        <item quantity="other">%d new notifications</item>
+    </plurals>
+    <plurals name="reviews_count">
+        <item quantity="zero">%d Review</item>
+        <item quantity="one">%d Review</item>
+        <item quantity="other">%d Reviews</item>
+    </plurals>
+    <plurals name="typos">
+        <item quantity="other">&lt;b>-&lt;/> corrected &lt;b>%1$s&lt;/b> typos</item>
+    </plurals>
+</resources>

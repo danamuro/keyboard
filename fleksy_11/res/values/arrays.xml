@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+    <string-array name="com_google_android_gms_fonts_certs_dev">
+        <item>MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBAUAMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTAeFw0wODA0MTUyMzM2NTZaFw0zNTA5MDEyMzM2NTZaMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBANbOLggKv+IxTdGNs8/TGFy0PTP6DHThvbbR24kT9ixcOd9W+EaBPWW+wPPKQmsHxajtWjmQwWfna8mZuSeJS48LIgAZlKkpFeVyxW0qMBujb8X8ETrWy550NaFtI6t9+u7hZeTfHwqNvacKhp1RbE6dBRGWynwMVX8XW8N1+UjFaq6GCJukT4qmpN2afb8sCjUigq0GuMwYXrFVee74bQgLHWGJwPmvmLHC69EH6kWr22ijx4OKXlSIx2xT1AsSHee70w5iDBiK4aph27yH3TxkXy9V89TDdexAcKk/cVHYNnDBapcavl7y0RiQ4biu8ymM8Ga/nmzhRKya6G0cGw8CAQOjgfwwgfkwHQYDVR0OBBYEFI0cxb6VTEM8YYY6FbBMvAPyT+CyMIHJBgNVHSMEgcEwgb6AFI0cxb6VTEM8YYY6FbBMvAPyT+CyoYGapIGXMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbYIJANWFuGx90071MAwGA1UdEwQFMAMBAf8wDQYJKoZIhvcNAQEEBQADggEBABnTDPEF+3iSP0wNfdIjIz1AlnrPzgAIHVvXxunW7SBrDhEglQZBbKJEk5kT0mtKoOD1JMrSu1xuTKEBahWRbqHsXclaXjoBADb0kkjVEJu/Lh5hgYZnOjvlba8Ld7HCKePCVePoTJBdI4fvugnL8TsgK05aIskyY0hKI9L8KfqfGTl1lzOv2KoWD0KWwtAWPoGChZxmQ+nBli+gwYMzM1vAkP+aayLe0a1EQimlOalO762r0GXO0ks+UeXde2Z4e+8S/pf7pITEI/tP+MxJTALw9QUWEv9lKTk+jkbqxbsh8nfBUapfKqYn0eidpwq2AzVp3juYl7//fKnaPhJD9gs=</item>
+    </string-array>
+    <string-array name="com_google_android_gms_fonts_certs_prod">
+        <item>MIIEQzCCAyugAwIBAgIJAMLgh0ZkSjCNMA0GCSqGSIb3DQEBBAUAMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDAeFw0wODA4MjEyMzEzMzRaFw0zNjAxMDcyMzEzMzRaMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBAKtWLgDYO6IIrgqWbxJOKdoR8qtW0I9Y4sypEwPpt1TTcvZApxsdyxMJZ2JORland2qSGT2y5b+3JKkedxiLDmpHpDsz2WCbdxgxRczfey5YZnTJ4VZbH0xqWVW/8lGmPav5xVwnIiJS6HXk+BVKZF+JcWjAsb/GEuq/eFdpuzSqeYTcfi6idkyugwfYwXFU1+5fZKUaRKYCwkkFQVfcAs1fXA5V+++FGfvjJ/CxURaSxaBvGdGDhfXE28LWuT9ozCl5xw4Yq5OGazvV24mZVSoOO0yZ31j7kYvtwYK6NeADwbSxDdJEqO4k//0zOHKrUiGYXtqw/A0LFFtqoZKFjnkCAQOjgdkwgdYwHQYDVR0OBBYEFMd9jMIhF1Ylmn/Tgt9r45jk14alMIGmBgNVHSMEgZ4wgZuAFMd9jMIhF1Ylmn/Tgt9r45jk14aloXikdjB0MQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEUMBIGA1UEChMLR29vZ2xlIEluYy4xEDAOBgNVBAsTB0FuZHJvaWQxEDAOBgNVBAMTB0FuZHJvaWSCCQDC4IdGZEowjTAMBgNVHRMEBTADAQH/MA0GCSqGSIb3DQEBBAUAA4IBAQBt0lLO74UwLDYKqs6Tm8/yzKkEu116FmH4rkaymUIE0P9KaMftGlMexFlaYjzmB2OxZyl6euNXEsQH8gjwyxCUKRJNexBiGcCEyj6z+a1fuHHvkiaai+KL8W1EyNmgjmyy8AW7P+LLlkR+ho5zEHatRbM/YAnqGcFh5iZBqpknHf1SKMXFh4dd239FJ1jWYfbMDMy3NS5CTMQ2XFI1MvcyUTdZPErjQfTbQe3aDQsQcafEQPD+nqActifKZ0Np0IS9L9kR/wbNvyz6ENwPiTrjV2KRkEjH78ZMcUQXg0L3BYHJ3lc69Vs5Ddf9uUGGMYldX3WfMBEmh/9iFBDAaTCK</item>
+    </string-array>
+    <array name="dark_modern">
+        <item>@color/dark_home</item>
+        <item>@color/dark_key</item>
+        <item>@color/dark_btn</item>
+        <item>@color/dark_shade</item>
+        <item>@color/dark_tile</item>
+        <item>@color/dark_dim</item>
+        <item>@color/dark_swipe</item>
+    </array>
+    <string-array name="fadingIcons_settings">
+        <item>@string/fadingIcons_always</item>
+        <item>@string/fadingIcons_fade</item>
+        <item>@string/fadingIcons_off</item>
+    </string-array>
+    <string-array name="keyboardChinMarginSettings">
+        <item>@string/keyboardChinMarginNone</item>
+        <item>@string/keyboardChinMarginSmall</item>
+        <item>@string/keyboardChinMarginMedium</item>
+        <item>@string/keyboardChinMarginLarge</item>
+    </string-array>
+    <string-array name="keyboardFont_settings">
+        <item>Gilroy</item>
+        <item>Helvetica</item>
+        <item>Roboto</item>
+    </string-array>
+    <string-array name="keyboardSideMarginSettings">
+        <item>@string/keyboardSideMarginNone</item>
+        <item>@string/keyboardSideMarginSmall</item>
+        <item>@string/keyboardSideMarginMedium</item>
+        <item>@string/keyboardSideMarginLarge</item>
+    </string-array>
+    <array name="light_modern">
+        <item>@color/light_home</item>
+        <item>@color/light_key</item>
+        <item>@color/light_btn</item>
+        <item>@color/light_shade</item>
+        <item>@color/light_tile</item>
+        <item>@color/light_dim</item>
+        <item>@color/light_swipe</item>
+    </array>
+    <string-array name="magic_settings">
+        <item>Emoji</item>
+        <item>Microphone</item>
+        <item>Settings</item>
+        <item>Comma</item>
+        <item>Autocorrect On/Off</item>
+        <item>Change Language</item>
+    </string-array>
+    <string-array name="magic_vals">
+        <item>@string/icon_emoji</item>
+        <item>@string/icon_mic_on</item>
+        <item>@string/icon_newlogo</item>
+        <item>,</item>
+        <item>@string/icon_ac_toggle</item>
+        <item>@string/icon_globe</item>
+    </string-array>
+    <string-array name="modern_btn">
+        <item>@string/colors_inner_btn</item>
+    </string-array>
+    <string-array name="modern_dim">
+        <item>@string/colors_candy</item>
+    </string-array>
+    <string-array name="modern_home">
+        <item>@string/colors_homerow</item>
+    </string-array>
+    <string-array name="modern_key">
+        <item>@string/colors_letters</item>
+        <item>@string/colors_candyfocus</item>
+    </string-array>
+    <string-array name="modern_shade">
+        <item>@string/colors_press_btn</item>
+        <item>@string/colors_shade_btn</item>
+    </string-array>
+    <string-array name="modern_swipe">
+        <item>@string/colors_swipe</item>
+    </string-array>
+    <string-array name="modern_tile">
+        <item>@string/colors_tile</item>
+    </string-array>
+    <string-array name="tutor_candies">
+        <item>xxxxxxx</item>
+        <item>awesome</item>
+        <item>easy</item>
+        <item>amazing</item>
+        <item>simple</item>
+        <item>effortless</item>
+    </string-array>
+    <string-array name="tutor_intro_craps">
+        <item>Tioksa</item>
+        <item>ligeb</item>
+        <item>vdigne</item>
+        <item>mjdinse</item>
+    </string-array>
+    <string-array name="tutor_intro_words">
+        <item>Fleksy</item>
+        <item>makes</item>
+        <item>typing</item>
+        <item>mjdinse</item>
+    </string-array>
+    <string-array name="tutor_learning_fails">
+        <item>Flekscellent</item>
+    </string-array>
+    <string-array name="tutor_learning_words">
+        <item>Flekscellent</item>
+    </string-array>
+</resources>

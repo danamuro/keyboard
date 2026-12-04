@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:padding="3.0dp" android:layout_width="@dimen/color_swatch_size" android:layout_height="@dimen/color_swatch_size"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/swatchViewColor" android:background="@drawable/round_background" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="@dimen/spacing_xx_small" android:backgroundTint="@color/dark_gray" />
+    <View android:id="@id/swatchViewColorOutline" android:background="@drawable/button_round_background_outline_reversed" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="@dimen/spacing_xx_small" android:backgroundTint="@color/host_activity_reversed_background_color" />
+    <View android:id="@id/swatchViewColorSelected" android:background="@drawable/button_round_background_outline_light" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:backgroundTint="@color/host_activity_primary_color" />
+</FrameLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <gradient android:startColor="@color/host_activity_drawer_background_color_start" android:endColor="@color/host_activity_drawer_background_color_end" android:angle="315.0" android:type="linear" android:centerColor="@color/host_activity_drawer_background_color_start" />
+        </shape>
+    </item>
+</selector>

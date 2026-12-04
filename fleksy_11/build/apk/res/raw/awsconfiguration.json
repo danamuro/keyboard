@@ -1,0 +1,12 @@
+{
+  "Version": "1.0",
+  "IdentityManager": {
+    "Default": {}
+  },
+  "S3TransferUtility": {
+    "Default": {
+      "Bucket": "tt-app-sync",
+      "Region": "eu-west-1"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/action_content" android:paddingLeft="15.0dp" android:paddingTop="10.0dp" android:paddingRight="15.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.textfield.TextInputLayout android:id="@id/layout_long" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.emoji.widget.EmojiAppCompatEditText android:textAppearance="@style/Base.TextAppearance.AppCompat.Medium" android:gravity="center_vertical" android:id="@id/action_long" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/enterNewShortcut" android:maxLines="1" android:layout_alignParentTop="true" android:inputType="textVisiblePassword" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout android:id="@id/layout_short" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/layout_long">
+        <androidx.emoji.widget.EmojiAppCompatEditText android:textAppearance="@style/Base.TextAppearance.AppCompat.Medium" android:gravity="center_vertical" android:id="@id/action_short" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/exampleShortcut" android:maxLines="1" android:inputType="textVisiblePassword" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <Button android:enabled="false" android:textAppearance="@style/Base.TextAppearance.AppCompat.Button" android:gravity="center" android:id="@id/action_button_add" android:background="?android:selectableItemBackground" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/shortcutBtn" android:layout_below="@id/layout_short" android:layout_alignParentRight="true" />
+</RelativeLayout>

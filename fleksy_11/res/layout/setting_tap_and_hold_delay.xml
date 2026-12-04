@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/setting_header" />
+    <LinearLayout android:orientation="vertical" android:id="@id/settingExpandedView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_xx_large">
+        <SeekBar android:id="@id/settingTapAndHoldLenghtBar" android:paddingTop="@dimen/spacing_large" android:paddingBottom="@dimen/spacing_large" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="400" android:progress="200" android:layout_marginStart="@dimen/settings_seek_bar_margin" android:layout_marginEnd="@dimen/settings_seek_bar_margin" />
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/settings_sliders_icons_margin" android:layout_marginStart="@dimen/settings_seek_bar_icon_margin" android:layout_marginEnd="@dimen/settings_seek_bar_icon_margin">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="start" android:id="@id/tapAndHoldSmall" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_small" />
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end" android:id="@id/tapAndHoldLarge" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_large" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

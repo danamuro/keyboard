@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/changelog_keyboard_title_text_size" android:textColor="@color/white" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/changeLogStepTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_x_large" android:layout_marginBottom="@dimen/spacing_normal" android:fontFamily="@font/gilroy_semibold" android:layout_marginStart="@dimen/changelog_step_title_horizontal_margin" android:layout_marginEnd="@dimen/changelog_step_title_horizontal_margin" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/changeLogStepImage" android:padding="@dimen/spacing_normal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/changelog_keyboard_description_text_size" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/changeLogStepDescription" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/changelog_margin_bottom" android:paddingStart="@dimen/spacing_xx_large" android:paddingEnd="@dimen/spacing_xx_large" />
+</merge>

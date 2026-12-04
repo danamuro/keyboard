@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/app_store_header_label_text_size" android:textColor="@color/host_activity_secondary_color" android:id="@id/appHeader" android:paddingTop="@dimen/spacing_x_large" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="@font/fakt_pro_medium" android:paddingStart="@dimen/apps_item_size" app:textAllCaps="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

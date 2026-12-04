@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+
+	<meta charset="utf-8">
+	<title>Fleksy Size</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+	<link rel="stylesheet" type="text/css" href="css/jquery.nouislider.min.css">
+	<link rel="stylesheet" type="text/css" href="style.css">
+
+</head>
+<body>
+
+<div id="page">
+	<!--<a href="#" class="refresh">Refresh page</a>-->
+	<!--<div class="data"></div>-->
+
+	<div class="size-wrap">
+		<div class="wrap">
+			<ul class="selections modes">
+				<li><a id="Spacebar" class="selection" href="" data-i18n="size.spacebar">Spacebar</a></li>
+				<li><a id="Minimal" class="selection" href="" data-i18n="size.minimal">Minimal</a></li>
+			</ul>
+			<div id="mode-slide" class="slide noUi-fleksy" data-options='{"start": [0], "step": 1, "range": {"min": [0], "max": [1]}}'></div>
+		</div>
+
+		<div class="wrap">
+			<ul class="selections sizes"></ul>
+			<div id="size-slide" class="slide noUi-fleksy" data-options='{"start": [0], "step": 1, "range": {"min": [0], "max": [2]}}'></div>
+		</div>
+
+	</div>
+
+	<li class="template"><a class="selection" href="#"><span class="text"></span></a></li>
+
+</div> <!-- #page -->
+
+<script src="js/lib/jquery-3.4.1.min.js"></script>
+<script src="js/lib/underscore-min.js"></script>
+<script src="js/lib/fastclick.js"></script>
+<script src="js/test_data.js"></script>
+<script src="js/fleksy_interface/fleksy-api-android.js"></script>
+<script src="js/fleksy_interface/fleksy-api-ios.js"></script>
+<script src="js/lib/jquery.nouislider.all.min.js"></script>
+<script src="js/size.js"></script>
+
+</body>
+</html>

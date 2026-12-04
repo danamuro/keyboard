@@ -1,0 +1,105 @@
+{
+  "categories": {
+    "All": {
+      "name": "All",
+      "id": "all",
+      "selected_icon": "categoriesIcons/all_selected.png",
+      "unselected_icon": "categoriesIcons/all_unselected.png",
+      "theme_pack_ids": [
+        "bundle0041",
+        "bundle0042",
+        "bundle0004",
+        "bundle0014",
+        "bundle0046",
+        "bundle0040",
+        "bundle0051",
+        "bundle0043",
+        "bundle0052",
+        "bundle0044",
+        "bundle0050",
+        "bundle0045",
+        "bundle0025",
+        "bundle0091",
+        "bundle0024",
+        "bundle0090",
+        "bundle0092",
+        "bundle0013",
+        "bundle0017",
+        "bundle0011",
+        "bundle0007",
+        "bundle0006",
+        "bundle0005",
+        "bundle0016",
+        "bundle0015",
+        "bundle0009",
+        "bundle0000",
+        "bundle0008",
+        "bundle0022"
+      ]
+    },
+    "Fleksy": {
+      "name": "Fleksy",
+      "id": "fleksy",
+      "selected_icon": "categoriesIcons/fleksy_selected.png",
+      "unselected_icon": "categoriesIcons/fleksy_unselected.png",
+      "theme_pack_ids": [
+        "bundle0041",
+        "bundle0042"
+      ]
+    },
+    "Dynamic": {
+      "name": "Dynamic",
+      "id": "dynamic",
+      "selected_icon": "categoriesIcons/dynamic_selected.png",
+      "unselected_icon": "categoriesIcons/dynamic_unselected.png",
+      "theme_pack_ids": [
+        "bundle0004",
+        "bundle0014"
+      ]
+    },
+    "Artists": {
+      "name": "Artists",
+      "id": "artists",
+      "selected_icon": "categoriesIcons/artist_selected.png",
+      "unselected_icon": "categoriesIcons/artist_unselected.png",
+      "theme_pack_ids": [
+        "bundle0046",
+        "bundle0040",
+        "bundle0051",
+        "bundle0043",
+        "bundle0052",
+        "bundle0044",
+        "bundle0050",
+        "bundle0045"
+      ]
+    },
+    "Seasonal": {
+      "name": "Seasonal",
+      "id": "seasonal",
+      "selected_icon": "categoriesIcons/seasonal_selected.png",
+      "unselected_icon": "categoriesIcons/seasonal_unselected.png",
+      "theme_pack_ids": [
+        "bundle0025",
+        "bundle0091",
+        "bundle0024",
+        "bundle0090",
+        "bundle0092",
+        "bundle0013",
+        "bundle0017",
+        "bundle0051",
+        "bundle0043",
+        "bundle0045"
+      ]
+    }
+  },
+  "pack_previews": {
+    "bundle0051": "previews/artist_mariapicasso.png",
+    "bundle0040": "previews/artist_mariapicasso.png",
+    "bundle0043": "previews/artist_mariapicasso.png",
+    "bundle0052": "previews/artist_daviddura.png",
+    "bundle0044": "previews/artist_daviddura.png",
+    "bundle0050": "previews/artist_maruceballos.png",
+    "bundle0046": "previews/artist_theomass.png",
+    "bundle0045": "previews/artist_cynthiaorensztajn.png"
+  }
+}

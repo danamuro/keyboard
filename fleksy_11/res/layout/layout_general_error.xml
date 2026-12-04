@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/general_error_illustration" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/error_message_text_size" android:id="@id/errorGeneralLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/error_general_message" />
+    <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/errorGeneralCancelButton" android:layout_height="wrap_content" android:layout_margin="@dimen/error_buttons_margin" android:text="@string/error_message_close" android:fontFamily="sans-serif-medium" style="@style/AppButton" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/errorGeneralRetryButton" android:layout_height="wrap_content" android:layout_margin="@dimen/error_buttons_margin" android:text="@string/error_message_retry" android:fontFamily="sans-serif-medium" style="@style/AppButton" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,252 @@
+0:46 com.github.bumptech.glide:disklrucache Simplified BSD License
+47:46 com.github.bumptech.glide:disklrucache The Apache Software License, Version 2.0
+94:46 androidx.lifecycle:lifecycle-livedata
+141:46 androidx.localbroadcastmanager:localbroadcastmanager
+188:46 androidx.palette:palette
+235:46 androidx.core:core
+282:46 androidx.emoji:emoji-bundled The Apache Software License, Version 2.0
+329:59 androidx.emoji:emoji-bundled SIL Open Font License, Version 1.1
+389:45 androidx.emoji:emoji-bundled Unicode, Inc. License
+435:46 com.github.bumptech.glide:glide Simplified BSD License
+482:46 com.github.bumptech.glide:glide The Apache Software License, Version 2.0
+529:46 androidx.lifecycle:lifecycle-runtime
+576:46 androidx.legacy:legacy-support-v13
+623:54 com.facebook.fresco:memory-type-java
+678:54 com.facebook.fresco:fresco
+733:46 androidx.lifecycle:lifecycle-viewmodel
+780:54 com.facebook.fresco:imagepipeline-native
+835:46 androidx.arch.core:core-common
+882:46 androidx.versionedparcelable:versionedparcelable
+929:46 androidx.startup:startup-runtime
+976:46 org.jetbrains.kotlin:kotlin-stdlib-common
+1023:46 androidx.media:media
+1070:46 androidx.core:core-ktx
+1117:46 androidx.documentfile:documentfile
+1164:46 io.reactivex.rxjava2:rxandroid
+1211:46 androidx.vectordrawable:vectordrawable-animated
+1258:46 androidx.preference:preference
+1305:47 org.jetbrains.kotlinx:atomicfu
+1353:46 androidx.lifecycle:lifecycle-common
+1400:46 androidx.multidex:multidex
+1447:46 com.squareup.retrofit2:adapter-rxjava2
+1494:46 androidx.savedstate:savedstate
+1541:46 androidx.coordinatorlayout:coordinatorlayout
+1588:46 androidx.paging:paging-common
+1635:46 androidx.drawerlayout:drawerlayout
+1682:46 androidx.emoji:emoji-appcompat
+1729:46 androidx.vectordrawable:vectordrawable
+1776:46 androidx.loader:loader
+1823:54 com.facebook.fresco:animated-webp
+1878:46 androidx.cursoradapter:cursoradapter
+1925:46 com.github.bumptech.glide:annotations Simplified BSD License
+1972:46 com.github.bumptech.glide:annotations The Apache Software License, Version 2.0
+2019:46 androidx.legacy:legacy-support-core-utils
+2066:46 androidx.collection:collection
+2113:46 io.reactivex.rxjava2:rxjava
+2160:46 javax.inject:javax.inject
+2207:47 com.google.dagger:dagger
+2255:46 androidx.cardview:cardview
+2302:46 androidx.lifecycle:lifecycle-process
+2349:49 org.reactivestreams:reactive-streams
+2399:46 org.jetbrains:annotations
+2446:47 org.jetbrains.kotlinx:kotlinx-coroutines-android
+2494:46 androidx.print:print
+2541:54 com.facebook.fresco:memory-type-ashmem
+2596:46 androidx.arch.core:core-runtime
+2643:46 com.squareup.retrofit2:converter-gson
+2690:46 androidx.interpolator:interpolator
+2737:46 androidx.constraintlayout:constraintlayout-solver
+2784:46 androidx.slidingpanelayout:slidingpanelayout
+2831:46 androidx.lifecycle:lifecycle-service
+2878:46 androidx.legacy:legacy-support-v4
+2925:46 de.hdodenhof:circleimageview
+2972:46 com.google.android.material:material
+3019:46 org.jetbrains.kotlin:kotlin-stdlib-jdk8
+3066:52 com.google.android.play:core
+3119:54 com.facebook.fresco:memory-type-native
+3174:46 androidx.lifecycle:lifecycle-livedata-core
+3221:46 androidx.viewpager2:viewpager2
+3268:46 androidx.fragment:fragment
+3315:46 androidx.transition:transition
+3362:46 androidx.activity:activity
+3409:46 androidx.appcompat:appcompat
+3456:46 androidx.constraintlayout:constraintlayout
+3503:46 androidx.lifecycle:lifecycle-extensions
+3550:60 com.airbnb.android:lottie
+3611:46 androidx.dynamicanimation:dynamicanimation
+3658:46 androidx.work:work-runtime
+3705:54 com.facebook.fresco:animated-gif
+3760:46 com.jakewharton.rxbinding2:rxbinding
+3807:54 com.facebook.fresco:nativeimagefilters
+3862:46 androidx.viewpager:viewpager
+3909:54 com.facebook.fresco:imagepipeline-base
+3964:46 androidx.work:work-runtime-ktx
+4011:46 androidx.work:work-gcm
+4058:46 com.squareup.retrofit2:retrofit
+4105:46 com.squareup.picasso:picasso
+4152:46 androidx.lifecycle:lifecycle-viewmodel-savedstate
+4199:47 org.jetbrains.kotlinx:kotlinx-coroutines-core
+4247:46 com.github.bumptech.glide:gifdecoder Simplified BSD License
+4294:46 com.github.bumptech.glide:gifdecoder The Apache Software License, Version 2.0
+4341:46 androidx.paging:paging-runtime
+4388:46 androidx.recyclerview:recyclerview
+4435:46 androidx.customview:customview
+4482:54 com.facebook.fresco:imagepipeline
+4537:54 com.facebook.fresco:nativeimagetranscoder
+4592:46 com.github.madrapps:pikolo
+4639:46 androidx.swiperefreshlayout:swiperefreshlayout
+4686:46 org.jetbrains.kotlin:kotlin-android-extensions-runtime
+4733:46 androidx.annotation:annotation
+4780:46 com.google.code.findbugs:jsr305
+4827:46 org.jetbrains.kotlin:kotlin-stdlib-jdk7
+4874:46 androidx.emoji:emoji The Apache Software License, Version 2.0
+4921:59 androidx.emoji:emoji SIL Open Font License, Version 1.1
+4981:45 androidx.emoji:emoji Unicode, Inc. License
+5027:46 androidx.exifinterface:exifinterface
+5074:46 androidx.browser:browser
+5121:26 com.amazonaws:aws-android-sdk-cognito
+5148:54 com.facebook.fresco:drawee
+5203:54 com.facebook.fresco:webpsupport
+5258:46 org.jetbrains.kotlin:kotlin-stdlib
+5305:46 androidx.legacy:legacy-preference-v14
+5352:46 com.larswerkman:HoloColorPicker
+5399:46 androidx.annotation:annotation-experimental
+5446:46 androidx.appcompat:appcompat-resources
+5493:46 androidx.legacy:legacy-support-core-ui
+5540:46 androidx.paging:paging-rxjava2
+5587:54 com.facebook.fresco:fbcore
+5642:46 androidx.asynclayoutinflater:asynclayoutinflater
+5689:26 com.instabug.library:instabug-features-request
+5716:46 com.google.firebase:firebase-components
+5763:42 io.grpc:grpc-context
+5806:42 io.grpc:grpc-protobuf-lite
+5849:47 org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm
+5897:47 com.google.android.gms:play-services-cloud-messaging
+5945:10694 AndroidX lifecycle common library
+16640:10694 AndroidX lifecycle livedatacore library
+27335:10694 AndroidX lifecycle runtime library
+38030:1096 Animal Sniffer
+39127:1892 Checker Framework Annotations
+41020:11357 Error Prone
+52378:11358 Guava JDK5
+63737:11362 Guava JDK7
+75100:13064 J2ObjC
+88165:1602 JSR 305
+89768:11358 JSpecify
+101127:11307 JsInterop Annotations
+112435:11358 SafeParcelable library
+123794:10695 apksig
+134490:47 com.android.billingclient:billing
+134538:26 com.instabug.library:instabug-core
+134565:47 com.google.android.gms:play-services-tasks
+134613:10691 AndroidX annotation experimental library
+145305:10694 AndroidX architecture core common library
+156000:10694 AndroidX architecture core runtime library
+166695:10694 AndroidX tracing library
+177390:102807 Kotlin
+280198:46 com.google.firebase:firebase-inappmessaging
+280245:11361 Dagger
+291607:46 androidx.concurrent:concurrent-futures
+291654:47 com.google.android.gms:play-services-stats
+291702:46 com.google.firebase:firebase-crashlytics
+291749:11361 Tape
+303111:47 com.google.android.gms:play-services-oss-licenses
+303159:1732 Protobuf Nano
+304892:680 STL
+305573:11365 absl
+316939:11342 flatbuffers
+328282:11358 safeparcel
+339641:26 com.instabug.library:instabug-bug
+339668:46 com.google.firebase:firebase-installations-interop
+339715:47 com.google.firebase:firebase-measurement-connector
+339763:11357 Firebase
+351121:11342 FlatBuffers
+362464:11358 JSR 250
+373823:47 com.google.android.gms:play-services-auth
+373871:21000 ICU4C
+394872:731 UTF
+395604:42 io.grpc:grpc-okhttp
+395647:47 com.android.billingclient:billing-ktx
+395695:46 com.google.firebase:firebase-encoders
+395742:26 com.instabug.library:instabug-crash
+395769:26 com.instabug.library:instabug-survey
+395796:46 com.google.firebase:firebase-encoders-json
+395843:42 io.grpc:grpc-api
+395886:34 org.checkerframework:checker-qual
+395921:46 com.google.firebase:firebase-config
+395968:46 com.google.firebase:protolite-well-known-types
+396015:47 com.google.android.gms:play-services-auth-base
+396063:47 com.google.firebase:firebase-iid-interop
+396111:47 com.google.android.gms:play-services-iid
+396159:10695 AndroidX document file library.
+406855:10695 AndroidX print library.
+417551:10695 AndroidX versioned parcelable library.
+428247:46 com.google.android.datatransport:transport-api
+428294:46 com.google.firebase:firebase-datatransport
+428341:26 com.instabug.library:instabug-chat
+428368:47 com.google.android.gms:play-services-base
+428416:46 com.google.j2objc:j2objc-annotations
+428463:26 com.instabug.library:instabug
+428490:47 com.google.android.gms:play-services-gcm
+428538:47 com.google.android.gms:play-services-auth-api-phone
+428586:2500 zlib
+431087:1558 RE2
+432646:3182 PCRE
+435829:1481 darts_clone
+437311:46 com.google.firebase:firebase-annotations
+437358:26 com.instabug.library:instabug-apm
+437385:46 com.google.firebase:firebase-abt
+437432:46 com.google.errorprone:error_prone_annotations
+437479:47 com.google.android.gms:play-services-basement
+437527:46 com.google.firebase:firebase-encoders-proto
+437574:46 com.google.firebase:firebase-common
+437621:42 io.grpc:grpc-core
+437664:46 com.google.firebase:firebase-installations
+437711:46 com.google.firebase:firebase-messaging
+437758:46 com.google.android.datatransport:transport-backend-cct
+437805:42 io.grpc:grpc-stub
+437848:46 com.google.firebase:firebase-inappmessaging-display
+437895:46 com.google.android.datatransport:transport-runtime
+437942:54 com.facebook.fresco:soloader
+437997:42 com.google.android:annotations
+438040:47 com.google.android.gms:play-services-ads-identifier
+438088:1125 Checker Framework Utilities
+439214:56 com.facebook.soloader:annotation
+439271:46 androidx.room:room-common
+439318:54 com.facebook.fresco:animated-base
+439373:50 com.amplitude:android-sdk
+439424:47 com.google.firebase:firebase-analytics
+439472:56 com.facebook.soloader:nativeloader
+439529:47 com.google.android.gms:play-services-measurement-sdk-api
+439577:11357 Kotlin coroutines
+450935:11358 gsfclient
+462294:11356 kotlinx_atomicfu
+473651:47 com.google.android.gms:play-services-places-placereport
+473699:42 io.perfmark:perfmark-api
+473742:54 com.facebook.fresco:ui-common
+473797:47 com.google.android.gms:play-services-measurement
+473845:11358 Google Auto
+485204:11365 JSR 330
+496570:1732 Protocol Buffers for Java
+498303:1125 checker_framework_util
+499429:47 com.google.android.gms:play-services-measurement-impl
+499477:67 com.parse.bolts:bolts-tasks
+499545:47 com.google.android.gms:play-services-measurement-base
+499593:47 com.google.android.gms:play-services-measurement-sdk
+499641:46 androidx.sqlite:sqlite
+499688:46 androidx.tracing:tracing
+499735:54 com.facebook.fresco:animated-drawable
+499790:56 com.facebook.soloader:soloader
+499847:47 com.google.android.gms:play-services-location
+499895:46 androidx.sqlite:sqlite-framework
+499942:46 androidx.room:room-runtime
+499989:47 com.google.android.gms:play-services-measurement-api
+500037:46 com.jakewharton.timber:timber
+500084:42 io.mockk:mockk-dsl-jvm
+500127:41 org.junit.platform:junit-platform-commons
+500169:42 io.mockk:mockk
+500212:42 io.mockk:mockk-dsl
+500255:42 io.mockk:mockk-common
+500298:46 org.opentest4j:opentest4j
+500345:41 org.junit.jupiter:junit-jupiter-api
+500387:46 org.apiguardian:apiguardian-api

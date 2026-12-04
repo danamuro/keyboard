@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:scrollbars="none"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end" android:id="@id/verticalColorTabImage" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginTop="@dimen/spacing_x_small" android:tint="@color/host_app_tab_color_selector" android:layout_marginEnd="@dimen/spacing_large" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/vertical_tab_text_size" android:textColor="@color/host_app_tab_color_selector" android:ellipsize="end" android:layout_gravity="end|bottom" android:id="@id/verticalColorTabLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_small" android:maxLines="1" android:fontFamily="@font/gilroy_semibold" android:layout_marginEnd="@dimen/spacing_large" />
+    <View android:layout_gravity="end" android:id="@id/verticalColorTabHint" android:background="@color/host_activity_primary_color" android:layout_width="4.0dp" android:layout_height="match_parent" />
+</merge>

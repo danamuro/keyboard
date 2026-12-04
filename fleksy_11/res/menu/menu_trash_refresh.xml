@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_action_ic_delete_black_48dp" android:id="@id/menu_delete" android:title="delete" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_action_autorenew" android:id="@id/menu_refresh" android:title="refresh" app:showAsAction="always" />
+</menu>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/setting_header" />
+    <FrameLayout android:orientation="vertical" android:id="@id/settingExpandedView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_x_large">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/vibration_seekbar_indicators_horizontal_margins" android:layout_marginEnd="@dimen/vibration_seekbar_indicators_horizontal_margins">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/settingKeypressVibrationOff" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:srcCompat="@drawable/ic_vibration_off" />
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/settingKeypressVibrationHaptic" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:srcCompat="@drawable/ic_vibration_haptic" />
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/settingKeypressVibrationLow" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:srcCompat="@drawable/ic_vibration_low" />
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/settingKeypressVibrationHigh" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:srcCompat="@drawable/ic_vibration_high" />
+        </LinearLayout>
+        <SeekBar android:id="@id/settingKeypressVibrationBar" android:paddingTop="@dimen/spacing_xx_large" android:paddingBottom="@dimen/spacing_large" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="3" android:progress="1" android:layout_marginStart="@dimen/settings_seek_bar_margin" android:layout_marginEnd="@dimen/settings_seek_bar_margin" />
+    </FrameLayout>
+</LinearLayout>

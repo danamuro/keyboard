@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/font_large" android:id="@id/layoutName" android:paddingTop="@dimen/language_layout_vertical_padding" android:paddingBottom="@dimen/language_layout_vertical_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/language_layout_start_padding" />
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end" android:id="@id/layoutCheckMark" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_settings_check_mark" />
+</merge>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/content_stats" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentTop="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_efficiency" android:padding="@dimen/settings_offset_min" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="1.0">
+        <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Menu" android:textStyle="bold" android:gravity="center_vertical" android:id="@id/nums_efficiency" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/nothing" android:layout_weight="1.0" />
+        <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Menu" android:gravity="center_vertical" android:id="@id/text_efficiency" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/typingEff" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_typos" android:padding="@dimen/settings_offset_min" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="1.0">
+        <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Menu" android:textStyle="bold" android:gravity="center_vertical" android:id="@id/nums_typos" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/nothing" android:layout_weight="1.0" />
+        <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Menu" android:gravity="center_vertical" android:id="@id/text_typos" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/typingTypos" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_keystrokes" android:padding="@dimen/settings_offset_min" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="1.0">
+        <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Menu" android:textStyle="bold" android:gravity="center_vertical" android:id="@id/nums_keystrokes" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/nothing" android:layout_weight="1.0" />
+        <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Menu" android:gravity="center_vertical" android:id="@id/text_keystrokes" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/typingStrokes" />
+    </LinearLayout>
+</LinearLayout>

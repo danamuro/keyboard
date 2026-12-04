@@ -1,0 +1,154 @@
+.class final Landroidx/emoji/widget/d;
+.super Ljava/lang/Object;
+.source "EmojiKeyListener.java"
+
+# interfaces
+.implements Landroid/text/method/KeyListener;
+
+
+# instance fields
+.field private final a:Landroid/text/method/KeyListener;
+
+
+# direct methods
+.method constructor <init>(Landroid/text/method/KeyListener;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Landroidx/emoji/widget/d;->a:Landroid/text/method/KeyListener;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final clearMetaKeyState(Landroid/view/View;Landroid/text/Editable;I)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Landroidx/emoji/widget/d;->a:Landroid/text/method/KeyListener;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1, p2, p3}, Landroid/text/method/KeyListener;->clearMetaKeyState(Landroid/view/View;Landroid/text/Editable;I)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final getInputType()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Landroidx/emoji/widget/d;->a:Landroid/text/method/KeyListener;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/text/method/KeyListener;->getInputType()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final onKeyDown(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
+    .locals 1
+
+    .line 1
+    invoke-static {p2, p3, p4}, Lb0/a;->d(Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-nez v0, :cond_1
+
+    .line 6
+    .line 7
+    iget-object v0, p0, Landroidx/emoji/widget/d;->a:Landroid/text/method/KeyListener;
+
+    .line 8
+    .line 9
+    invoke-interface {v0, p1, p2, p3, p4}, Landroid/text/method/KeyListener;->onKeyDown(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p1
+
+    .line 13
+    if-eqz p1, :cond_0
+
+    .line 14
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 17
+    goto :goto_1
+
+    .line 18
+    :cond_1
+    :goto_0
+    const/4 p1, 0x1
+
+    .line 19
+    :goto_1
+    return p1
+.end method
+
+.method public final onKeyOther(Landroid/view/View;Landroid/text/Editable;Landroid/view/KeyEvent;)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Landroidx/emoji/widget/d;->a:Landroid/text/method/KeyListener;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1, p2, p3}, Landroid/text/method/KeyListener;->onKeyOther(Landroid/view/View;Landroid/text/Editable;Landroid/view/KeyEvent;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    return p1
+.end method
+
+.method public final onKeyUp(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Landroidx/emoji/widget/d;->a:Landroid/text/method/KeyListener;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1, p2, p3, p4}, Landroid/text/method/KeyListener;->onKeyUp(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    return p1
+.end method

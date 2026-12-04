@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/host_activity_background_color" android:padding="@dimen/coins_fragment_padding" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/font_xx_large" android:textColor="@color/host_activity_secondary_color" android:gravity="center_horizontal" android:layout_gravity="center" android:id="@id/tvPurchaseTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/coins_activity_coins_earn_title" android:fontFamily="@font/gilroy_bold" android:layout_marginStart="@dimen/spacing_large" android:layout_marginEnd="@dimen/spacing_large" />
+        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_xxx_large">
+            <LinearLayout android:gravity="end|center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/font_x_large" android:textColor="@color/host_activity_primary_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10 coins" android:fontFamily="@font/gilroy_medium" android:layout_marginEnd="@dimen/spacing_normal" />
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/font_normal" android:textColor="@color/host_activity_secondary_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Watch it!" android:fontFamily="@font/gilroy_regular" android:layout_marginEnd="@dimen/spacing_normal" />
+            </LinearLayout>
+            <FrameLayout android:layout_gravity="center_vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <androidx.appcompat.widget.AppCompatButton android:textSize="@dimen/font_normal" android:textColor="@color/host_activity_background_color" android:gravity="center" android:id="@id/watchAdButton" android:background="@drawable/button_round_background" android:paddingTop="@dimen/spacing_small" android:paddingBottom="@dimen/spacing_small" android:layout_width="120.0dp" android:layout_height="wrap_content" android:minHeight="0.0dp" android:text="Watch ad" android:textAllCaps="true" android:layout_marginStart="@dimen/spacing_normal" android:backgroundTint="@color/host_activity_primary_color" />
+            </FrameLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_xxx_large">
+            <LinearLayout android:gravity="end|center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/font_x_large" android:textColor="@color/host_activity_primary_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1 coin" android:fontFamily="@font/gilroy_medium" android:layout_marginEnd="@dimen/spacing_normal" />
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/font_normal" android:textColor="@color/host_activity_secondary_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Spread the word" android:fontFamily="@font/gilroy_regular" android:layout_marginEnd="@dimen/spacing_normal" />
+            </LinearLayout>
+            <FrameLayout android:layout_gravity="center_vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <androidx.appcompat.widget.AppCompatButton android:textSize="@dimen/font_normal" android:textColor="@color/host_activity_background_color" android:gravity="center" android:id="@id/shareButton" android:background="@drawable/button_round_background" android:paddingTop="@dimen/spacing_small" android:paddingBottom="@dimen/spacing_small" android:layout_width="120.0dp" android:layout_height="wrap_content" android:minHeight="0.0dp" android:text="Share" android:textAllCaps="true" android:layout_marginStart="@dimen/spacing_normal" android:backgroundTint="@color/host_activity_primary_color" />
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

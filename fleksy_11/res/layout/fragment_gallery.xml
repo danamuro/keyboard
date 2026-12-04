@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/galleryCategories" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/gallery_categories_padding_top" android:layout_marginBottom="@dimen/spacing_x_small" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/galleryThemesPacks" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/spacing_normal" android:paddingEnd="@dimen/spacing_normal" android:nestedScrollingEnabled="false" />
+        <LinearLayout android:orientation="vertical" android:id="@id/galleryEmptyState" android:paddingTop="@dimen/spacing_xxx_large" android:paddingBottom="@dimen/spacing_xxx_large" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/spacing_xx_large" android:paddingEnd="@dimen/spacing_xx_large">
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/gallery_fragment_empty_state_label_text_size" android:textColor="@color/host_activity_secondary_color" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/gallery_fragment_emty_state_spacing" android:text="@string/gallery_fragment_empty_state_label" android:fontFamily="@font/gilroy_semibold" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/gallery_fragment_empty_state_sublabel_text_size" android:textColor="@color/host_activity_tertiary_color" android:gravity="center" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gallery_fragment_empty_state_sublabel" android:fontFamily="@font/gilroy_medium" />
+        </LinearLayout>
+        <ProgressBar android:layout_gravity="center_horizontal" android:id="@id/galleryProgressBar" android:padding="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminateTint="@color/host_activity_primary_color" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="center" android:layout_width="@dimen/theme_builder_hexa_preview_size" android:layout_height="@dimen/theme_builder_hexa_preview_size" android:layout_marginTop="@dimen/spacing_xx_large">
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="30.0dp" android:textColor="@color/dark_gray" android:gravity="center" android:layout_gravity="center_horizontal" android:background="@drawable/theme_builder_hexa_color_background" android:layout_width="match_parent" android:layout_height="match_parent" android:text="?" />
+        <View android:id="@id/themeBuilderColorHexaPreview" android:background="@drawable/round_background" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_xx_large" android:paddingStart="40.0dp" android:paddingEnd="40.0dp">
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/font_xx_large" android:textColor="@color/host_activity_secondary_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="#" />
+        <androidx.appcompat.widget.AppCompatEditText android:textColor="@color/host_activity_secondary_color" android:textColorHint="@color/darkgray" android:id="@id/themeBuilderHexaInput" android:padding="@dimen/spacing_small" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="@string/theme_builder_hexa_input_hint" android:maxLength="6" android:layout_weight="1.0" android:inputType="textCapCharacters" android:backgroundTint="@color/host_activity_secondary_color" />
+    </LinearLayout>
+</merge>

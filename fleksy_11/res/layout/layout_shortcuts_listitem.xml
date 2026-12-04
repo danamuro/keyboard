@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/shortcut_content" android:paddingLeft="15.0dp" android:paddingTop="10.0dp" android:paddingRight="15.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="1.0" android:animateLayoutChanges="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/trash" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_action_ic_delete_black_48dp" />
+    <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Medium" android:gravity="center_vertical" android:id="@id/shortcut_short" android:layout_width="wrap_content" android:layout_height="match_parent" android:singleLine="true" />
+    <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Medium" android:gravity="right|center" android:id="@id/shortcut_long" android:layout_width="0.0dp" android:layout_height="match_parent" android:singleLine="true" android:layout_weight="1.0" android:alpha="0.66" />
+    <ImageView android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_action_ic_delete_black_48dp" />
+</LinearLayout>

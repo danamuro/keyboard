@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/settingView" android:paddingBottom="@dimen/settings_view_footer_padding_bottom" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/settingViewBackButton" android:padding="@dimen/settings_back_button_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_settings_back_button" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/font_xx_large" android:textColor="@color/palette_indigo" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/settingsViewCategoryLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAllCaps="true" android:layout_marginStart="@dimen/spacing_x_small" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/settingsRecyclerView" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:layout_gravity="bottom" android:id="@id/bottomGradient" android:layout_width="match_parent" android:layout_height="24.0dp" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/font_normal" android:gravity="center" android:id="@id/settingsFooter" android:paddingTop="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/gilroy_bold" android:paddingStart="@dimen/spacing_xx_large" android:paddingEnd="@dimen/spacing_xx_large" />
+</LinearLayout>

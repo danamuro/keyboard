@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="achievement_activity_item_locked_text_color">@color/dimgray</color>
+    <color name="achievement_activity_item_unlocked_text_color">@color/lightcyan</color>
+    <color name="app_store_disabled_background">#000000</color>
+    <color name="app_store_separator_color">#424242</color>
+    <color name="background_color">#121212</color>
+    <color name="card_background_outline_color">#00000000</color>
+    <color name="dictionary_activity_input_hint_color">#99d0f3f2</color>
+    <color name="fapp_store_activity_title_color">@color/blackgray</color>
+    <color name="gallery_fragment_divider_color">#424242</color>
+    <color name="host_activity_background_color">@color/blackgray</color>
+    <color name="host_activity_drawer_background_color_end">@color/blackgray</color>
+    <color name="host_activity_drawer_background_color_start">@color/blackgray</color>
+    <color name="host_activity_primary_color">@color/hotpink</color>
+    <color name="host_activity_primary_color_50">@color/hotpink50</color>
+    <color name="host_activity_reversed_background_color">@color/white</color>
+    <color name="host_activity_secondary_color">@color/lightcyan</color>
+    <color name="host_activity_tertiary_color">@color/white</color>
+    <color name="login_dialog_later_button_color">@color/darkgray</color>
+    <color name="primary_color">#ff6da8</color>
+    <color name="secondary_button_outline_color">@color/dimgray</color>
+    <color name="secondary_color">#d0f3f2</color>
+    <color name="tertiary_color">#d8d8d8</color>
+</resources>

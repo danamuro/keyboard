@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/buttonContainer" android:layout_width="@dimen/keyboard_predictions_height" android:layout_height="match_parent" android:foregroundGravity="center">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/appsButton" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_extensions_dots" android:scaleType="fitCenter" android:soundEffectsEnabled="false" app:layout_constrainedHeight="true" app:layout_constrainedWidth="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/predictions_container" android:layout_width="0.0dp" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/buttonContainer" app:layout_constraintTop_toTopOf="parent" />
+    <co.thingthing.fleksy.core.topbar.NestedScrollableHost android:layout_width="0.0dp" android:layout_height="0.0dp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/buttonContainer" app:layout_constraintTop_toTopOf="parent">
+        <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/appsRecyclerView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+    </co.thingthing.fleksy.core.topbar.NestedScrollableHost>
+</merge>

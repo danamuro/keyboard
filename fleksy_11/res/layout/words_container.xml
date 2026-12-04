@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dp" android:textColor="@color/black" android:gravity="center" android:id="@id/word_left" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+    <TextView android:textSize="16.0dp" android:textColor="@color/black" android:gravity="center" android:id="@id/word_middle" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+    <TextView android:textSize="16.0dp" android:textColor="@color/black" android:gravity="center" android:id="@id/word_right" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+</merge>

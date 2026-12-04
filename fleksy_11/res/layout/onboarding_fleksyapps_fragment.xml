@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/charcoal" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_width="match_parent" android:layout_height="wrap_content" app:srcCompat="@drawable/onboarding_fleksyapps_grid_illustration" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/onboarding_activity_subtitle_text_size" android:textColor="@color/onboarding_activity_text_color" android:gravity="center" android:layout_width="match_parent" android:layout_height="0.0dp" android:text="@string/onboarding_activity_fapps_subtitle" android:layout_weight="1.0" android:fontFamily="@font/gilroy_semibold" android:paddingStart="@dimen/onboarding_activity_subtitle_padding" android:paddingEnd="@dimen/onboarding_activity_subtitle_padding" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/onboarding_activity_title_text_size" android:textColor="@color/white" android:gravity="center" android:padding="@dimen/spacing_xxx_large" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_xxx_large" android:text="@string/onboarding_activity_fapps_title" android:fontFamily="@font/gilroy_semibold" />
+</LinearLayout>
