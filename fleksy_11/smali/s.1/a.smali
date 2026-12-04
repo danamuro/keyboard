@@ -1001,6 +1001,21 @@
 
     .line 463
     :cond_17
+    instance-of p2, v0, Lco/thingthing/fleksy/core/topbar/extensions/ExtensionBar$Launcher;
+
+    if-eqz p2, :cond_goto8
+
+    new-instance p1, Lco/thingthing/fleksy/core/topbar/extensions/LauncherExtensionBar;
+
+    invoke-virtual {v2}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Lco/thingthing/fleksy/core/topbar/extensions/LauncherExtensionBar;-><init>(Landroid/content/Context;)V
+
+    invoke-virtual {v2, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+
+    :cond_goto8
     :goto_8
     return-void
 .end method

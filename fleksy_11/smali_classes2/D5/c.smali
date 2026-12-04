@@ -423,8 +423,19 @@
     .line 78
     if-eq v5, v6, :cond_4
 
+    const/4 v6, 0x5
+
+    if-eq v5, v6, :cond_launcher
+
     .line 79
     .line 80
+    goto :goto_0
+
+    :cond_launcher
+    sget-object v5, Lco/thingthing/fleksy/core/topbar/extensions/ExtensionBar$Launcher;->INSTANCE:Lco/thingthing/fleksy/core/topbar/extensions/ExtensionBar$Launcher;
+
+    invoke-virtual {v3, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     goto :goto_0
 
     .line 81

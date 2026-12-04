@@ -20,8 +20,16 @@ Construir un APK funcional basado en **Fleksy 11.0.0** (`Fleksy+fast+emoji+keybo
 
 ## Bitácora de cambios y soluciones
 1. **Soporte Español Latinoamérica (`es-LA`) + Selector de idiomas offline:**
-   - Descargados `resourceArchive-es-LA.jet` y `highlights-es-LA.json` de `https://github.com/karlding/fleksy-language-packs` en `fleksy_11/assets/encrypted/`.
+   - Actualizado `resourceArchive-es-LA.jet` (4.70 MB) y `highlights-es-LA.json` (84 KB) con la versión moderna extraída de `10.2.7` en MuMuPlayer (`tmp/mumu_langs/`) en `fleksy_11/assets/encrypted/`.
    - Actualizado `fleksy_11/assets/encrypted/encrypted.index` agregando `resourceArchive-es-LA.jet`.
    - Parcheado `FleksyLanguageController$languagesViewListener$1$getAllLanguages$1$1.smali` para usar un `HashMap` vacío cuando el servidor cloud devuelve `null` (evitando el error `"Failed to load cloud languages"`).
    - Parcheado `FleksyLanguageController$languagesViewListener$1$getAllLanguages$1$1$1.smali` para usar `p1.keySet()` (idiomas locales de `availableResources`) cuando el mapa cloud está vacío.
    - Parcheado `FleksyLanguageSettings.smali` (`getAvailableLanguages`) para incluir siempre `"es-LA"` como idioma disponible/descargado junto a `"en-US"`.
+2. **Barra clásica de sugerencias (`SuggestionsPanel`) activada (sin `suggestionGestures`):**
+   - En `Fleksy.smali` (`FeaturesConfiguration`), cambiado `suggestions` de `0x0` (`false`) a `0x1` (`true`) y la máscara `v25` de `0x42` a `0x40` para mantener `suggestionGestures = false` (`v18 = 0x0`), conservando visible `SuggestionsPanel` con el flujo estándar de swipes de v11 (`deshacer → aprender → olvidar`).
+3. **Extensión `Launcher` restaurada desde `10.2.7`:**
+   - Agregado permiso `QUERY_ALL_PACKAGES` en `AndroidManifest.xml` para compatibilidad con Android 11+.
+   - Agregada entrada `extension_key_launcher` en `fleksy_11/assets/extensions.json`.
+   - Agregado `LAUNCHER` en `LD5/g.smali`, `LD5/c$a.smali`, `LD5/c.smali` y `ExtensionBar$Launcher.smali`.
+   - Implementado `LauncherExtensionBar.smali` (+ listeners) con guardado de hasta 7 apps en `SharedPreferences`, botón `+` para fijar la app actual (capturada desde `KeyboardService.smali`), toque para abrir y pulsación larga para quitar.
+   - Conectado en `Ls/a.smali` (`TopBarPanel` adapter).

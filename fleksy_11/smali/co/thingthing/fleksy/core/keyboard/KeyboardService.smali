@@ -1499,6 +1499,8 @@
     .line 38
     invoke-direct {v1, v0}, Lco/thingthing/fleksy/core/bus/events/ServiceEvent$PackageNameChanged;-><init>(Ljava/lang/String;)V
 
+    sput-object v0, Lco/thingthing/fleksy/core/topbar/extensions/LauncherExtensionBar;->currentPackage:Ljava/lang/String;
+
     .line 39
     .line 40
     .line 41

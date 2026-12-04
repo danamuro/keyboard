@@ -146,5 +146,21 @@
     .line 51
     .line 52
     :catch_3
+    :try_start_4
+    sget-object v0, LD5/c$a;->a:[I
+
+    sget-object v1, LD5/g;->LAUNCHER:LD5/g;
+
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    const/4 v2, 0x5
+
+    aput v2, v0, v1
+    :try_end_4
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
+
+    :catch_4
     return-void
 .end method

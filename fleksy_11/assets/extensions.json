@@ -27,6 +27,19 @@
       "slot_cost": 1
     },
     {
+      "key": "extension_key_launcher",
+      "title": "extension_key_launcher_title",
+      "description": "extension_key_launcher_description",
+      "design": {
+        "icon": "",
+        "icon_class": "icon_done2",
+        "color": "#F46321"
+      },
+      "bar": true,
+      "slot_cost": 1,
+      "allows_multiples": true
+    },
+    {
       "key": "extension_key_hotkeys",
       "title": "extension_key_hotkeys_title",
       "description": "extension_key_hotkeys_description",

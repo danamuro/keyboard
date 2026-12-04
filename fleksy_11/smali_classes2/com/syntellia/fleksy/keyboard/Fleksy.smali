@@ -1993,7 +1993,7 @@
     .line 77
     new-instance v8, Lco/thingthing/fleksy/core/keyboard/KeyboardConfiguration$FeaturesConfiguration;
 
-    const/16 v17, 0x0
+    const/16 v17, 0x1
 
     const/16 v18, 0x0
 
@@ -2023,7 +2023,7 @@
 
     if-eqz v1, :cond_11
 
-    const/16 v25, 0x42
+    const/16 v25, 0x40
 
     const/16 v36, 0x0
 

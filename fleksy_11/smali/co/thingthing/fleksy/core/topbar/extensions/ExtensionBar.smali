@@ -11,7 +11,8 @@
         Lco/thingthing/fleksy/core/topbar/extensions/ExtensionBar$Predictions;,
         Lco/thingthing/fleksy/core/topbar/extensions/ExtensionBar$Numbers;,
         Lco/thingthing/fleksy/core/topbar/extensions/ExtensionBar$Editor;,
-        Lco/thingthing/fleksy/core/topbar/extensions/ExtensionBar$HotKeys;
+        Lco/thingthing/fleksy/core/topbar/extensions/ExtensionBar$HotKeys;,
+        Lco/thingthing/fleksy/core/topbar/extensions/ExtensionBar$Launcher;
     }
 .end annotation
 

@@ -22,6 +22,8 @@
 
 .field public static final enum HOTKEYS:LD5/g;
 
+.field public static final enum LAUNCHER:LD5/g;
+
 .field public static final enum NUMBERS:LD5/g;
 
 .field public static final enum POPS:LD5/g;
@@ -46,7 +48,7 @@
     .locals 3
 
     .line 1
-    const/4 v0, 0x6
+    const/4 v0, 0x7
 
     .line 2
     new-array v0, v0, [LD5/g;
@@ -118,7 +120,12 @@
     aput-object v2, v0, v1
 
     .line 33
-    .line 34
+    const/4 v1, 0x6
+
+    sget-object v2, LD5/g;->LAUNCHER:LD5/g;
+
+    aput-object v2, v0, v1
+
     return-object v0
 .end method
 
@@ -335,6 +342,22 @@
     .line 104
     .line 105
     sput-object v0, LD5/g;->EDITOR:LD5/g;
+
+    new-instance v0, LD5/g;
+
+    const-string v1, "extension_key_launcher"
+
+    invoke-static {v1}, Li7/h;->x(Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v1
+
+    const-string v2, "LAUNCHER"
+
+    const/4 v3, 0x6
+
+    invoke-direct {v0, v2, v3, v1}, LD5/g;-><init>(Ljava/lang/String;ILjava/util/List;)V
+
+    sput-object v0, LD5/g;->LAUNCHER:LD5/g;
 
     .line 106
     .line 107
