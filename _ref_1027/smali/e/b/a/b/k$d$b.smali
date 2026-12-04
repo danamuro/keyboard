@@ -1,0 +1,69 @@
+.class final enum Le/b/a/b/k$d$b;
+.super Le/b/a/b/k$d;
+.source "Types.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Le/b/a/b/k$d;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x4008
+    name = null
+.end annotation
+
+
+# direct methods
+.method constructor <init>(Ljava/lang/String;I)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 1
+    invoke-direct {p0, p1, p2, v0}, Le/b/a/b/k$d;-><init>(Ljava/lang/String;ILe/b/a/b/k$a;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method b(Ljava/lang/reflect/Type;)Ljava/lang/reflect/Type;
+    .locals 1
+
+    .line 1
+    instance-of v0, p1, Ljava/lang/Class;
+
+    if-eqz v0, :cond_0
+
+    .line 2
+    check-cast p1, Ljava/lang/Class;
+
+    invoke-static {p1}, Le/b/a/b/k;->f(Ljava/lang/Class;)Ljava/lang/Class;
+
+    move-result-object p1
+
+    return-object p1
+
+    .line 3
+    :cond_0
+    new-instance v0, Le/b/a/b/k$c;
+
+    invoke-direct {v0, p1}, Le/b/a/b/k$c;-><init>(Ljava/lang/reflect/Type;)V
+
+    return-object v0
+.end method
+
+.method e(Ljava/lang/reflect/Type;)Ljava/lang/reflect/Type;
+    .locals 0
+
+    if-eqz p1, :cond_0
+
+    return-object p1
+
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 1
+    throw p1
+.end method

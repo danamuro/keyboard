@@ -1,0 +1,206 @@
+@font-face {
+	font-family: 'fliconsettings';
+	src: url('../fonts/fliconsettings.eot?o6oszo');
+	src: url('../fonts/fliconsettings.eot?o6oszo#iefix') format('embedded-opentype'),
+	url('../fonts/fliconsettings.woff2?o6oszo') format('woff2'),
+	url('../fonts/fliconsettings.ttf?o6oszo') format('truetype'),
+	url('../fonts/fliconsettings.woff?o6oszo') format('woff'),
+	url('../fonts/fliconsettings.svg?o6oszo#fliconsettings') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+	font-family: 'fliconsettings';
+	speak: none;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	line-height: 1;
+
+	/* Better Font Rendering =========== */
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+.icon-logo:before {
+	content: "\e900";
+}
+
+.icon-evangelist:before {
+	content: "\e901";
+}
+
+.icon-duration:before {
+	content: "\e627";
+}
+
+.icon-volume:before {
+	content: "\e628";
+}
+
+.icon-vibration:before {
+	content: "\e629";
+}
+
+.icon-vibration_space:before {
+	content: "\e62a";
+}
+
+.icon-device:before {
+	content: "\e623";
+}
+
+.icon-gmail:before {
+	content: "\e624";
+}
+
+.icon-sms:before {
+	content: "\e625";
+}
+
+.icon-facebook:before {
+	content: "\e626";
+}
+
+.icon-plus:before {
+	content: "\e61c";
+}
+
+.icon-minus:before {
+	content: "\e61d";
+}
+
+.icon-badges_ios:before {
+	content: "\e61e";
+}
+
+.icon-download:before {
+	content: "\e61f";
+}
+
+.icon-share:before {
+	content: "\e620";
+}
+
+.icon-refresh2:before {
+	content: "\e621";
+}
+
+.icon-delete:before {
+	content: "\e622";
+}
+
+.icon-menu:before {
+	content: "\e615";
+}
+
+.icon-menu_close:before {
+	content: "\e616";
+}
+
+.icon-details:before {
+	content: "\e617";
+}
+
+.icon-refresh:before {
+	content: "\e618";
+}
+
+.icon-dropdown:before {
+	content: "\e619";
+}
+
+.icon-dropup:before {
+	content: "\e61b";
+}
+
+.icon-back:before {
+	content: "\e61a";
+}
+
+.icon-bell_on:before {
+	content: "\e600";
+}
+
+.icon-bell_off:before {
+	content: "\e606";
+}
+
+.icon-dictionary:before {
+	content: "\e601";
+}
+
+.icon-cloud:before {
+	content: "\e602";
+}
+
+.icon-dictionary_learn:before {
+	content: "\e603";
+}
+
+.icon-dictionary_forget:before {
+	content: "\e604";
+}
+
+.icon-infographic:before {
+	content: "\e605";
+}
+
+.icon-twitter:before {
+	content: "\e607";
+}
+
+.icon-badge:before {
+	content: "\e608";
+}
+
+.icon-profile:before {
+	content: "\e609";
+}
+
+.icon-swipe:before {
+	content: "\e60a";
+}
+
+.icon-arrow:before {
+	content: "\e60b";
+}
+
+.icon-upgrade:before {
+	content: "\e60d";
+}
+
+.icon-upload:before {
+	content: "\e60c";
+}
+
+.icon-settings:before {
+	content: "\e60e";
+}
+
+.icon-feedback:before {
+	content: "\e60f";
+}
+
+.icon-languages:before {
+	content: "\e610";
+}
+
+.icon-languages2:before {
+	content: "\e611";
+}
+
+.icon-tutorial:before {
+	content: "\e612";
+}
+
+.icon-padlock:before {
+	content: "\e613";
+}
+
+.icon-restore:before {
+	content: "\e614";
+}
+

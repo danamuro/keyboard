@@ -1,0 +1,1657 @@
+{
+  "Darkside": {
+    "name": "Darkside",
+    "colors": {
+      "crack": "#000000",
+      "crack_caps": "#34A0C2",
+      "homerow": "#353535",
+      "border_btn": "#000000",
+      "outer_btn": "#191919",
+      "inner_btn": "#242424",
+      "press_btn": "#34A0C2",
+      "letters": "#E1E1E1",
+      "tile": "#C84B4B4B",
+      "dimmed": "#242424",
+      "candy": "#656565",
+      "candyfocus": "#34A0C2",
+      "swipe": "#34A0C2",
+      "swipe_caps": "#E1E1E1"
+    },
+    "background": {
+      "gradient": [
+        "#191919"
+      ]
+    }
+  },
+  "Jet Black": {
+    "name": "New Black",
+    "colors": {
+      "homerow": "#55FFFFFF",
+      "outer_btn": "#55A3A3A3",
+      "inner_btn": "#55A3A3A3",
+      "press_btn": "#73000000",
+      "shade_btn": "#73000000",
+      "letters": "#E1E1E1",
+      "tile": "#A6A3A3A3",
+      "dimmed": "#80E1E1E1",
+      "candy": "#80E1E1E1",
+      "candyfocus": "#E1E1E1",
+      "swipe": "#1DFFFFFF",
+      "swipe_caps": "#1DFFFFFF"
+    },
+    "background": {
+      "gradient": [
+        "#323232",
+        "#191919"
+      ]
+    }
+  },
+  "Blueberry": {
+    "name": "Blueberry",
+    "promo": true,
+    "colors": {
+      "crack": "#22799C",
+      "crack_caps": "#E1E1E1",
+      "homerow": "#22799C",
+      "border_btn": "#E1E1E1",
+      "outer_btn": "#135670",
+      "inner_btn": "#1F5F77",
+      "press_btn": "#C5C5C5",
+      "letters": "#E1E1E1",
+      "tile": "#22799C",
+      "dimmed": "#1F5F77",
+      "candy": "#368DB0",
+      "candyfocus": "#E1E1E1",
+      "swipe": "#E1E1E1",
+      "swipe_caps": "#22799C"
+    },
+    "background": {
+      "gradient": [
+        "#135670"
+      ]
+    }
+  },
+  "Chameleon": {
+    "name": "Chameleon",
+    "extra": "Chameleon",
+    "colors": {
+      "homerow": "#00000000",
+      "outer_btn": "#00000000",
+      "inner_btn": "#00000000",
+      "press_btn": "#00000000",
+      "shade_btn": "#00000000",
+      "letters": "#00000000",
+      "tile": "#00000000",
+      "dimmed": "#00000000",
+      "candy": "#00000000",
+      "candyfocus": "#00000000",
+      "swipe": "#00000000",
+      "swipe_caps": "#00000000"
+    }
+  },
+  "Classical": {
+    "name": "Classical",
+    "extra": "Rainbow",
+    "colors": {
+      "crack": "#000000",
+      "crack_caps": "#E1E1E1",
+      "homerow": "#353535",
+      "border_btn": "#000000",
+      "outer_btn": "#191919",
+      "inner_btn": "#242424",
+      "press_btn": "#E1E1E1",
+      "letters": "#E1E1E1",
+      "tile": "#C84B4B4B",
+      "dimmed": "#242424",
+      "candy": "#656565",
+      "candyfocus": "#E1E1E1",
+      "swipe": "#E1E1E1",
+      "swipe_caps": "#000000"
+    },
+    "background": {
+      "gradient": [
+        "#191919"
+      ]
+    }
+  },
+  "Gold Member": {
+    "name": "Gold Member",
+    "extra": "Twinkles",
+    "colors": {
+      "crack": "#957f4f",
+      "crack_caps": "#816118",
+      "homerow": "#c7a04a",
+      "border_btn": "#957f4f",
+      "outer_btn": "#e3cb95",
+      "inner_btn": "#e3c278",
+      "press_btn": "#957f4f",
+      "letters": "#816118",
+      "tile": "#c7a04a",
+      "dimmed": "#e3c278",
+      "candy": "#656565",
+      "candyfocus": "#816118",
+      "swipe": "#e3c278",
+      "swipe_caps": "#e3c278"
+    },
+    "background": {
+      "gradient": [
+        "#e3cb95"
+      ]
+    }
+  },
+  "Forrest Green": {
+    "name": "Forest Green",
+    "promo": true,
+    "colors": {
+      "crack": "#229C79",
+      "crack_caps": "#E1E1E1",
+      "homerow": "#229C79",
+      "border_btn": "#E1E1E1",
+      "outer_btn": "#137056",
+      "inner_btn": "#1F775F",
+      "press_btn": "#C5C5C5",
+      "letters": "#E1E1E1",
+      "tile": "#229C79",
+      "dimmed": "#1F775F",
+      "candy": "#36B08D",
+      "candyfocus": "#E1E1E1",
+      "swipe": "#E1E1E1",
+      "swipe_caps": "#229C79"
+    },
+    "background": {
+      "gradient": [
+        "#137056"
+      ]
+    }
+  },
+  "Deep Blue": {
+    "name": "Deep Blue",
+    "colors": {
+      "homerow": "#55FFFFFF",
+      "outer_btn": "#55A3A3A3",
+      "inner_btn": "#55A3A3A3",
+      "press_btn": "#73000000",
+      "shade_btn": "#73000000",
+      "letters": "#E1E1E1",
+      "tile": "#A6A3A3A3",
+      "dimmed": "#80E1E1E1",
+      "candy": "#80E1E1E1",
+      "candyfocus": "#E1E1E1",
+      "swipe": "#1DFFFFFF",
+      "swipe_caps": "#1DFFFFFF"
+    },
+    "background": {
+      "gradient": [
+        "#08404c",
+        "#091e48"
+      ]
+    }
+  },
+  "Key Lime": {
+    "name": "Key Lime",
+    "colors": {
+      "homerow": "#4dffffff",
+      "outer_btn": "#33ffffff",
+      "inner_btn": "#33ffffff",
+      "press_btn": "#4d000000",
+      "shade_btn": "#4d000000",
+      "letters": "#404040",
+      "tile": "#80f5f5f5",
+      "dimmed": "#80404040",
+      "candy": "#80404040",
+      "candyfocus": "#404040",
+      "swipe": "#1ddddddd",
+      "swipe_caps": "#1ddddddd"
+    },
+    "background": {
+      "gradient": [
+        "#a4e786",
+        "#5ad427"
+      ]
+    }
+  },
+  "Sun Kiss": {
+    "name": "Sun Kiss",
+    "colors": {
+      "homerow": "#4dffffff",
+      "outer_btn": "#33ffffff",
+      "inner_btn": "#33ffffff",
+      "press_btn": "#4d000000",
+      "shade_btn": "#4d000000",
+      "letters": "#404040",
+      "tile": "#80f5f5f5",
+      "dimmed": "#80404040",
+      "candy": "#80404040",
+      "candyfocus": "#404040",
+      "swipe": "#1ddddddd",
+      "swipe_caps": "#1ddddddd"
+    },
+    "background": {
+      "gradient": [
+        "#ff9500",
+        "#ff5e3a"
+      ]
+    }
+  },
+  "Hot Pink": {
+    "name": "Hot Pink",
+    "colors": {
+      "homerow": "#55FFFFFF",
+      "outer_btn": "#55A3A3A3",
+      "inner_btn": "#55A3A3A3",
+      "press_btn": "#73000000",
+      "shade_btn": "#73000000",
+      "letters": "#E1E1E1",
+      "tile": "#A6A3A3A3",
+      "dimmed": "#80E1E1E1",
+      "candy": "#80E1E1E1",
+      "candyfocus": "#E1E1E1",
+      "swipe": "#1DFFFFFF",
+      "swipe_caps": "#1DFFFFFF"
+    },
+    "background": {
+      "gradient": [
+        "#c2185b"
+      ]
+    }
+  },
+  "Purple Haze": {
+    "name": "Purple Haze",
+    "colors": {
+      "homerow": "#55FFFFFF",
+      "outer_btn": "#55A3A3A3",
+      "inner_btn": "#55A3A3A3",
+      "press_btn": "#73000000",
+      "shade_btn": "#73000000",
+      "letters": "#E1E1E1",
+      "tile": "#A6A3A3A3",
+      "dimmed": "#80E1E1E1",
+      "candy": "#80E1E1E1",
+      "candyfocus": "#E1E1E1",
+      "swipe": "#1DFFFFFF",
+      "swipe_caps": "#1DFFFFFF"
+    },
+    "background": {
+      "gradient": [
+        "#321240",
+        "#171636"
+      ]
+    }
+  },
+  "Red Snapper": {
+    "name": "Red Snapper",
+    "colors": {
+      "crack": "#c0392b",
+      "crack_caps": "#781309",
+      "homerow": "#c0392b",
+      "border_btn": "#781309",
+      "outer_btn": "#e74c3c",
+      "inner_btn": "#ce4637",
+      "press_btn": "#781309",
+      "letters": "#E1E1E1",
+      "tile": "#c0392b",
+      "dimmed": "#ce4637",
+      "candy": "#781309",
+      "candyfocus": "#E1E1E1",
+      "swipe": "#781309",
+      "swipe_caps": "#c0392b"
+    },
+    "background": {
+      "gradient": [
+        "#e74c3c"
+      ]
+    }
+  },
+  "Blood Red": {
+    "name": "Blood Red",
+    "colors": {
+      "homerow": "#55FFFFFF",
+      "outer_btn": "#55A3A3A3",
+      "inner_btn": "#55A3A3A3",
+      "press_btn": "#73000000",
+      "shade_btn": "#73000000",
+      "letters": "#E1E1E1",
+      "tile": "#A6A3A3A3",
+      "dimmed": "#80E1E1E1",
+      "candy": "#80E1E1E1",
+      "candyfocus": "#E1E1E1",
+      "swipe": "#1DFFFFFF",
+      "swipe_caps": "#1DFFFFFF"
+    },
+    "background": {
+      "gradient": [
+        "#e51c23",
+        "#b0120a"
+      ]
+    }
+  },
+  "Specialty": {
+    "name": "Specialty",
+    "extra": "Rainbow",
+    "colors": {
+      "crack": "#ffffff",
+      "crack_caps": "#404040",
+      "homerow": "#c5c5c5",
+      "border_btn": "#ffffff",
+      "outer_btn": "#e1e1e1",
+      "inner_btn": "#d4d4d4",
+      "press_btn": "#404040",
+      "letters": "#404040",
+      "tile": "#C84B4B4B",
+      "dimmed": "#d4d4d4",
+      "candy": "#a5a5a5",
+      "candyfocus": "#404040",
+      "swipe": "#404040",
+      "swipe_caps": "#ffffff"
+    },
+    "background": {
+      "gradient": [
+        "#e1e1e1"
+      ]
+    }
+  },
+  "Teal Dream": {
+    "name": "Teal Dream",
+    "promo": true,
+    "colors": {
+      "crack": "#3e8c81",
+      "crack_caps": "#267469",
+      "homerow": "#3e8c81",
+      "border_btn": "#267469",
+      "outer_btn": "#60a99f",
+      "inner_btn": "#56a99d",
+      "press_btn": "#267469",
+      "letters": "#E1E1E1",
+      "tile": "#3e8c81",
+      "dimmed": "#56a99d",
+      "candy": "#267469",
+      "candyfocus": "#E1E1E1",
+      "swipe": "#267469",
+      "swipe_caps": "#3e8c81"
+    },
+    "background": {
+      "gradient": [
+        "#60a99f"
+      ]
+    }
+  },
+  "Liquid Sky": {
+    "name": "Liquid Sky",
+    "colors": {
+      "homerow": "#99ffffff",
+      "outer_btn": "#73F5F5F5",
+      "inner_btn": "#73F5F5F5",
+      "press_btn": "#73666666",
+      "shade_btn": "#73666666",
+      "letters": "#404040",
+      "tile": "#BFF5F5F5",
+      "dimmed": "#80404040",
+      "candy": "#80404040",
+      "candyfocus": "#404040",
+      "swipe": "#1d888888",
+      "swipe_caps": "#1d888888"
+    },
+    "background": {
+      "gradient": [
+        "#80c8ba",
+        "#a1c0e5"
+      ]
+    }
+  },
+  "True Black": {
+    "name": "True Black",
+    "promo": true,
+    "colors": {
+      "homerow": "#25ffffff",
+      "outer_btn": "#25888888",
+      "inner_btn": "#25888888",
+      "press_btn": "#00000000",
+      "shade_btn": "#00000000",
+      "letters": "#cdcdcd",
+      "tile": "#A6A3A3A3",
+      "dimmed": "#80e1e1e1",
+      "candy": "#80e1e1e1",
+      "candyfocus": "#cdcdcd",
+      "swipe": "#1d888888",
+      "swipe_caps": "#1d888888"
+    },
+    "background": {
+      "gradient": [
+        "#000000"
+      ]
+    }
+  },
+  "Lightside": {
+    "name": "Lightside",
+    "colors": {
+      "crack": "#ffffff",
+      "crack_caps": "#34a0c2",
+      "homerow": "#c5c5c5",
+      "border_btn": "#ffffff",
+      "outer_btn": "#e1e1e1",
+      "inner_btn": "#d4d4d4",
+      "press_btn": "#34a0c2",
+      "letters": "#404040",
+      "tile": "#C84B4B4B",
+      "dimmed": "#d4d4d4",
+      "candy": "#a5a5a5",
+      "candyfocus": "#34a0c2",
+      "swipe": "#34a0c2",
+      "swipe_caps": "#404040"
+    },
+    "background": {
+      "gradient": [
+        "#e1e1e1"
+      ]
+    }
+  },
+  "Fresh": {
+    "name": "Fresh",
+    "color": "white",
+    "style": "gradient",
+    "colors": {
+      "homerow": "#fff8f8f8",
+      "outer_btn": "#ffffffff",
+      "inner_btn": "#ffffffff",
+      "press_btn": "#fff8f8f8",
+      "shade_btn": "#7ee8e8e8",
+      "letters": "#ff322659",
+      "tile": "#ffd0f3f2",
+      "dimmed": "#ff322659",
+      "candy": "#ff322659",
+      "candyfocus": "#ff322659",
+      "swipe": "#ff1d8888",
+      "swipe_caps": "#ff1d8888"
+    },
+    "background": {
+      "gradient": [
+                   "#ffffff"
+                   ]
+    },
+    "icons": {
+      "tile": ""
+    },
+  },
+  "New Light": {
+    "name": "New Light",
+    "colors": {
+      "homerow": "#99ffffff",
+      "outer_btn": "#73F5F5F5",
+      "inner_btn": "#73F5F5F5",
+      "press_btn": "#73666666",
+      "shade_btn": "#73666666",
+      "letters": "#404040",
+      "tile": "#A6A3A3",
+      "dimmed": "#80404040",
+      "candy": "#80404040",
+      "candyfocus": "#404040",
+      "swipe": "#1d888888",
+      "swipe_caps": "#1d888888"
+    },
+    "background": {
+      "gradient": [
+        "#d4d4d4"
+      ]
+    }
+  },
+  "Sunflower": {
+    "name": "Sunflower",
+    "colors": {
+      "homerow": "#4dffffff",
+      "outer_btn": "#33ffffff",
+      "inner_btn": "#33ffffff",
+      "press_btn": "#4d000000",
+      "shade_btn": "#4d000000",
+      "letters": "#404040",
+      "tile": "#80f5f5f5",
+      "dimmed": "#80404040",
+      "candy": "#80404040",
+      "candyfocus": "#404040",
+      "swipe": "#1ddddddd",
+      "swipe_caps": "#1ddddddd"
+    },
+    "background": {
+      "gradient": [
+        "#ffeb3b",
+        "#fbc02d"
+      ]
+    }
+  },
+  "WS01": {
+    "name": "Wintersports01",
+    "key": "WS01",
+    "colors": {
+      "homerow" : "#4DFFFFFF",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#F5A623",
+      "shade_btn" : "#F5A623",
+      "letters" : "#0B1834",
+      "tile" : "#F5A623",
+      "dimmed" : "#800B1834",
+      "candy" : "#800B1834",
+      "candyfocus" : "#0B1834",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF"
+    },
+    "background": {
+      "gradient": [
+                   "#f5f4f0"
+                   ],
+      "image": "wintersports01.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "special": [
+                {
+                "sounds": {
+                "backspace": "FL_Swipe_wintersports1.caf",
+                "click": "FL_TAP_wintersports1.caf",
+                "vertical_swipe": "FL_Swipe_wintersports1.caf"
+                }
+                }
+                ],
+    "icons": {
+      "tile": ""
+    },
+  },
+  "WS02": {
+    "name": "Wintersports02",
+    "key": "WS02",
+    "colors": {
+      "homerow" : "#00FFFFFF",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#8FA8AC",
+      "shade_btn" : "#8FA8AC",
+      "letters" : "#0B1834",
+      "tile" : "#8FA8AC",
+      "dimmed" : "#800B1834",
+      "candy" : "#800B1834",
+      "candyfocus" : "#0B1834",
+      "swipe" : "#1DFFFFFF",
+      "swipe_caps" : "#1DFFFFFF",
+      "tile_letters":"#D4FFFFFF"
+    },
+    "background": {
+      "gradient": [
+                   "#d9d3cd"
+                   ],
+      "image": "wintersports02.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons": {
+      "tile": ""
+    },
+    "special": [
+                {
+                "sounds": {
+                "backspace": "FL_Swipe_wintersports1.caf",
+                "click": "FL_TAP_wintersports1.caf",
+                "vertical_swipe": "FL_Swipe_wintersports1.caf"
+                }
+                }
+                ],
+  },
+  "WS03": {
+    "name": "Wintersports03",
+    "key": "WS03",
+    "colors": {
+      "homerow" : "#4DFFFFFF",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#A3ADC1",
+      "shade_btn" : "#A3ADC1",
+      "letters" : "#121C39",
+      "tile" : "#A3ADC1",
+      "dimmed" : "#80ffffff",
+      "candy" : "#80121C39",
+      "candyfocus" : "#121C39",
+      "swipe" : "#4DA3ADC1",
+      "swipe_caps" : "#4DA3ADC1"
+    },
+    "background": {
+      "gradient": [
+                   "#f5f7fa"
+                   ],
+      "image": "wintersports03.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons": {
+      "tile": ""
+    },
+    "special": [
+                {
+                "sounds": {
+                "backspace": "FL_Swipe_wintersports1.caf",
+                "click": "FL_TAP_wintersports1.caf",
+                "vertical_swipe": "FL_Swipe_wintersports1.caf"
+                }
+                }
+                ],
+  },
+  "Peanuts1": {
+    "name": "Snoopy Hug",
+    "key": "Peanuts1",
+    "colors": {
+      "homerow" : "#25ffffff",
+      "outer_btn" : "#00F5F5F5",
+      "inner_btn" : "#00F5F5F5",
+      "press_btn" : "#FFe87a7a",
+      "shade_btn" : "#FFe87a7a",
+      "letters" : "#faffc7",
+      "tile" : "#A6e87a7a",
+      "dimmed" : "#80faffc7",
+      "candy" : "#80faffc7",
+      "candyfocus" : "#faffc7",
+      "swipe" : "#1DFFFFFF",
+      "swipe_caps" : "#1DFFFFFF"
+    },
+    "background": {
+      "gradient": [
+        "#d7143f",
+        "#d7143f",
+        "#700019"
+      ],
+      "image": "Peanuts1.png",
+      "image-alpha": 0.7,
+      "position": "center"
+    }
+  },  
+  "Peanuts2": {
+    "name": "Snoopy Night",
+    "key": "Peanuts2",
+    "colors": {
+      "homerow" : "#25ffffff",
+      "outer_btn" : "#00F5F5F5",
+      "inner_btn" : "#00F5F5F5",
+      "press_btn" : "#FFe87a7a",
+      "shade_btn" : "#FFe87a7a",
+      "letters" : "#faffc7",
+      "tile" : "#A6e87a7a",
+      "dimmed" : "#80faffc7",
+      "candy" : "#80faffc7",
+      "candyfocus" : "#faffc7",
+      "swipe" : "#1DFFFFFF",
+      "swipe_caps" : "#1DFFFFFF"
+    },
+    "background": {
+      "gradient": [
+        "#1989d7",
+        "#0e5d93"
+      ],
+      "image": "Peanuts2.png",
+      "image-alpha": 0.6,
+      "position": "center"
+    }
+  },
+  "HungerGames1": {
+    "name": "Mockingjay",
+    "key": "HungerGames1",
+    "extra": "Twinkles",
+    "colors": {
+      "homerow" : "#25ffffff",
+      "outer_btn" : "#00F5F5F5",
+      "inner_btn" : "#00F5F5F5",
+      "press_btn" : "#73000000",
+      "shade_btn" : "#73000000",
+      "letters" : "#faffc7",
+      "tile" : "#A680200e",
+      "dimmed" : "#80faffc7",
+      "candy" : "#80faffc7",
+      "candyfocus" : "#faffc7",
+      "swipe" : "#1DFFFFFF",
+      "swipe_caps" : "#1DFFFFFF"
+    },
+    "background": {
+      "gradient": [
+        "#000000"
+      ],
+      "image": "HungerGames1.png",
+      "image-alpha": 0.8,
+      "position": "fit"
+    }
+  },
+  "HungerGames2": {
+    "name": "Girl on Fire",
+    "key": "HungerGames2",
+    "extra": "Twinkles",
+    "colors": {
+      "homerow" : "#25ffffff",
+      "outer_btn" : "#00F5F5F5",
+      "inner_btn" : "#00F5F5F5",
+      "press_btn" : "#73000000",
+      "shade_btn" : "#73000000",
+      "letters" : "#faffc7",
+      "tile" : "#A6c66c1e",
+      "dimmed" : "#80faffc7",
+      "candy" : "#80faffc7",
+      "candyfocus" : "#faffc7",
+      "swipe" : "#1DFFFFFF",
+      "swipe_caps" : "#1DFFFFFF"
+    },
+    "background": {
+      "gradient": [
+        "#000000"
+      ],
+      "image": "HungerGames2.png",
+      "image-alpha": 0.8,
+      "position": "fit"
+    }
+  },  
+  "Frozen1": {
+    "name": "Elsa",
+    "key": "Frozen1",
+    "colors": {
+      "homerow" : "#55FFFFFF",
+      "outer_btn" : "#55A3A3A3",
+      "inner_btn" : "#55A3A3A3",
+      "press_btn" : "#73000000",
+      "shade_btn" : "#73000000",
+      "letters" : "#E1E1E1",
+      "tile" : "#A6A3A3A3",
+      "dimmed" : "#80E1E1E1",
+      "candy" : "#80E1E1E1",
+      "candyfocus" : "#E1E1E1",
+      "swipe" : "#1DFFFFFF",
+      "swipe_caps" : "#1DFFFFFF"
+    },
+    "background": {
+      "gradient": [
+        "#81ccdc",
+        "#3d6383"
+      ],
+      "image": "Frozen1.png",
+      "image-alpha": 1,
+      "position": "scale"
+    }
+  },
+  "VAL01": {
+    "name": "Valentines01",
+    "key": "VAL01",
+    "colors": {
+      "homerow" : "#48D0021B",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#FB4343",
+      "shade_btn" : "#FB4343",
+      "letters" : "#FFD4DE",
+      "tile" : "#FB4343",
+      "dimmed" : "#80FFFFFF",
+      "candy" : "#80FFFFFF",
+      "candyfocus" : "#FFFFFF",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF"
+    },
+    "background": {
+      "gradient": [
+                   "#d92f17"
+                   ],
+      "image": "valentines01.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons": {
+      "tile": ""
+    },
+  },
+  "VAL02": {
+    "name": "Valentines02",
+    "key": "VAL02",
+    "colors": {
+      "homerow" : "#48D0021B",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#E7001C",
+      "shade_btn" : "#E7001C",
+      "letters" : "#FFFFFF",
+      "tile" : "#E7001C",
+      "dimmed" : "#80FFFFFF",
+      "candy" : "#80FFFFFF",
+      "candyfocus" : "#FFFFFF",
+      "swipe" : "#80E7001C",
+      "swipe_caps" : "#80E7001C"
+    },
+    "background": {
+      "gradient": [
+                   "#de7e10"
+                   ],
+      "image": "valentines02.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons":{
+      "tile":""
+    },
+  },
+  "VAL03": {
+    "name": "Valentines03",
+    "key": "VAL03",
+    "colors": {
+      "homerow" : "#1ADB6E87",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#F9325F",
+      "shade_btn" : "#F9325F",
+      "letters" : "#FFFFFF",
+      "tile" : "#F9325F",
+      "dimmed" : "#80FFFFFF",
+      "candy" : "#80FFFFFF",
+      "candyfocus" : "#FFFFFF",
+      "swipe" : "#4DF9325F",
+      "swipe_caps" : "#4DF9325F"
+    },
+    "background": {
+      "gradient": [
+                   "#d0adbb"
+                   ],
+      "image": "valentines03.png",
+      "image-alpha": 1,
+      "position": "scale"
+    }
+    "icons":{
+      "tile":""
+    },
+  },
+  "VAL04": {
+    "name": "Valentines04",
+    "key": "VAL04",
+    "colors": {
+      "homerow" : "#0D000000",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#FB4343",
+      "shade_btn" : "#FB4343",
+      "letters" : "#FFFFFF",
+      "tile" : "#FB4343",
+      "dimmed" : "#80FFFFFF",
+      "candy" : "#80FFFFFF",
+      "candyfocus" : "#FFFFFF",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF"
+    },
+    "background": {
+      "gradient": [
+                   "#b10027"
+                   ],
+      "image": "valentines04.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons":{
+      "tile":""
+    },
+  },
+  "VAL05": {
+    "name": "Valentines05",
+    "key": "VAL05",
+    "colors": {
+      "homerow" : "#48F9325F",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#FB4343",
+      "shade_btn" : "#FB4343",
+      "letters" : "#FFFFFF",
+      "tile" : "#F9325F",
+      "dimmed" : "#80FFFFFF",
+      "candy" : "#80FFFFFF",
+      "candyfocus" : "#FFFFFF",
+      "swipe" : "#80F9325F",
+      "swipe_caps" : "#80F9325F",
+    },
+    "background": {
+      "gradient": [
+                   "#f15575"
+                   ],
+      "image": "valentines05.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons":{
+      "tile":""
+    },
+  },
+  "MPP01": {
+    "name": "Mariapicasso01",
+    "key": "MPP01",
+    "colors": {
+      "homerow" : "#1DF64E52",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#68CD8A",
+      "shade_btn" : "#68CD8A",
+      "letters" : "#E2EAD4",
+      "tile" : "#68CD8A",
+      "dimmed" : "#FFE2EAD4",
+      "candy" : "#FFE2EAD4",
+      "candyfocus" : "#E2EAD4",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF",
+      "outline": "#80000000"
+    },
+    "background": {
+      "gradient": [
+                   "#F64E52"
+                   ],
+      "image": "mp01_sunsetmission.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons": {
+      "tile": ""
+    },
+  },
+  "MPP02": {
+    "name": "Mariapicasso02",
+    "key": "MPP02",
+    "colors": {
+      "homerow" : "#1D9F9B9C",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#ff5964",
+      "shade_btn" : "#ff5964",
+      "letters" : "#E2EAD4",
+      "tile" : "#ff5964",
+      "dimmed" : "#FFE2EAD4",
+      "candy" : "#FFE2EAD4",
+      "candyfocus" : "#E2EAD4",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF",
+      "outline": "#80000000"
+    },
+    "background": {
+      "gradient": [
+                   "#9F9B9C"
+                   ],
+      "image": "mp02_hungrynature.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons": {
+      "tile": ""
+    },
+    "special":[
+               "logo_mono"
+    ],
+  },
+  "MPP03": {
+    "name": "Mariapicasso03",
+    "key": "MPP03",
+    "colors": {
+      "homerow" : "#1D8C8C8C",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#f76280",
+      "shade_btn" : "#f76280",
+      "letters" : "#E2EAD4",
+      "tile" : "#f76280",
+      "dimmed" : "#FFE2EAD4",
+      "candy" : "#FFE2EAD4",
+      "candyfocus" : "#E2EAD4",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF",
+      "outline": "#80000000"
+    },
+    "background": {
+      "gradient": [
+                   "#8C8C8C"
+                   ],
+      "image": "mp03_urbannoir.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons": {
+      "tile": ""
+    },
+  },
+  "MPPC01": {
+    "name": "MariapicassoChristmas01",
+    "key": "MPPC01",
+    "colors": {
+      "homerow" : "#1D5A4081",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#FFFFFF",
+      "shade_btn" : "#FFFFFF",
+      "letters" : "#5A4081",
+      "tile" : "#FFFFFF",
+      "dimmed" : "#FF5A4081",
+      "candy" : "#FF5A4081",
+      "candyfocus" : "#5A4081",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF",
+      "outline": "#80000000"
+    },
+    "background": {
+      "gradient": [
+        "#d0c8ec"
+      ],
+      "image": "mp01_christmas_winter_light.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons": {
+      "tile": ""
+    },
+  },
+  "MPPC02": {
+    "name": "MariapicassoChristmas02",
+    "key": "MPPC02",
+    "colors": {
+      "homerow" : "#1D5A4081",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#8eae37",
+      "shade_btn" : "#8eae37",
+      "letters" : "#e7fccd",
+      "tile" : "#8eae37",
+      "dimmed" : "#FFe7fccd",
+      "candy" : "#FFe7fccd",
+      "candyfocus" : "#e7fccd",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF",
+      "outline": "#80000000"
+    },
+    "background": {
+      "gradient": [
+        "#a3075a"
+      ],
+      "image": "mp02_christmas_holiday_mood.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons": {
+      "tile": ""
+    },
+  },
+  "MPPC03": {
+    "name": "MariapicassoChristmas03",
+    "key": "MPPC03",
+    "colors": {
+      "homerow" : "#1D5A4081",
+      "outer_btn" : "#00742449",
+      "inner_btn" : "#00742449",
+      "press_btn" : "#e95b47",
+      "shade_btn" : "#e95b47",
+      "letters" : "#fcdfb2",
+      "tile" : "#e95b47",
+      "dimmed" : "#FFfcdfb2",
+      "candy" : "#FFfcdfb2",
+      "candyfocus" : "#fcdfb2",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF",
+      "outline": "#80742449"
+    },
+    "background": {
+      "gradient": [
+        "#474016"
+      ],
+      "image": "mp03_christmas_cute_friends.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons": {
+      "tile": ""
+    },
+  },
+  "DD01": {
+    "name": "DavidDuraChristmas01",
+    "key": "DD01",
+    "colors": {
+      "homerow" : "#1D5A4081",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#ffffff",
+      "shade_btn" : "#ffffff",
+      "letters" : "#FFFFFF",
+      "tile" : "#99ECFF",
+      "dimmed" : "#FFFFFFFF",
+      "candy" : "#FFFFFFFF",
+      "candyfocus" : "#FFFFFF",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF",
+      "outline": "#80000000"
+    },
+    "background": {
+      "gradient": [
+        "#d1d2de"
+      ],
+      "image": "dd01_christmas.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons": {
+      "tile": ""
+    },
+  },
+  "DD02": {
+    "name": "DavidDuraChristmas02",
+    "key": "DD02",
+    "colors": {
+      "homerow" : "#1D5A4081",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#ffffff",
+      "shade_btn" : "#ffffff",
+      "letters" : "#FFFFFF",
+      "tile" : "#FF0061",
+      "dimmed" : "#FFFFFFFF",
+      "candy" : "#FFFFFFFF",
+      "candyfocus" : "#FFFFFF",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF",
+      "outline": "#80000000"
+    },
+    "background": {
+      "gradient": [
+        "#d1d2de"
+      ],
+      "image": "dd02_christmas.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+  },
+  "DD03": {
+    "name": "DavidDuraChristmas03",
+    "key": "DD03",
+    "colors": {
+      "homerow" : "#1D5A4081",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#ffffff",
+      "shade_btn" : "#ffffff",
+      "letters" : "#FFFDD1",
+      "tile" : "#99ECFF",
+      "dimmed" : "#FFFFFDD1",
+      "candy" : "#FFFFFDD1",
+      "candyfocus" : "#FFFDD1",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF",
+      "outline": "#80000000"
+    },
+    "background": {
+      "gradient": [
+        "#25495b"
+      ],
+      "image": "dd03_christmas.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons": {
+      "tile": ""
+    },
+  },
+  "DD04": {
+    "name": "DavidDuraChristmas04",
+    "key": "DD04",
+    "colors": {
+      "homerow" : "#1D5A4081",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#ffffff",
+      "shade_btn" : "#ffffff",
+      "letters" : "#FFFFFF",
+      "tile" : "#00FFC9",
+      "dimmed" : "#FFFFFFFF",
+      "candy" : "#FFFFFFFF",
+      "candyfocus" : "#FFFFFF",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF",
+      "outline": "#80000000"
+    },
+    "background": {
+      "gradient": [
+        "#42352c"
+      ],
+      "image": "dd04_christmas.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons": {
+      "tile": ""
+    },
+  },
+  "CO01": {
+    "name": "CynthiaOrensztajn01",
+    "key": "CO01",
+    "colors": {
+      "homerow" : "#0DFFFFFF",
+      "outer_btn" : "#0DFFFFFF",
+      "inner_btn" : "#0DFFFFFF",
+      "press_btn" : "#ffffff",
+      "shade_btn" : "#ffffff",
+      "letters" : "#FFFFFF",
+      "tile" : "#07cbb2",
+      "dimmed" : "#FFFFFFFF",
+      "candy" : "#FFFFFFFF",
+      "candyfocus" : "#FFFFFF",
+      "swipe" : "#0DFFFFFF",
+      "swipe_caps" : "#0DFFFFFF",
+      "outline": "#0DFFFFFF"
+    },
+    "background": {
+      "gradient": [
+        "#abc0b7"
+      ],
+      "image": "co01_invierno_01.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons": {
+      "tile": ""
+    },
+  },
+  "CO02": {
+    "name": "CynthiaOrensztajn02",
+    "key": "CO02",
+    "colors": {
+      "homerow" : "#0DFFFFFF",
+      "outer_btn" : "#0DFFFFFF",
+      "inner_btn" : "#0DFFFFFF",
+      "press_btn" : "#ffffff",
+      "shade_btn" : "#ffffff",
+      "letters" : "#FFFFFF",
+      "tile" : "#498EBE",
+      "dimmed" : "#FFFFFFFF",
+      "candy" : "#FFFFFFFF",
+      "candyfocus" : "#FFFFFF",
+      "swipe" : "#0DFFFFFF",
+      "swipe_caps" : "#0DFFFFFF",
+      "outline": "#0DFFFFFF"
+    },
+    "background": {
+      "gradient": [
+        "#223941"
+      ],
+      "image": "co02_invierno_02.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons": {
+      "tile": ""
+    },
+  },
+  "CO03": {
+    "name": "CynthiaOrensztajn03",
+    "key": "CO03",
+    "colors": {
+      "homerow" : "#0DFFFFFF",
+      "outer_btn" : "#0DFFFFFF",
+      "inner_btn" : "#0DFFFFFF",
+      "press_btn" : "#ffffff",
+      "shade_btn" : "#ffffff",
+      "letters" : "#274144",
+      "tile" : "#ECE2E6",
+      "dimmed" : "#FF274144",
+      "candy" : "#FF274144",
+      "candyfocus" : "#274144",
+      "swipe" : "#0DFFFFFF",
+      "swipe_caps" : "#0DFFFFFF",
+      "outline": "#0DFFFFFF"
+    },
+    "background": {
+      "gradient": [
+        "#d1c2cb"
+      ],
+      "image": "co03_invierno_03.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons": {
+      "tile": ""
+    },
+  },
+  "FG01": {
+    "name": "FleksyGeometry01",
+    "key": "FG01",
+    "colors": {
+      "homerow" : "#1Df75399",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#322659",
+      "shade_btn" : "#322659",
+      "letters" : "#FFFFFF",
+      "tile" : "#322659",
+      "dimmed" : "#FFFFFFFF",
+      "candy" : "#FFFFFFFF",
+      "candyfocus" : "#FFFFFF",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF"
+    },
+    "background": {
+      "gradient": [
+                   "#f75399"
+                   ],
+      "image": "fg_shapes01.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons": {
+      "tile": ""
+    },
+    "special":[
+               "logo_mono"
+               ],
+  },
+  "FG02": {
+    "name": "FleksyGeometry02",
+    "key": "FG02",
+    "colors": {
+      "homerow" : "#1Df75399",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#d0f3f2",
+      "shade_btn" : "#d0f3f2",
+      "letters" : "#322659",
+      "tile" : "#d0f3f2",
+      "dimmed" : "#FF322659",
+      "candy" : "#FF322659",
+      "candyfocus" : "#322659",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF"
+    },
+    "background": {
+      "gradient": [
+                   "#2bc4a2"
+                   ],
+      "image": "fg_shapes02.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons": {
+      "tile": ""
+    },
+    "special":[
+               "logo_mono"
+               ],
+  },
+  "FG03": {
+    "name": "FleksyGeometry03",
+    "key": "FG03",
+    "colors": {
+      "homerow" : "#1Df75399",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#ffaf00",
+      "shade_btn" : "#ffaf00",
+      "letters" : "#322659",
+      "tile" : "#ffaf00",
+      "dimmed" : "#FF322659",
+      "candy" : "#FF322659",
+      "candyfocus" : "#322659",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF"
+    },
+    "background": {
+      "gradient": [
+                   "#2bc4a2"
+                   ],
+      "image": "fg_shapes03.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons": {
+      "tile": ""
+    },
+    "special":[
+               "logo_mono"
+               ],
+  },
+  "FG04": {
+    "name": "FleksyGeometry04",
+    "key": "FG04",
+    "colors": {
+      "homerow" : "#1Df75399",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#f46321",
+      "shade_btn" : "#f46321",
+      "letters" : "#ffffff",
+      "tile" : "#f46321",
+      "dimmed" : "#FFffffff",
+      "candy" : "#FFffffff9",
+      "candyfocus" : "#ffffff",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF"
+    },
+    "background": {
+      "gradient": [
+                   "#fa9e00"
+                   ],
+      "image": "fg_shapes04.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+    "icons": {
+      "tile": ""
+    },
+    "special":[
+               "logo_mono"
+               ],
+  },
+  "FP01": {
+    "name": "FleksyPlain01",
+    "key": "FP01",
+    "colors": {
+      "homerow" : "#1D322659",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#f44966",
+      "shade_btn" : "#f44966",
+      "letters" : "#d0f3f2",
+      "tile" : "#f44966",
+      "dimmed" : "#FFd0f3f2",
+      "candy" : "#FFd0f3f2",
+      "candyfocus" : "#d0f3f2",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF"
+    },
+    "background": {
+      "gradient": [
+                   "#322659"
+                   ],
+    },
+    "icons": {
+      "tile": ""
+    },
+    "special":[
+               "logo_mono"
+               ],
+  },
+  "FP02": {
+    "name": "FleksyPlain02",
+    "key": "FP02",
+    "colors": {
+      "homerow" : "#1D96ed7c",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#00ccb2",
+      "shade_btn" : "#00ccb2",
+      "letters" : "#322659",
+      "tile" : "#00ccb2",
+      "dimmed" : "#FF322659",
+      "candy" : "#FF322659",
+      "candyfocus" : "#322659",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF"
+    },
+    "background": {
+      "gradient": [
+                   "#96ed7c"
+                   ],
+    },
+    "icons": {
+      "tile": ""
+    },
+    "special":[
+               "logo_mono"
+               ],
+  },
+  "FP03": {
+    "name": "FleksyPlain03",
+    "key": "FP03",
+    "colors": {
+      "homerow" : "#1Dfa9e00",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#f46321",
+      "shade_btn" : "#f46321",
+      "letters" : "#322659",
+      "tile" : "#f46321",
+      "dimmed" : "#FF322659",
+      "candy" : "#FF322659",
+      "candyfocus" : "#322659",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF"
+    },
+    "background": {
+      "gradient": [
+                   "#fa9e00"
+                   ],
+    },
+    "icons": {
+      "tile": ""
+    },
+    "special":[
+               "logo_mono"
+               ],
+  },
+  "FP04": {
+    "name": "FleksyPlain04",
+    "key": "FP04",
+    "colors": {
+      "homerow" : "#1D7dd1d5",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#44b5ce",
+      "shade_btn" : "#44b5ce",
+      "letters" : "#322659",
+      "tile" : "#44b5ce",
+      "dimmed" : "#FF322659",
+      "candy" : "#FF322659",
+      "candyfocus" : "#322659",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF"
+    },
+    "background": {
+      "gradient": [
+                   "#7dd1d5"
+                   ],
+    },
+    "icons": {
+      "tile": ""
+    },
+    "special":[
+               "logo_mono"
+               ],
+  },
+  "FP05": {
+    "name": "FleksyPlain05",
+    "key": "FP05",
+    "colors": {
+      "homerow" : "#1D2bc4a2",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#96ed7c",
+      "shade_btn" : "#96ed7c",
+      "letters" : "#ffffff",
+      "tile" : "#96ed7c",
+      "dimmed" : "#FFffffff",
+      "candy" : "#FFffffff",
+      "candyfocus" : "#ffffff",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF"
+    },
+    "background": {
+      "gradient": [
+                   "#2bc4a2"
+                   ],
+    },
+    "icons": {
+      "tile": ""
+    },
+    "special":[
+               "logo_mono"
+               ],
+  },
+  "TM01": {
+    "name": "TheoMass01",
+    "key": "TM01",
+    "colors": {
+      "homerow" : "#1D2bc4a2",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#96ed7c",
+      "shade_btn" : "#96ed7c",
+      "letters" : "#ffffff",
+      "tile" : "#96ed7c",
+      "dimmed" : "#FFffffff",
+      "candy" : "#FFffffff",
+      "candyfocus" : "#ffffff",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF"
+    },
+    "background": {
+      "gradient": [
+        "#2bc4a2"
+      ],
+      "image": "theomass_01.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+  },
+  "TM02": {
+    "name": "TheoMass02",
+    "key": "TM02",
+    "colors": {
+      "homerow" : "#1D2bc4a2",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#96ed7c",
+      "shade_btn" : "#96ed7c",
+      "letters" : "#ffffff",
+      "tile" : "#96ed7c",
+      "dimmed" : "#FFffffff",
+      "candy" : "#FFffffff",
+      "candyfocus" : "#ffffff",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF"
+    },
+    "background": {
+      "gradient": [
+        "#2bc4a2"
+      ],
+      "image": "theomass_02.png",
+      "image-alpha": 1,
+      "position": "scale"
+    }
+  },
+  "TM03": {
+    "name": "TheoMass03",
+    "key": "TM03",
+    "colors": {
+      "homerow" : "#1D2bc4a2",
+      "outer_btn" : "#00000000",
+      "inner_btn" : "#00000000",
+      "press_btn" : "#96ed7c",
+      "shade_btn" : "#96ed7c",
+      "letters" : "#ffffff",
+      "tile" : "#96ed7c",
+      "dimmed" : "#FFffffff",
+      "candy" : "#FFffffff",
+      "candyfocus" : "#ffffff",
+      "swipe" : "#80FFFFFF",
+      "swipe_caps" : "#80FFFFFF"
+    },
+    "background": {
+      "gradient": [
+        "#2bc4a2"
+      ],
+      "image": "theomass_03.png",
+      "image-alpha": 1,
+      "position": "scale"
+    },
+  }
+}

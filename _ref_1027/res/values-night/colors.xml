@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="achievement_activity_item_locked_text_color">@color/dimgray</color>
+    <color name="achievement_activity_item_unlocked_text_color">@color/lightcyan</color>
+    <color name="gallery_fragment_divider_color">#424242</color>
+    <color name="host_activity_background_color">@color/blackgray</color>
+    <color name="host_activity_drawer_background_color_end">@color/junglegreen</color>
+    <color name="host_activity_drawer_background_color_start">@color/junglegreen</color>
+    <color name="host_activity_primary_color">@color/hotpink</color>
+    <color name="host_activity_secondary_color">@color/lightcyan</color>
+    <color name="host_activity_tertiary_color">@color/white</color>
+</resources>

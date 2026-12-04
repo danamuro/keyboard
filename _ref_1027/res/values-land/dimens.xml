@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="abc_action_bar_default_height_material">48.0dp</dimen>
+    <dimen name="abc_text_size_subtitle_material_toolbar">12.0dp</dimen>
+    <dimen name="abc_text_size_title_material_toolbar">14.0dp</dimen>
+    <item type="dimen" name="bannerContentWeight" format="integer">3</item>
+    <item type="dimen" name="bannerWeightSum" format="integer">5</item>
+    <dimen name="crop__bar_height">48.0dp</dimen>
+    <dimen name="dialogWidthPct">0.85</dimen>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/feedback_background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center" android:id="@id/sharing_progress_animation" android:layout_width="@dimen/lottie_animation_sharing_small_size" android:layout_height="@dimen/lottie_animation_sharing_small_size" />
+</FrameLayout>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<co.thingthing.framework.integrations.qwant.ui.QwantImageCardView android:id="@id/imageCard" android:layout_width="wrap_content" android:layout_height="match_parent" style="@style/app_result_card_big"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

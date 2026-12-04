@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="host_activity_theme_preview_size">70.0dp</dimen>
+    <dimen name="theme_pack_view_holder_previews_container_width">380.0dp</dimen>
+</resources>

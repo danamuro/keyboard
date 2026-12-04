@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="left|center" android:orientation="horizontal" android:id="@id/personalize_content" android:background="?android:selectableItemBackground" android:paddingLeft="15.0dp" android:paddingTop="10.0dp" android:paddingRight="15.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/personalize_icon" android:layout_width="@dimen/settings_circular_badge_size" android:layout_height="@dimen/settings_circular_badge_size" android:scaleType="centerInside" />
+    <Space android:layout_width="@dimen/settings_offset_min" android:layout_height="@dimen/settings_offset_min" />
+    <LinearLayout android:gravity="left|center" android:orientation="vertical" android:id="@id/personalize_container_text" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Medium" android:gravity="center_vertical" android:id="@id/personalize_title_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+        <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Small" android:gravity="center_vertical" android:id="@id/personalize_detail_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+    </LinearLayout>
+</LinearLayout>

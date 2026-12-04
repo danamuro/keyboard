@@ -1,0 +1,32 @@
+{
+  "themes": {
+    "free_theme_callout": "web_store_string_themes_free_theme_callout",
+    "free_theme_unlock": "web_store_string_themes_free_theme_unlock",
+    "free_button": "web_store_string_themes_free_button",
+    "unlock_label": "web_store_string_themes_unlock_label",
+    "bundle_buy_button": "web_store_string_themes_bundle_buy_button",
+    "tweet_button": "web_store_string_themes_tweet_button",
+    "tweet_text": "web_store_string_themes_tweet_text"
+  },
+  "extensions": {
+    "tutorial_title": "web_store_string_extensions_tutorial_title",
+    "tutorial_text": "web_store_string_extensions_tutorial_text",
+    "tutorial_dismiss_button": "web_store_string_extensions_tutorial_dismiss_button",
+    "setup_extension_button": "web_store_string_extensions_setup_extension_button",
+    "add_extension_button": "web_store_string_extensions_add_extension_button",
+    "remove_extension_button": "web_store_string_extensions_remove_extension_button",
+    "activation_limit_message": "web_store_string_extensions_activation_limit_message",
+    "extensions_full_message": "web_store_string_extensions_extensions_full_message",
+    "tweet_text": "web_store_string_extensions_tweet_text",
+    "tweet_button": "web_store_string_extensions_tweet_button",
+    "info": "web_store_string_extensions_info"
+  },
+  "size": {
+    "spacebar": "web_store_string_size_spacebar",
+    "minimal": "web_store_string_size_minimal",
+    "Large": "web_store_string_size_Large",
+    "Big": "web_store_string_size_Original",
+    "Medium": "web_store_string_size_Small",
+    "Small": "web_store_string_size_Tiny"
+  }
+}

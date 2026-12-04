@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="efficient">
+        <item quantity="other">&lt;b>-&lt;/> 作業効率を &lt;b>%1$s&lt;/b> 倍にしました</item>
+    </plurals>
+    <plurals name="in_days">
+        <item quantity="other">&lt;br/>In &lt;b>%1$s&lt;/b> 日 Fleksy&lt;br/></item>
+    </plurals>
+    <plurals name="keystrokes">
+        <item quantity="other">&lt;b>-&lt;/> &lt;b>%1$s&lt;/b> 回キー打ちを省略できました</item>
+    </plurals>
+    <plurals name="typos">
+        <item quantity="other">&lt;b>-&lt;/> &lt;b>%1$s&lt;/b> 個の打ち間違いを修正しました</item>
+    </plurals>
+</resources>

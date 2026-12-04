@@ -1,0 +1,1023 @@
+/*! normalize.css v3.0.2 | MIT License | git.io/normalize */
+/**
+ * 1. Set default font family to sans-serif.
+ * 2. Prevent iOS text size adjust after orientation change, without disabling
+ *    user zoom.
+ */
+html {
+  font-family: sans-serif;
+  /* 1 */
+  -ms-text-size-adjust: 100%;
+  /* 2 */
+  -webkit-text-size-adjust: 100%;
+  /* 2 */
+  -webkit-user-select: none;
+}
+
+/**
+ * Remove default margin.
+ */
+body {
+  margin: 0;
+}
+
+/* HTML5 display definitions
+   ========================================================================== */
+/**
+ * Correct `block` display not defined for any HTML5 element in IE 8/9.
+ * Correct `block` display not defined for `details` or `summary` in IE 10/11
+ * and Firefox.
+ * Correct `block` display not defined for `main` in IE 11.
+ */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+main,
+menu,
+nav,
+section,
+summary {
+  display: block;
+}
+
+/**
+ * 1. Correct `inline-block` display not defined in IE 8/9.
+ * 2. Normalize vertical alignment of `progress` in Chrome, Firefox, and Opera.
+ */
+audio,
+canvas,
+progress,
+video {
+  display: inline-block;
+  /* 1 */
+  vertical-align: baseline;
+  /* 2 */
+}
+
+/**
+ * Prevent modern browsers from displaying `audio` without controls.
+ * Remove excess height in iOS 5 devices.
+ */
+audio:not([controls]) {
+  display: none;
+  height: 0;
+}
+
+/**
+ * Address `[hidden]` styling not present in IE 8/9/10.
+ * Hide the `template` element in IE 8/9/11, Safari, and Firefox < 22.
+ */
+[hidden],
+template {
+  display: none;
+}
+
+/* Links
+   ========================================================================== */
+/**
+ * Remove the gray background color from active links in IE 10.
+ */
+a {
+  background-color: transparent;
+}
+
+/**
+ * Improve readability when focused and also mouse hovered in all browsers.
+ */
+a:active,
+a:hover {
+  outline: 0;
+}
+
+/* Text-level semantics
+   ========================================================================== */
+/**
+ * Address styling not present in IE 8/9/10/11, Safari, and Chrome.
+ */
+abbr[title] {
+  border-bottom: 1px dotted;
+}
+
+/**
+ * Address style set to `bolder` in Firefox 4+, Safari, and Chrome.
+ */
+b,
+strong {
+  font-weight: bold;
+}
+
+/**
+ * Address styling not present in Safari and Chrome.
+ */
+dfn {
+  font-style: italic;
+}
+
+/**
+ * Address variable `h1` font-size and margin within `section` and `article`
+ * contexts in Firefox 4+, Safari, and Chrome.
+ */
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+
+/**
+ * Address styling not present in IE 8/9.
+ */
+mark {
+  background: #ff0;
+  color: #000;
+}
+
+/**
+ * Address inconsistent and variable font size in all browsers.
+ */
+small {
+  font-size: 80%;
+}
+
+/**
+ * Prevent `sub` and `sup` affecting `line-height` in all browsers.
+ */
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sup {
+  top: -0.5em;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+/* Embedded content
+   ========================================================================== */
+/**
+ * Remove border when inside `a` element in IE 8/9/10.
+ */
+img {
+  border: 0;
+}
+
+/**
+ * Correct overflow not hidden in IE 9/10/11.
+ */
+svg:not(:root) {
+  overflow: hidden;
+}
+
+/* Grouping content
+   ========================================================================== */
+/**
+ * Address margin not present in IE 8/9 and Safari.
+ */
+figure {
+  margin: 1em 40px;
+}
+
+/**
+ * Address differences between Firefox and other browsers.
+ */
+hr {
+  -moz-box-sizing: content-box;
+  box-sizing: content-box;
+  height: 0;
+}
+
+/**
+ * Contain overflow in all browsers.
+ */
+pre {
+  overflow: auto;
+}
+
+/**
+ * Address odd `em`-unit font size rendering in all browsers.
+ */
+code,
+kbd,
+pre,
+samp {
+  font-family: monospace, monospace;
+  font-size: 1em;
+}
+
+/* Forms
+   ========================================================================== */
+/**
+ * Known limitation: by default, Chrome and Safari on OS X allow very limited
+ * styling of `select`, unless a `border` property is set.
+ */
+/**
+ * 1. Correct color not being inherited.
+ *    Known issue: affects color of disabled elements.
+ * 2. Correct font properties not being inherited.
+ * 3. Address margins set differently in Firefox 4+, Safari, and Chrome.
+ */
+button,
+input,
+optgroup,
+select,
+textarea {
+  color: inherit;
+  /* 1 */
+  font: inherit;
+  /* 2 */
+  margin: 0;
+  /* 3 */
+}
+
+/**
+ * Address `overflow` set to `hidden` in IE 8/9/10/11.
+ */
+button {
+  overflow: visible;
+}
+
+/**
+ * Address inconsistent `text-transform` inheritance for `button` and `select`.
+ * All other form control elements do not inherit `text-transform` values.
+ * Correct `button` style inheritance in Firefox, IE 8/9/10/11, and Opera.
+ * Correct `select` style inheritance in Firefox.
+ */
+button,
+select {
+  text-transform: none;
+}
+
+/**
+ * 1. Avoid the WebKit bug in Android 4.0.* where (2) destroys native `audio`
+ *    and `video` controls.
+ * 2. Correct inability to style clickable `input` types in iOS.
+ * 3. Improve usability and consistency of cursor style between image-type
+ *    `input` and others.
+ */
+button,
+html input[type="button"],
+input[type="reset"],
+input[type="submit"] {
+  -webkit-appearance: button;
+  /* 2 */
+  cursor: pointer;
+  /* 3 */
+}
+
+/**
+ * Re-set default cursor for disabled elements.
+ */
+button[disabled],
+html input[disabled] {
+  cursor: default;
+}
+
+/**
+ * Remove inner padding and border in Firefox 4+.
+ */
+button::-moz-focus-inner,
+input::-moz-focus-inner {
+  border: 0;
+  padding: 0;
+}
+
+/**
+ * Address Firefox 4+ setting `line-height` on `input` using `!important` in
+ * the UA stylesheet.
+ */
+input {
+  line-height: normal;
+}
+
+/**
+ * It's recommended that you don't attempt to style these elements.
+ * Firefox's implementation doesn't respect box-sizing, padding, or width.
+ *
+ * 1. Address box sizing set to `content-box` in IE 8/9/10.
+ * 2. Remove excess padding in IE 8/9/10.
+ */
+input[type="checkbox"],
+input[type="radio"] {
+  box-sizing: border-box;
+  /* 1 */
+  padding: 0;
+  /* 2 */
+}
+
+/**
+ * Fix the cursor style for Chrome's increment/decrement buttons. For certain
+ * `font-size` values of the `input`, it causes the cursor style of the
+ * decrement button to change from `default` to `text`.
+ */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/**
+ * 1. Address `appearance` set to `searchfield` in Safari and Chrome.
+ * 2. Address `box-sizing` set to `border-box` in Safari and Chrome
+ *    (include `-moz` to future-proof).
+ */
+input[type="search"] {
+  -webkit-appearance: textfield;
+  /* 1 */
+  -moz-box-sizing: content-box;
+  -webkit-box-sizing: content-box;
+  /* 2 */
+  box-sizing: content-box;
+}
+
+/**
+ * Remove inner padding and search cancel button in Safari and Chrome on OS X.
+ * Safari (but not Chrome) clips the cancel button when the search input has
+ * padding (and `textfield` appearance).
+ */
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/**
+ * Define consistent border, margin, and padding.
+ */
+fieldset {
+  border: 1px solid #c0c0c0;
+  margin: 0 2px;
+  padding: 0.35em 0.625em 0.75em;
+}
+
+/**
+ * 1. Correct `color` not being inherited in IE 8/9/10/11.
+ * 2. Remove padding so people aren't caught out if they zero out fieldsets.
+ */
+legend {
+  border: 0;
+  /* 1 */
+  padding: 0;
+  /* 2 */
+}
+
+/**
+ * Remove default vertical scrollbar in IE 8/9/10/11.
+ */
+textarea {
+  overflow: auto;
+}
+
+/**
+ * Don't inherit the `font-weight` (applied by a rule above).
+ * NOTE: the default cannot safely be changed in Chrome and Safari on OS X.
+ */
+optgroup {
+  font-weight: bold;
+}
+
+/* Tables
+   ========================================================================== */
+/**
+ * Remove most spacing between table cells.
+ */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+td,
+th {
+  padding: 0;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  src: local("Roboto Light"), local("Roboto-Light"), url("../../fonts/Roboto-Light-webfont.woff") format("woff"), url("../../fonts/Roboto-Light-webfont.ttf") format("truetype");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2212, U+2215, U+E0FF, U+EFFD, U+F000;
+}
+* {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+*:before,
+*:after {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+body,
+html,
+#page {
+  height: 100%;
+}
+
+body {
+  font-family: Roboto, sans-serif;
+  background-color: #F5F5F5;
+  color: #404040;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  position: relative;
+}
+
+input:not([type="submit"]),
+textarea {
+  display: inline-block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  padding: 7px 12px;
+  line-height: normal;
+  border: 1px solid #ccc;
+  background-color: transparent;
+  background-image: none;
+  border-radius: 3px;
+  box-shadow: inset 0 0 6px 0 rgba(0, 0, 0, 0.1);
+  font-size: 15px;
+}
+
+label {
+  display: block;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+  font-size: 12px;
+}
+
+.btn,
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+button,
+.button {
+  text-decoration: none;
+  color: #fff;
+  background-color: #26a69a;
+  text-align: center;
+  cursor: pointer;
+  border: none;
+  border-radius: 0;
+  display: inline-block;
+  height: 58px;
+  line-height: 54px;
+  width: 100%;
+  outline: 0;
+  font-size: 16px;
+  padding: 0 2rem;
+  text-transform: uppercase;
+  vertical-align: middle;
+  -webkit-tap-highlight-color: transparent;
+  border-bottom: 2px solid #D1D1D1;
+}
+.btn.share-theme,
+input[type="button"].share-theme,
+input[type="submit"].share-theme,
+input[type="reset"].share-theme,
+button.share-theme,
+.button.share-theme {
+  height: 48px;
+  line-height: 44px;
+}
+
+#fleksy {
+  max-width: 100%;
+  position: fixed !important;
+  bottom: 0;
+  font-family: Roboto;
+  font-weight: 300;
+}
+
+.top-bar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #fff;
+  border-bottom: 1px solid #F1F1F1;
+  z-index: 100;
+  padding-top: 0;
+  height: 20px;
+}
+
+.navigation {
+  list-style: none;
+  margin: -2px 0 0;
+  padding: 0;
+  text-align: center;
+}
+
+.nav-bullet {
+  margin: 0 1px;
+  line-height: 1;
+  background-color: #ccc;
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.nav-active {
+  background-color: #F40056;
+}
+
+#wrap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  visibility: hidden;
+}
+
+.pagedrag {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+.pagedrag:before, .pagedrag:after {
+  content: " ";
+  display: table;
+}
+.pagedrag:after {
+  clear: both;
+}
+.pagedrag li {
+  padding: 0 25px;
+  height: 100%;
+  overflow-y: scroll;
+}
+
+.controls {
+  padding: 20px 0 0;
+}
+
+.control-wrap {
+  position: relative;
+}
+
+.control {
+  background-color: #FFF;
+  margin: 0;
+  padding: 20px 15px;
+  position: relative;
+  border-bottom: 1px solid #E7E7E7;
+}
+.control p {
+  margin: 0;
+}
+
+.control-name {
+  font-size: 16px;
+  color: #121212;
+}
+
+.control-color {
+  position: absolute;
+  display: inline-block;
+  color: #fff;
+  overflow: hidden;
+  z-index: 1;
+  width: 37px;
+  height: 37px;
+  line-height: 39px;
+  padding: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  vertical-align: middle;
+  top: 10px;
+  right: 10px;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+}
+
+.control-icon {
+  text-align: center;
+  color: rgba(0, 0, 0, 0.8);
+  font-size: 34px;
+  font-family: flicon;
+}
+
+.control-remove,
+.control-edit {
+  position: absolute;
+  display: inline-block;
+  color: #fff;
+  overflow: hidden;
+  z-index: 1;
+  width: 27px;
+  font-size: 24px;
+  height: 27px;
+  line-height: 27px;
+  text-indent: 0;
+  text-align: center;
+  font-weight: bold;
+  padding: 0;
+  background-color: #f43929;
+  border-radius: 50%;
+  cursor: pointer;
+  vertical-align: middle;
+  top: 16px;
+  right: 60px;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+}
+.control-bg-image .control-remove, .control-bg-image
+.control-edit {
+  right: 90px;
+}
+
+.control-edit {
+  font-size: 20px;
+  line-height: 29px;
+  background-color: #007aff;
+}
+
+.control-btn {
+  position: absolute;
+  z-index: 1;
+  top: 15px;
+  right: 10px;
+}
+
+.btn-small {
+  overflow: hidden;
+  display: inline-block;
+  font-size: 10px;
+  text-transform: uppercase;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+  border-radius: 2px;
+  height: 29px;
+  line-height: 32px;
+  padding: 0 12px;
+  color: #fff;
+  background-color: #26a69a;
+  cursor: pointer;
+  vertical-align: middle;
+  text-decoration: none;
+}
+.btn-small.inactive {
+  background-color: #e6e6e6;
+  color: #A5A5A5;
+}
+
+.background-stops .control-wrap:first-child .control-remove {
+  display: none;
+}
+
+.bg-image-remove,
+.bg-image-edit {
+  display: none;
+}
+
+#bg-image-opacity-slider {
+  margin: 0 auto;
+}
+
+.noUi-horizontal {
+  padding-right: 32px;
+}
+
+.noUi-horizontal .noUi-handle {
+  left: -1px;
+}
+
+.noUi-horizontal .noUi-origin {
+  right: -32px;
+}
+
+.bg-image-position {
+  width: 49%;
+}
+
+.dropdown-select {
+  position: absolute;
+  top: -60px;
+  right: 0;
+  background-color: #FFF;
+  z-index: 100;
+  display: none;
+  border: 1px solid #ECECEC;
+  margin: 0 10px;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+}
+.dropdown-select.visible {
+  display: block;
+}
+
+.dropdown-select-close {
+  position: absolute;
+  display: inline-block;
+  color: #fff;
+  overflow: hidden;
+  z-index: 1;
+  width: 27px;
+  font-size: 24px;
+  height: 27px;
+  line-height: 27px;
+  text-indent: 0;
+  text-align: center;
+  font-weight: bold;
+  padding: 0;
+  background-color: #888888;
+  border-radius: 50%;
+  cursor: pointer;
+  vertical-align: middle;
+  top: -14px;
+  right: -8px;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+.pop-icons {
+  font-family: flicon;
+}
+.pop-icons span {
+  padding: 5px;
+  text-align: center;
+  font-size: 34px;
+  width: 16.666666667%;
+  float: left;
+  cursor: pointer;
+  transition: background-color 0.18s ease;
+}
+.pop-icons span:hover {
+  background-color: #ccc;
+}
+.pop-icons span.active {
+  background-color: #26A69A;
+  color: #FFF;
+}
+
+.theme-save-callout {
+  color: #a9a9a9;
+  padding: 0 15px;
+  margin-top: -10px;
+  font-size: 14px;
+  text-align: center;
+  display: none;
+}
+.theme-save-callout p {
+  margin: 10px 0 0;
+}
+
+.theme-callout-title {
+  text-transform: uppercase;
+  color: #333;
+  margin: 0;
+}
+
+.theme-preview {
+  width: 64px;
+  height: 64px;
+  border-radius: 4px;
+  display: block;
+  margin: 10px auto;
+  border: 1px solid #555;
+  position: relative;
+}
+.theme-preview .theme-preview-image {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+.builder-purchase {
+  color: blue;
+  border: 1px solid blue;
+  border-radius: 3px;
+  background-color: #FFF;
+  display: inline-block;
+  padding: 5px 15px;
+  margin: 0 auto;
+  text-decoration: none;
+}
+.builder-purchase:hover, .builder-purchase:active, .builder-purchase:focus {
+  color: blue;
+  background-color: #FFF;
+}
+
+.builder-purchased,
+.builder-not-purchased {
+  display: none;
+}
+
+.colorpicker-wrap {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  display: none;
+}
+
+.sp-picker-container {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  height: 90%;
+  height: calc(100% - 31px);
+}
+
+.sp-container {
+  width: 100%;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  background-color: #FFF;
+  border-radius: 0;
+  border: none;
+  font-family: "Roboto", sans-serif;
+  padding: 0;
+}
+.sp-container button {
+  background-image: none;
+  text-decoration: none;
+  color: #fff;
+  background-color: #26a69a;
+  text-align: center;
+  cursor: pointer;
+  border: none;
+  border-radius: 0;
+  height: 36px;
+  font-family: Roboto, sans-serif;
+  display: inline-block;
+  outline: 0;
+  font-size: 14px;
+  margin-top: 26px;
+  padding: 0 1rem;
+  vertical-align: middle;
+  font-weight: 300;
+  -webkit-tap-highlight-color: transparent;
+  text-shadow: none;
+}
+
+.sp-cf {
+  padding: 0 !important;
+  margin: 0;
+}
+
+.sp-cancel {
+  display: none;
+}
+
+.sp-button-container {
+  margin-top: 0;
+  float: none;
+}
+
+.sp-cf {
+  margin-top: 0;
+}
+
+.sp-color, .sp-hue, .sp-clear {
+  border: none;
+}
+
+.sp-top {
+  height: 70%;
+  height: calc(100% - 66px);
+}
+
+.sp-alpha-enabled .sp-top {
+  margin: 0;
+}
+
+.sp-top-inner {
+  margin-bottom: 10px;
+}
+
+.sp-dragger {
+  border-radius: 50%;
+  height: 10px;
+  width: 10px;
+  border: 4px solid #fff;
+  background: transparent;
+}
+
+.sp-hue {
+  left: auto;
+  width: 70px;
+}
+
+.sp-color {
+  right: auto;
+  width: 80%;
+  width: calc(100% - 70px);
+}
+
+.sp-alpha {
+  position: relative;
+  height: 30px;
+  top: auto;
+  bottom: auto;
+  left: auto;
+  right: auto;
+}
+
+.sp-alpha-inner {
+  border: none;
+}
+
+.sp-alpha-handle {
+  background: none;
+  cursor: pointer;
+  border: 10px solid #2E2E2E;
+  border-color: #2E2E2E transparent;
+  height: 100%;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  margin-left: -8px;
+  top: auto;
+  bottom: auto;
+}
+
+.sp-fill {
+  display: none;
+}
+
+.sp-top-inner {
+  margin: 0;
+  position: static;
+  height: 100%;
+}
+
+.sp-slider {
+  position: absolute;
+  top: 0;
+  background: none;
+  cursor: pointer;
+  border: 12px solid #fff;
+  border-color: transparent #fff;
+  width: 100%;
+  margin-top: -12px;
+  right: auto;
+  left: auto;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+/* Recent Colors Palette */
+.sp-palette-container {
+  float: none;
+  padding: 0;
+  border: none;
+}
+
+.sp-picker-container, .sp-palette-container {
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.sp-palette {
+  max-width: 100%;
+  width: 100%;
+}
+.sp-palette .sp-thumb-el {
+  width: 16.1%;
+  height: 27px;
+  border: none;
+}
+
+.sp-palette-row {
+  display: none;
+  width: 100%;
+}
+.sp-palette-row:first-child {
+  display: block;
+}
+
+.sp-palette .sp-thumb-dark.sp-thumb-active .sp-thumb-inner,
+.sp-palette .sp-thumb-light.sp-thumb-active .sp-thumb-inner {
+  background-image: none;
+}
+
+.sp-palette .sp-thumb-active .sp-thumb-inner {
+  text-align: center;
+  font-size: 20px;
+}
+.sp-palette .sp-thumb-active .sp-thumb-inner::after {
+  content: "\f00c";
+  font-family: FontAwesome;
+}
+.sp-palette .sp-thumb-active.sp-thumb-dark .sp-thumb-inner::after {
+  color: #FFF;
+}
+.sp-palette .sp-thumb-active.sp-thumb-light .sp-thumb-inner::after {
+  color: #333;
+}

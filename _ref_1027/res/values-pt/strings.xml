@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ACT">Habilitar</string>
+    <string name="ENA">Selecionar</string>
+    <string name="abc_action_bar_home_description">Navegar para a página inicial</string>
+    <string name="abc_action_bar_up_description">Navegar para cima</string>
+    <string name="abc_action_menu_overflow_description">Mais opções</string>
+    <string name="abc_action_mode_done">Concluído</string>
+    <string name="abc_activity_chooser_view_see_all">Ver tudo</string>
+    <string name="abc_activitychooserview_choose_application">Selecionar um app</string>
+    <string name="abc_capital_off">DESATIVADO</string>
+    <string name="abc_capital_on">ATIVADO</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">espaço</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Pesquisar…</string>
+    <string name="abc_searchview_description_clear">Limpar consulta</string>
+    <string name="abc_searchview_description_query">Consulta de pesquisa</string>
+    <string name="abc_searchview_description_search">Pesquisar</string>
+    <string name="abc_searchview_description_submit">Enviar consulta</string>
+    <string name="abc_searchview_description_voice">Pesquisa por voz</string>
+    <string name="abc_shareactionprovider_share_with">Compartilhar com</string>
+    <string name="abc_shareactionprovider_share_with_application">Compartilhar com %s</string>
+    <string name="abc_toolbar_collapse_description">Recolher</string>
+    <string name="account_picker_negative_label">Mais Tarde</string>
+    <string name="account_picker_positive_label">Entrar</string>
+    <string name="add_Languages">Adicionar idiomas</string>
+    <string name="addedToFavs">Adicionado aos Favoritos</string>
+    <string name="advanced">Avançado</string>
+    <string name="app_update_notification_text">É necessário fazer uma atualização do pacote de idiomas. Toque para instalar!</string>
+    <string name="app_update_notification_title">Melhorias Importantes!</string>
+    <string name="autoCaps">Auto-agrupamento</string>
+    <string name="autoCorrectErrors">Autocorrigir erros</string>
+    <string name="autoCorrectPunct">Autocorrigir com pontuações</string>
+    <string name="autoLearnWords">Automemorizar palavras</string>
+    <string name="badgeMuted">Notificações silenciadas</string>
+    <string name="badgesAndStats">Emblemas &amp; Estatísticas</string>
+    <string name="caseSensitiveLayout">Layout diferencia maiúsculas de minúsculas</string>
+    <string name="chameleon_hint">Digite à Vontade!</string>
+    <string name="cl_hint">Segredinho do Fleksy, né?</string>
+    <string name="cloud_sync_title">Sincronizar com o Fleksy Cloud</string>
+    <string name="color_pop_dialog_negative">Cancelar</string>
+    <string name="color_pop_dialog_positive">Configurar</string>
+    <string name="content_emoji">Emoji</string>
+    <string name="content_gif">GIF</string>
+    <string name="content_search">Pesquisar na Web</string>
+    <string name="content_stickers">Imoji</string>
+    <string name="corruptLibrary">Ops, ocorreu um erro na instalação. Por favor, instale novamente</string>
+    <string name="crop__cancel">CANCELAR</string>
+    <string name="crop__done">FINALIZADO</string>
+    <string name="crop__pick_error">Sem fontes de imagem disponíveis</string>
+    <string name="crop__saving">Salvando imagem…</string>
+    <string name="crop__wait">Por favor, aguarde…</string>
+    <string name="debug">debug</string>
+    <string name="defaultBtn">PADRÃO</string>
+    <string name="defaultUs">Você precisa definir o %1$s como entrada padrão.</string>
+    <string name="delete_dialog_negative_label">Cancelar</string>
+    <string name="delete_dialog_personalization_message">Ao fazer isso, todas as palavras adicionadas na personalização serão apagadas do seu dispositivo e da nuvem.</string>
+    <string name="delete_dialog_personalization_title">Apagar Personalização</string>
+    <string name="delete_dialog_positive_label">Apagar</string>
+    <string name="delete_dialog_words_message">Ao fazer isso, o dicionário e as palavras memorizadas serão apagadas do seu dispositivo e da nuvem.</string>
+    <string name="delete_dialog_words_title">Apagar Dicionário</string>
+    <string name="dictionary">Dicionário</string>
+    <string name="dictionaryBtn">ADICIONAR AO DICIONÁRIO</string>
+    <string name="doubleTapSpacing">Espaço duplo para pontuar</string>
+    <string name="downloading">Baixando</string>
+    <string name="email_list_warning">Receber e-mails sobre o Fleksy</string>
+    <string name="enable">"Você precisa habilitar o %1$s nas configurações de entrada e de Idiomas.
+
+Clique no botão voltar ao terminar."</string>
+    <string name="enableUs">Habilitar %1$s</string>
+    <string name="enabled">Habilitar</string>
+    <string name="enterNewPhrase">Inserir frase</string>
+    <string name="enterNewShortcut">estou chegando</string>
+    <string name="enterNewWord">Inserir nova palavra</string>
+    <string name="exampleShortcut">ec</string>
+    <string name="expand_button_title">Avançado</string>
+    <string name="expiresOn">A versão gratuita do Fleksy expira em %1$s dias</string>
+    <string name="extensionToggle">Deslize para Esconder as Extensões</string>
+    <string name="extension_highlight_hint">Pesquisar</string>
+    <string name="extension_hotkeys_warning">Adicionar mais Extensões para obter mais Teclas de Atalhos</string>
+    <string name="extension_key_editor_description">Corte, copie, cole e arraste para mover o cursor. Confira a linha superior para habilitar as extenções.</string>
+    <string name="extension_key_editor_title">Editor</string>
+    <string name="extension_key_gif_description">Envie Gifs diretamente do Fleksy! Pesquise por Gifs específicos ou navegue pelos assuntos que estão em alta! Toque na linha superior para ativar as extensões.</string>
+    <string name="extension_key_gif_title">Teclado de Gifs</string>
+    <string name="extension_key_heartpops_description">Faça com que suas teclas batam como um coração!</string>
+    <string name="extension_key_heartpops_title">Coração</string>
+    <string name="extension_key_highlights_description">Receba sugestões de emojis, adesivos e gifs ao digitar! Apenas toque em #incrível para ter um conteúdo fantástico na ponta dos dedos.</string>
+    <string name="extension_key_highlights_title">GIFs, adesivos &amp; emojis</string>
+    <string name="extension_key_hotkeys_description">Adicione uma coluna de teclas para coisas que você digita com frequência como emojis, símbolos ou endereços de e-mail.</string>
+    <string name="extension_key_hotkeys_title">Teclas de Atalhos</string>
+    <string name="extension_key_imoji_description">Envie adesivos Imoji diretamente do Fleksy! Pesquise por Imojis específicos ou navegue pelos assuntos que estão em alta! Toque em + para sincronizar sua conta de Imoji com a sua coleção pessoal.</string>
+    <string name="extension_key_imoji_title">Adesivos</string>
+    <string name="extension_key_invisible_description">Deixe o seu teclado invisível! Deslize para baixo e segure para ativar, deslize para cima e segure para desativar.</string>
+    <string name="extension_key_invisible_title">Teclado Invisível</string>
+    <string name="extension_key_launcher_description">Use seus apps favoritos. Confira a linha superior para habilitar as extenções. Toque em + para adicionar o app atual, toque e segure para remover.</string>
+    <string name="extension_key_launcher_title">Iniciador</string>
+    <string name="extension_key_numbers_description">Adicione uma linha de números em seu Fleksy. Toque na linha superior para ativar as extensões.</string>
+    <string name="extension_key_numbers_title">Coluna de Números</string>
+    <string name="extension_key_popcolor_description">Escolha a cor de suas teclas!</string>
+    <string name="extension_key_popcolor_title">Colorido</string>
+    <string name="extension_key_rainbow_description">Faça com que suas teclas brilhem como um arco-íris!</string>
+    <string name="extension_key_rainbow_title">Arco-íris</string>
+    <string name="extension_key_shortcuts_description">Permita que o Fleksy corrija trechos predefinidos de palavras mais longas. Ex: vc -> você!</string>
+    <string name="extension_key_shortcuts_title">Atalhos</string>
+    <string name="extension_pullup_notification">Arraste para mostrar extensões</string>
+    <string name="extension_pushdown_notification">Pressione para esconder extensões</string>
+    <string name="extension_shortcuts_warning">Sincronização dos atalhos com o Fleksy Cloud</string>
+    <string name="extension_slide_notification">Deslize para mostrar a próxima extensão</string>
+    <string name="facebook_preference_title">Facebook</string>
+    <string name="fadingIcons_always">Sempre</string>
+    <string name="fadingIcons_default">@string/fadingIcons_fade</string>
+    <string name="fadingIcons_fade">Sumir</string>
+    <string name="fadingIcons_off">Desligar</string>
+    <string name="failedResults">"Ops!
+Ocorreu Um Erro"</string>
+    <string name="fleksyNotLoaded">"Erro na instalação.
+Selecione Fleksy como teclado padrão."</string>
+    <string name="followAt">Seguir @Fleksy</string>
+    <string name="forgot">Desmemorizados</string>
+    <string name="free">GRATUITO</string>
+    <string name="freefleksy_dialog_button_label">Destravar de Graça</string>
+    <string name="freefleksy_dialog_desc">Um amigo te deu de presente a versão completa do Fleksy no valor de $2!! Não esqueça de agradecê-lo(a) :D</string>
+    <string name="gif_explore">explore</string>
+    <string name="gif_featured">featured</string>
+    <string name="gmail_preference_title">Gmail</string>
+    <string name="helpAndFeedback">Ajuda &amp; Feedback</string>
+    <string name="homerow">Exibir Homerow</string>
+    <string name="hotkey">Tecla de Atalho</string>
+    <string name="hotkeys">Teclas de Atalhos</string>
+    <string name="imoji_create">Criar</string>
+    <string name="importContacts">Importar contatos</string>
+    <string name="invertSwipes">Inverter Deslizadas</string>
+    <string name="keyboardFont">Fonte do Teclado</string>
+    <string name="keyboardFont_FLBadges">flbadges</string>
+    <string name="keyboardFont_FLKeyboard">flicon</string>
+    <string name="keyboardFont_FLSettings">fliconsettings</string>
+    <string name="keypressVib">Vibração da Tecla</string>
+    <string name="languageAvailable">está disponível! Recarregue a lista de idiomas para fazer o download.</string>
+    <string name="language_update_negative_btn">mais tarde</string>
+    <string name="language_update_positive_btn">atualizar todos</string>
+    <string name="language_update_text">Baixe as últimas atualizações dos idiomas para melhorar a precisão</string>
+    <string name="language_update_title">Atualização de Idiomas</string>
+    <string name="languages">Idiomas</string>
+    <string name="layoutDialogLayout">Layout</string>
+    <string name="learned">Memorizado</string>
+    <string name="legacyLayout">Layout Anterior</string>
+    <string name="look_hint">Confira!</string>
+    <string name="magicBtn">Botão mágico</string>
+    <string name="magic_default">@string/icon_emoji</string>
+    <string name="makeDefault">Definir %1$s como padrão</string>
+    <string name="migrate_get_new_fleksy_btn">baixe o novo fleksy</string>
+    <string name="migrate_maybe_later_btn">mais tarde</string>
+    <string name="migration_message"><Data>"
+ &lt;html>
+ &lt;style>
+ @font-face {
+ font-family: Roboto-Light;
+ src: url(\"file:///android_asset/fonts/Roboto-Light.ttf\")
+ }
+ body {
+ font-family: Roboto-Light;
+ }
+ li {
+ color:#d20050;
+ }
+ &lt;/style>
+ &lt;body>
+ &lt;p align=center>&lt;b>&lt;font size=5>Vem pra festa!&lt;/font>&lt;/b>&lt;/p>
+ &lt;p align=center>Agora o Fleksy é um app totalmente gratuito. Então, este é o momento de baixá-lo - ele não receberá mais atualizações.&lt;/p>
+ &lt;p align=center>Baixe o novo Fleksy para atualizar os novos recursos:&lt;/p>
+ &lt;ul style=list-style-type:disk align=left>
+ &lt;li>&lt;span style=color:#000000>Criador de Temas&lt;/li>
+ &lt;li>&lt;span style=color:#000000>Gift no valor de $8 em compras dentro do app&lt;/li>
+ &lt;li>&lt;span style=color:#000000>Emblema Exclusivo de Produtor Executivo&lt;/li>
+ &lt;li>&lt;span style=color:#000000>TODAS as compras/estatísticas/dicionários/emblemas sincronizados&lt;/li>
+ &lt;/ul>
+ &lt;/body>&lt;/html> "</Data></string>
+    <string name="muted">Silenciado</string>
+    <string name="noInternet">"Não foi possível atualizar a lista de idiomas.
+Verifique a sua conexão de internet."</string>
+    <string name="noLanguageDL">"Não foi possível baixar %1$s
+Verifique a sua conexão de internet."</string>
+    <string name="noRecents">Nenhum Emoji Enviado Recentemente Ainda</string>
+    <string name="noResults">Nenhum Resultado Encontrado</string>
+    <string name="no_extension_toast">Habilitar Extensões em Configurações</string>
+    <string name="no_internet_toast">Parece que não há conexão disponível. Verifique a sua conexão e tente novamente.</string>
+    <string name="nothing" />
+    <string name="nothing_to_restore">Nenhuma compra encontrada</string>
+    <string name="ok">OK</string>
+    <string name="personBtn">Entrar com o Google</string>
+    <string name="personalize">Personalizar</string>
+    <string name="pp">Política de Privacidade</string>
+    <string name="preference_default_summary">Toque para personalizar</string>
+    <string name="preference_updated_summary">Personalização realizada com sucesso.</string>
+    <string name="preference_working_summary">Personalizando…</string>
+    <string name="preparing_theme">Preparando tema</string>
+    <string name="privacyPolicy">Política de Privacidade</string>
+    <string name="refreshDialogRefreshBtn">Recarregar</string>
+    <string name="reinstallFleksy">Reinstalar Agora</string>
+    <string name="removedShortcut">Atalho Removido</string>
+    <string name="removedWord">Palavra Removida</string>
+    <string name="resotred_purchases">%1$d Compras restauradas</string>
+    <string name="restorePurchases">Restaurar compras</string>
+    <string name="restore_error">Ocorreu um erro… Tente novamente mais tarde</string>
+    <string name="restore_purchases_toast">Restaurando compras…</string>
+    <string name="same_shortcut_toast">Atalhos em uso</string>
+    <string name="search_menu_title">Pesquisar</string>
+    <string name="settings">Configurações</string>
+    <string name="shareFailedMsg">Ocorreu um erro. Tente novamente</string>
+    <string name="shortcutBtn">ADICIONAR ATALHO</string>
+    <string name="shortcuts">Atalhos</string>
+    <string name="showCandies">Exibir Sugestões</string>
+    <string name="signIn">Entrar</string>
+    <string name="signOut">Sair</string>
+    <string name="smartSpacing">Espaço inteligente</string>
+    <string name="sms_preference_title">SMS</string>
+    <string name="something_went_wrong_toast">Ocorreu algum erro… Tente novamente mais tarde</string>
+    <string name="soundAndVibration">Som &amp; Vibração</string>
+    <string name="spaceInfo">Informações na barra de espaço</string>
+    <string name="spacebarVib">Vibração da Barra de Espaço</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="subLearning">Memorizando</string>
+    <string name="subTyping">Tecla</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="swapEnterDelete">Insere/apaga botões</string>
+    <string name="swipeDownTutor">Deslize para baixo para selecionar esta palavra</string>
+    <string name="swipeLeftTutor">Deslize para a esquerda para apagar mais rápido</string>
+    <string name="swipeLength">Tamanho da deslizada</string>
+    <string name="syncNow">Sincronizar agora</string>
+    <string name="syncToast">"Entre para sincronizar suas palavras,
+temas e emblemas!"</string>
+    <string name="sync_now_toast">Sincronizando…</string>
+    <string name="tabExtensions">EXTENSÕES</string>
+    <string name="tabSize">TAMANHO</string>
+    <string name="tabTheme">TEMA</string>
+    <string name="tapNHoldDelay">Delay de Toque &amp; Segure</string>
+    <string name="themeBuilder">Criador de Temas</string>
+    <string name="theme_share_text">Confira o meu tema customizado para o Teclado Fleksy!</string>
+    <string name="trial_expired">A versão gratuita do Fleksy expirou.</string>
+    <string name="trial_extended_notification_text">Um presente de \"Boas vindas\"</string>
+    <string name="trial_extended_notification_title">Versão Gratuita Estendida: +5 dias!</string>
+    <string name="tutor_beginHint">Toque para Começar</string>
+    <string name="tutor_changeUpHint">Deslize Duplo!</string>
+    <string name="tutor_change_large1">Não é a palavra certa?&lt;br /></string>
+    <string name="tutor_change_large2">"&lt;b>
+ &lt;font color='#34A0C2'>Deslize para Baixo&lt;/font>&lt;/b> para ver as 
+ sugestões"</string>
+    <string name="tutor_change_title">Alterar</string>
+    <string name="tutor_change_watch1">"Está Errado? &lt;b>&lt;font color='#34A0C2'>
+ Deslize para Baixo&lt;/font>&lt;/b>"</string>
+    <string name="tutor_change_watch2" />
+    <string name="tutor_defaultHint">Confira!</string>
+    <string name="tutor_defaultName">Amigo</string>
+    <string name="tutor_delete_large1">"&lt;b>&lt;font color='#34A0C2'>Deslize para a Esquerda&lt;/font>&lt;/b> para apagar &lt;b>
+ &lt;font color='#34A0C2'>as palavras&lt;/font>&lt;/b>&lt;br />&lt;b>&lt;font color='#34A0C2'>Use o backspace
+ &lt;/font>&lt;/b> para os&lt;b>&lt;font color='#34A0C2'>caracteres&lt;/font>&lt;/b>"</string>
+    <string name="tutor_delete_large2">&lt;br />Tente apagar todo o texto</string>
+    <string name="tutor_delete_title">Apagar</string>
+    <string name="tutor_delete_watch1">"&lt;b>&lt;font color='#34A0C2'>Deslize para a Esquerda&lt;/font>&lt;/b> para &lt;b>
+ &lt;font color='#34A0C2'>apagar&lt;/font>&lt;/b>"</string>
+    <string name="tutor_delete_watch2">Tente apagar todo o texto</string>
+    <string name="tutor_dict_large1">"&lt;b>&lt;font color='#34A0C2'>Deslize para Cima&lt;/font>&lt;/b> para desfazer correção
+ &lt;br />"</string>
+    <string name="tutor_dict_large2">"Repetir para &lt;b>&lt;font color='#34A0C2'>adicionar&lt;/font>&lt;/b> ou apagar palavras do &lt;b>
+ &lt;font color='#34A0C2'>dicionário&lt;/font>&lt;/b>"</string>
+    <string name="tutor_dict_title">Dicionário</string>
+    <string name="tutor_dict_watch1">"&lt;b>&lt;font color='#34A0C2'>Deslizar para Cima&lt;/font>&lt;/b> desfaz a correção."</string>
+    <string name="tutor_dict_watch2">"Novamente para &lt;b>
+ &lt;font color='#34A0C2'>memorizar&lt;/font>&lt;/b>"</string>
+    <string name="tutor_done">Pronto</string>
+    <string name="tutor_finish_large1">Você acabou de usar o Fleksy!&lt;br /></string>
+    <string name="tutor_finish_large2">"Remova a barra de espaço com um &lt;b>&lt;font color='#34A0C2'>
+ Duplo Deslize para Baixo&lt;/font>&lt;/b>&lt;br />"</string>
+    <string name="tutor_finish_title">"Um profissional no &lt;font color='#34A0C2'>Fleksy!&lt;/font>"</string>
+    <string name="tutor_finish_watch1">"Você acabou de usar o &lt;b>&lt;font color='#34A0C2'>Fleksy!&lt;/font>&lt;/b>"</string>
+    <string name="tutor_finish_watch2">"Toque em &lt;b>&lt;font color='#34A0C2'>home&lt;/font>&lt;/b> para começar a digitar!"</string>
+    <string name="tutor_hide_watch1">"&lt;b>&lt;font color='#34A0C2'>Deslize para Baixo&lt;/font>&lt;/b> com &lt;b>&lt;font color='#34A0C2'>
+ Dois Dedos&lt;/font>&lt;/b> para esconder"</string>
+    <string name="tutor_hide_watch2" />
+    <string name="tutor_intro_large1">"Eu sou o &lt;b>&lt;font color='#34A0C2'>Fleksy&lt;/font>&lt;/b>
+ e vou te ajudar a digitar de forma mais fácil.&lt;br />"</string>
+    <string name="tutor_intro_large2">"Não se preocupe 
+ em escrever corretamente,&lt;br />Pode confiar &lt;b>&lt;font color='#34A0C2'>
+ em mim&lt;/font>&lt;/b>"</string>
+    <string name="tutor_intro_title">Olá, %1$s!</string>
+    <string name="tutor_intro_watch1">"Olá! Eu sou &lt;b>&lt;font color='#34A0C2'>
+ Fleksy&lt;/font>&lt;/b>, o seu teclado"</string>
+    <string name="tutor_intro_watch2" />
+    <string name="tutor_punct_large1">"&lt;b>&lt;font color='#34A0C2'>Use o Espaço Novamente&lt;/font>&lt;/b> para inserir a pontuação"</string>
+    <string name="tutor_punct_large2">&lt;br /></string>
+    <string name="tutor_punct_title">Pontuação</string>
+    <string name="tutor_punct_watch1">"&lt;b>&lt;font color='#34A0C2'>Deslize para a direita novamente&lt;/font>&lt;/b> para &lt;b>
+ &lt;font color='#34A0C2'>pontuar&lt;/font>&lt;/b>"</string>
+    <string name="tutor_punct_watch2" />
+    <string name="tutor_shift_watch1">"&lt;b>&lt;font color='#34A0C2'>Deslize para Cima&lt;/font>&lt;/b> usando &lt;b>&lt;font color='#34A0C2'>
+ Dois Dedos&lt;/font>&lt;/b> para usar o &lt;b>&lt;font color='#34A0C2'>Shift&lt;/font>&lt;/b>"</string>
+    <string name="tutor_shift_watch2" />
+    <string name="tutor_space_large1">"Quando quiser usar o espaço, &lt;b>&lt;font color='#34A0C2'>
+ Deslize para a Direita&lt;/font>&lt;/b>&lt;br />"</string>
+    <string name="tutor_space_large2">"(ou aperte a &lt;b>&lt;font color=
+ '#34A0C2'>Barra de Espaço&lt;/font>&lt;/b>)"</string>
+    <string name="tutor_space_title">Espaço</string>
+    <string name="tutor_space_watch1">"Para usar o espaço, &lt;b>&lt;font color='#34A0C2'>Deslize para a Direita&lt;/font>&lt;/b>"</string>
+    <string name="tutor_space_watch2" />
+    <string name="tutor_toggle_watch1">"&lt;b>&lt;font color='#34A0C2'>O toque com dois dedos&lt;/font>&lt;/b> alterna os &lt;b>
+ &lt;font color='#34A0C2'>Símbolos&lt;/font>&lt;/b>"</string>
+    <string name="tutor_toggle_watch2" />
+    <string name="tutorial">Tutorial</string>
+    <string name="tw__composer_hint">O que está acontecendo?</string>
+    <string name="tw__login_btn_txt">Entrar com o Twitter</string>
+    <string name="tw__max_tweet_chars">140</string>
+    <string name="tw__post_tweet">Tweetar</string>
+    <string name="twitter_preference_title">Twitter</string>
+    <string name="typingEff">Eficiência na Digitação</string>
+    <string name="typingSounds">Som da Tecla</string>
+    <string name="typingStrokes">Teclas Digitadas Salvas</string>
+    <string name="typingTypos">Erros de Digitação Corrigidos</string>
+    <string name="underDev">"está sendo criado!
+Os idiomas com mais votos serão lançados mais rápido."</string>
+    <string name="undoBtn">DESFAZER</string>
+    <string name="unlockForFree">Destravar o Fleksy agora!</string>
+    <string name="unlockThemesSlotsFree">Destravar 10 temas e 3 seções</string>
+    <string name="unpacking_theme">Abrindo tema</string>
+    <string name="update_to_keyboard_rewards_confirmation_share_button">ESPALHE A NOTÍCIA</string>
+    <string name="update_to_keyboard_rewards_confirmation_share_text">Está na hora de descobrir o motivo pelo qual o @fleksy é o meu teclado favorito! Agora ele pode ser baixado de graça, finalmente! http://fleksy.com/free</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_body">Agora o Fleksy é um aplicativo gratuito! Como agradecimento pelo seu apoio, gostaríamos de oferecer o Pacote e Emblema de Executive Producer de GRAÇA, um presente no valor total de $8!</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_body_partner">Obrigado por escolher o Fleksy para o seu dispositivo %1$s! Gostaríamos de oferecer 19 temas extras de GRAÇA, um presente no valor total de $15!</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_partner_title">Presente de $15 GRATUITOS!</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_title">Presente de $8 GRATUITOS!</string>
+    <string name="update_to_keyboard_rewards_confirmation_unlock_button">DEMAIS!</string>
+    <string name="upgradeBtn">UPGRADE</string>
+    <string name="upgrade_free">Upgrade Gratuito</string>
+    <string name="upgrade_no">Mais Tarde</string>
+    <string name="upgrade_now">&lt;br/>Faça o upgrade agora para usar de forma ilimitada&lt;br/>Digite à Vontade!&lt;br/></string>
+    <string name="upgrade_yes">Fazer o Upgrade Agora</string>
+    <string name="user_dictionary_preference_title">Dispositivo</string>
+    <string name="v7_preference_off">DESATIVADO</string>
+    <string name="v7_preference_on">ATIVADO</string>
+    <string name="verNumber">version %1$s</string>
+    <string name="voiceFeedback">Saída de Voz</string>
+    <string name="voteForLang">Votar em</string>
+    <string name="weHaveExpired">A versão gratuita do Fleksy expirou</string>
+    <string name="web_store_string_extensions_activation_limit_message">Não foi possível ativar mais cópias desta extensão.</string>
+    <string name="web_store_string_extensions_add_extension_button">Adicionar</string>
+    <string name="web_store_string_extensions_extensions_full_message">As seções estão cheias, apague uma extensão para abrir espaço.</string>
+    <string name="web_store_string_extensions_remove_extension_button">Remover</string>
+    <string name="web_store_string_extensions_setup_extension_button">Configurações</string>
+    <string name="web_store_string_extensions_tutorial_dismiss_button">Entendi</string>
+    <string name="web_store_string_extensions_tutorial_text">Arraste e solte as cartas de extensões para adicionar ou remover os recursos que preferir. <b>Toque nas cartas para mais informações</b>.</string>
+    <string name="web_store_string_extensions_tutorial_title">Extensões</string>
+    <string name="web_store_string_extensions_tweet_button">Solicitar mais Extensões</string>
+    <string name="web_store_string_extensions_tweet_text">Amo o meu Teclado @Fleksy! Gostaria de ver mais #FleksyExtensions! https://fleksy.io/DtVPWT4SkL</string>
+    <string name="web_store_string_size_Large">Grande</string>
+    <string name="web_store_string_size_minimal">Mínimo</string>
+    <string name="web_store_string_size_spacebar">Barra de Espaço</string>
+    <string name="web_store_string_themes_bundle_buy_button">COMPRAR</string>
+    <string name="web_store_string_themes_free_button">GRATUITO</string>
+    <string name="web_store_string_themes_free_theme_callout">Selecione seu Tema Gratuito</string>
+    <string name="web_store_string_themes_free_theme_unlock" formatted="false">Destravar tema %theme_name%</string>
+    <string name="web_store_string_themes_tweet_button">Solicitar mais Temas</string>
+    <string name="web_store_string_themes_tweet_text">Amo o meu Teclado @Fleksy! Gostaria de ver mais #FleksyThemes! https://fleksy.io/DtVPWT4SkL</string>
+    <string name="web_store_string_themes_unlock_label">Desbloquear</string>
+    <string name="web_store_string_themes_upgrade">UPGRADE</string>
+    <string name="worksOnlyOn4_0">Fleksy funciona apenas no Android 4.0+</string>
+</resources>

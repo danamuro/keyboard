@@ -1,0 +1,837 @@
+.class public final Lcom/syntellia/fleksy/kb/R$color;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/syntellia/fleksy/kb/R;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "color"
+.end annotation
+
+
+# static fields
+.field public static final abc_background_cache_hint_selector_material_dark:I = 0x7f060000
+
+.field public static final abc_background_cache_hint_selector_material_light:I = 0x7f060001
+
+.field public static final abc_btn_colored_borderless_text_material:I = 0x7f060002
+
+.field public static final abc_btn_colored_text_material:I = 0x7f060003
+
+.field public static final abc_color_highlight_material:I = 0x7f060004
+
+.field public static final abc_hint_foreground_material_dark:I = 0x7f060005
+
+.field public static final abc_hint_foreground_material_light:I = 0x7f060006
+
+.field public static final abc_input_method_navigation_guard:I = 0x7f060007
+
+.field public static final abc_primary_text_disable_only_material_dark:I = 0x7f060008
+
+.field public static final abc_primary_text_disable_only_material_light:I = 0x7f060009
+
+.field public static final abc_primary_text_material_dark:I = 0x7f06000a
+
+.field public static final abc_primary_text_material_light:I = 0x7f06000b
+
+.field public static final abc_search_url_text:I = 0x7f06000c
+
+.field public static final abc_search_url_text_normal:I = 0x7f06000d
+
+.field public static final abc_search_url_text_pressed:I = 0x7f06000e
+
+.field public static final abc_search_url_text_selected:I = 0x7f06000f
+
+.field public static final abc_secondary_text_material_dark:I = 0x7f060010
+
+.field public static final abc_secondary_text_material_light:I = 0x7f060011
+
+.field public static final abc_tint_btn_checkable:I = 0x7f060012
+
+.field public static final abc_tint_default:I = 0x7f060013
+
+.field public static final abc_tint_edittext:I = 0x7f060014
+
+.field public static final abc_tint_seek_thumb:I = 0x7f060015
+
+.field public static final abc_tint_spinner:I = 0x7f060016
+
+.field public static final abc_tint_switch_track:I = 0x7f060017
+
+.field public static final about_your_privacy_checkbox_filter_tint:I = 0x7f060018
+
+.field public static final accent_material_dark:I = 0x7f060019
+
+.field public static final accent_material_light:I = 0x7f06001a
+
+.field public static final achievement_activity_item_locked_text_color:I = 0x7f06001b
+
+.field public static final achievement_activity_item_unlocked_text_color:I = 0x7f06001c
+
+.field public static final androidx_core_ripple_material_light:I = 0x7f06001d
+
+.field public static final androidx_core_secondary_text_default_material_light:I = 0x7f06001e
+
+.field public static final app_filter_label_color:I = 0x7f06001f
+
+.field public static final background_floating_material_dark:I = 0x7f060020
+
+.field public static final background_floating_material_light:I = 0x7f060021
+
+.field public static final background_material_dark:I = 0x7f060022
+
+.field public static final background_material_light:I = 0x7f060023
+
+.field public static final badge_anniversary:I = 0x7f060024
+
+.field public static final badge_anniversary_bg:I = 0x7f060025
+
+.field public static final badge_bilingual_bg:I = 0x7f060026
+
+.field public static final badge_blurredlines_bg:I = 0x7f060027
+
+.field public static final badge_cloudlife_bg:I = 0x7f060028
+
+.field public static final badge_earlysupporter:I = 0x7f060029
+
+.field public static final badge_earlysupporter_bg:I = 0x7f06002a
+
+.field public static final badge_emojifanatic_bg:I = 0x7f06002b
+
+.field public static final badge_evangelist:I = 0x7f06002c
+
+.field public static final badge_evangelist_bg:I = 0x7f06002d
+
+.field public static final badge_everyone_gets_a_theme_bg:I = 0x7f06002e
+
+.field public static final badge_executive_producer:I = 0x7f06002f
+
+.field public static final badge_executive_producer_bg:I = 0x7f060030
+
+.field public static final badge_eyesfree_bg:I = 0x7f060031
+
+.field public static final badge_fleksybird_bg:I = 0x7f060032
+
+.field public static final badge_fleksymaster:I = 0x7f060033
+
+.field public static final badge_fleksymaster_bg:I = 0x7f060034
+
+.field public static final badge_fluentingibberish_bg:I = 0x7f060035
+
+.field public static final badge_gestureguru_bg:I = 0x7f060036
+
+.field public static final badge_gesturesensei_bg:I = 0x7f060037
+
+.field public static final badge_gesturewizard:I = 0x7f060038
+
+.field public static final badge_gesturewizard_bg:I = 0x7f060039
+
+.field public static final badge_ghost_bg:I = 0x7f06003a
+
+.field public static final badge_gif_brothers_bg:I = 0x7f06003b
+
+.field public static final badge_goat:I = 0x7f06003c
+
+.field public static final badge_goat_bg:I = 0x7f06003d
+
+.field public static final badge_got_got_need_bg:I = 0x7f06003e
+
+.field public static final badge_igjtrt_bg:I = 0x7f06003f
+
+.field public static final badge_integration_bg:I = 0x7f060040
+
+.field public static final badge_invisible_bg:I = 0x7f060041
+
+.field public static final badge_kingofkeyboards_bg:I = 0x7f060042
+
+.field public static final badge_lexicon_bg:I = 0x7f060043
+
+.field public static final badge_meta_bg:I = 0x7f060044
+
+.field public static final badge_minime_bg:I = 0x7f060045
+
+.field public static final badge_movie_maker:I = 0x7f060046
+
+.field public static final badge_movie_maker_bg:I = 0x7f060047
+
+.field public static final badge_poweruser_bg:I = 0x7f060048
+
+.field public static final badge_privateclub:I = 0x7f060049
+
+.field public static final badge_radiostar_bg:I = 0x7f06004a
+
+.field public static final badge_rank1:I = 0x7f06004b
+
+.field public static final badge_rank1_bg:I = 0x7f06004c
+
+.field public static final badge_snapshot_bg:I = 0x7f06004d
+
+.field public static final badge_socialbutterfly_bg:I = 0x7f06004e
+
+.field public static final badge_speedgamebronze_bg:I = 0x7f06004f
+
+.field public static final badge_speedgamegold_bg:I = 0x7f060050
+
+.field public static final badge_speedgameplatinum:I = 0x7f060051
+
+.field public static final badge_speedgameplatinum_bg:I = 0x7f060052
+
+.field public static final badge_speedgamesilver_bg:I = 0x7f060053
+
+.field public static final badge_sticker_love_bg:I = 0x7f060054
+
+.field public static final badge_stickers_everywhere_bg:I = 0x7f060055
+
+.field public static final badge_swipedash_bg:I = 0x7f060056
+
+.field public static final badge_swipemarathon_bg:I = 0x7f060057
+
+.field public static final badge_swipesprint_bg:I = 0x7f060058
+
+.field public static final badge_swipetoenter_bg:I = 0x7f060059
+
+.field public static final badge_synergy_bg:I = 0x7f06005a
+
+.field public static final badge_tastetherainbow_bg:I = 0x7f06005b
+
+.field public static final badge_text_a_theme:I = 0x7f06005c
+
+.field public static final badge_text_a_theme_bg:I = 0x7f06005d
+
+.field public static final badge_theme_builder:I = 0x7f06005e
+
+.field public static final badge_theme_builder_bg:I = 0x7f06005f
+
+.field public static final badge_twentieth_century_gif_bg:I = 0x7f060060
+
+.field public static final badge_twittastic_bg:I = 0x7f060061
+
+.field public static final badge_valentines:I = 0x7f060062
+
+.field public static final badge_valentines_bg:I = 0x7f060063
+
+.field public static final badge_vanish_bg:I = 0x7f060064
+
+.field public static final badge_worldsfastest:I = 0x7f060065
+
+.field public static final badge_worldsfastest_bg:I = 0x7f060066
+
+.field public static final black:I = 0x7f060067
+
+.field public static final black_personalization:I = 0x7f060068
+
+.field public static final blackgray:I = 0x7f060069
+
+.field public static final blue_bill_gift_for_pop_up_circle:I = 0x7f06006a
+
+.field public static final blue_curtain:I = 0x7f06006b
+
+.field public static final blue_home:I = 0x7f06006c
+
+.field public static final blue_personalization1:I = 0x7f06006d
+
+.field public static final blue_personalization2:I = 0x7f06006e
+
+.field public static final bright_foreground_disabled_material_dark:I = 0x7f06006f
+
+.field public static final bright_foreground_disabled_material_light:I = 0x7f060070
+
+.field public static final bright_foreground_inverse_material_dark:I = 0x7f060071
+
+.field public static final bright_foreground_inverse_material_light:I = 0x7f060072
+
+.field public static final bright_foreground_material_dark:I = 0x7f060073
+
+.field public static final bright_foreground_material_light:I = 0x7f060074
+
+.field public static final browser_actions_bg_grey:I = 0x7f060075
+
+.field public static final browser_actions_divider_color:I = 0x7f060076
+
+.field public static final browser_actions_text_color:I = 0x7f060077
+
+.field public static final browser_actions_title_color:I = 0x7f060078
+
+.field public static final button_material_dark:I = 0x7f060079
+
+.field public static final button_material_light:I = 0x7f06007a
+
+.field public static final cardview_dark_background:I = 0x7f06007b
+
+.field public static final cardview_light_background:I = 0x7f06007c
+
+.field public static final cardview_shadow_end_color:I = 0x7f06007d
+
+.field public static final cardview_shadow_start_color:I = 0x7f06007e
+
+.field public static final charcoal:I = 0x7f06007f
+
+.field public static final common_google_signin_btn_text_dark:I = 0x7f060080
+
+.field public static final common_google_signin_btn_text_dark_default:I = 0x7f060081
+
+.field public static final common_google_signin_btn_text_dark_disabled:I = 0x7f060082
+
+.field public static final common_google_signin_btn_text_dark_focused:I = 0x7f060083
+
+.field public static final common_google_signin_btn_text_dark_pressed:I = 0x7f060084
+
+.field public static final common_google_signin_btn_text_light:I = 0x7f060085
+
+.field public static final common_google_signin_btn_text_light_default:I = 0x7f060086
+
+.field public static final common_google_signin_btn_text_light_disabled:I = 0x7f060087
+
+.field public static final common_google_signin_btn_text_light_focused:I = 0x7f060088
+
+.field public static final common_google_signin_btn_text_light_pressed:I = 0x7f060089
+
+.field public static final common_google_signin_btn_tint:I = 0x7f06008a
+
+.field public static final crop__button_bar:I = 0x7f06008b
+
+.field public static final crop__button_text:I = 0x7f06008c
+
+.field public static final crop__selector_focused:I = 0x7f06008d
+
+.field public static final crop__selector_pressed:I = 0x7f06008e
+
+.field public static final dark_btn:I = 0x7f06008f
+
+.field public static final dark_dim:I = 0x7f060090
+
+.field public static final dark_gray:I = 0x7f060091
+
+.field public static final dark_home:I = 0x7f060092
+
+.field public static final dark_key:I = 0x7f060093
+
+.field public static final dark_shade:I = 0x7f060094
+
+.field public static final dark_swipe:I = 0x7f060095
+
+.field public static final dark_tile:I = 0x7f060096
+
+.field public static final darkgray:I = 0x7f060097
+
+.field public static final darkterracotta:I = 0x7f060098
+
+.field public static final davygrey:I = 0x7f060099
+
+.field public static final default_pill_text_color:I = 0x7f06009a
+
+.field public static final design_bottom_navigation_shadow_color:I = 0x7f06009b
+
+.field public static final design_default_color_primary:I = 0x7f06009c
+
+.field public static final design_default_color_primary_dark:I = 0x7f06009d
+
+.field public static final design_error:I = 0x7f06009e
+
+.field public static final design_fab_shadow_end_color:I = 0x7f06009f
+
+.field public static final design_fab_shadow_mid_color:I = 0x7f0600a0
+
+.field public static final design_fab_shadow_start_color:I = 0x7f0600a1
+
+.field public static final design_fab_stroke_end_inner_color:I = 0x7f0600a2
+
+.field public static final design_fab_stroke_end_outer_color:I = 0x7f0600a3
+
+.field public static final design_fab_stroke_top_inner_color:I = 0x7f0600a4
+
+.field public static final design_fab_stroke_top_outer_color:I = 0x7f0600a5
+
+.field public static final design_snackbar_background_color:I = 0x7f0600a6
+
+.field public static final design_tint_password_toggle:I = 0x7f0600a7
+
+.field public static final dim_foreground_disabled_material_dark:I = 0x7f0600a8
+
+.field public static final dim_foreground_disabled_material_light:I = 0x7f0600a9
+
+.field public static final dim_foreground_material_dark:I = 0x7f0600aa
+
+.field public static final dim_foreground_material_light:I = 0x7f0600ab
+
+.field public static final dimgray:I = 0x7f0600ac
+
+.field public static final emogi_pill_background_color:I = 0x7f0600ad
+
+.field public static final error_color_material_dark:I = 0x7f0600ae
+
+.field public static final error_color_material_light:I = 0x7f0600af
+
+.field public static final facebook_primary:I = 0x7f0600b0
+
+.field public static final facebook_primaryDark:I = 0x7f0600b1
+
+.field public static final fandango:I = 0x7f0600b2
+
+.field public static final fapp_store_charcoal:I = 0x7f0600b3
+
+.field public static final fapp_store_disabled_foreground_color:I = 0x7f0600b4
+
+.field public static final fapp_store_icon_disabled:I = 0x7f0600b5
+
+.field public static final fapp_store_icon_enabled:I = 0x7f0600b6
+
+.field public static final fapp_store_icon_enabled_red:I = 0x7f0600b7
+
+.field public static final fapp_store_installed_background:I = 0x7f0600b8
+
+.field public static final fapp_store_red:I = 0x7f0600b9
+
+.field public static final fapp_store_selected_background_color:I = 0x7f0600ba
+
+.field public static final fapp_store_separator:I = 0x7f0600bb
+
+.field public static final fapp_store_uninstalled_background:I = 0x7f0600bc
+
+.field public static final filter_not_selected:I = 0x7f0600bd
+
+.field public static final flame:I = 0x7f0600be
+
+.field public static final flblack:I = 0x7f0600bf
+
+.field public static final flblack_darkest:I = 0x7f0600c0
+
+.field public static final flblack_light:I = 0x7f0600c1
+
+.field public static final flblack_true:I = 0x7f0600c2
+
+.field public static final flblue:I = 0x7f0600c3
+
+.field public static final flblue_dark:I = 0x7f0600c4
+
+.field public static final fleksy_icon_background:I = 0x7f0600c5
+
+.field public static final fleksyblue:I = 0x7f0600c6
+
+.field public static final fleksygreen:I = 0x7f0600c7
+
+.field public static final fleksyorange:I = 0x7f0600c8
+
+.field public static final fleksypink:I = 0x7f0600c9
+
+.field public static final fleksyshadowgreen:I = 0x7f0600ca
+
+.field public static final fleksyshadoworange:I = 0x7f0600cb
+
+.field public static final fleksyshadowpink:I = 0x7f0600cc
+
+.field public static final flgray:I = 0x7f0600cd
+
+.field public static final flgray_light:I = 0x7f0600ce
+
+.field public static final flgrey:I = 0x7f0600cf
+
+.field public static final flgrey_light:I = 0x7f0600d0
+
+.field public static final flgrey_lighter:I = 0x7f0600d1
+
+.field public static final flwhite:I = 0x7f0600d2
+
+.field public static final flwhite_dark:I = 0x7f0600d3
+
+.field public static final flwhite_true:I = 0x7f0600d4
+
+.field public static final foreground_material_dark:I = 0x7f0600d5
+
+.field public static final foreground_material_light:I = 0x7f0600d6
+
+.field public static final framework_background:I = 0x7f0600d7
+
+.field public static final framework_background_theme:I = 0x7f0600d8
+
+.field public static final framework_background_transparent:I = 0x7f0600d9
+
+.field public static final gallery_fragment_divider_color:I = 0x7f0600da
+
+.field public static final ghost_btm_bg1:I = 0x7f0600db
+
+.field public static final ghost_btm_bg2:I = 0x7f0600dc
+
+.field public static final ghost_top_bg1:I = 0x7f0600dd
+
+.field public static final ghost_top_bg2:I = 0x7f0600de
+
+.field public static final gifnote_artist_label_color:I = 0x7f0600df
+
+.field public static final gifnote_lyrics_color:I = 0x7f0600e0
+
+.field public static final gifnote_pill_background_color:I = 0x7f0600e1
+
+.field public static final gifskey_pill_background_color:I = 0x7f0600e2
+
+.field public static final gold_bill_gift_for_pop_up_icon:I = 0x7f0600e3
+
+.field public static final green_personalization:I = 0x7f0600e4
+
+.field public static final highlight_blue:I = 0x7f0600e5
+
+.field public static final highlightblueinsertionmark:I = 0x7f0600e6
+
+.field public static final highlighted_text_material_dark:I = 0x7f0600e7
+
+.field public static final highlighted_text_material_light:I = 0x7f0600e8
+
+.field public static final host_activity_background_color:I = 0x7f0600e9
+
+.field public static final host_activity_drawer_background_color_end:I = 0x7f0600ea
+
+.field public static final host_activity_drawer_background_color_start:I = 0x7f0600eb
+
+.field public static final host_activity_primary_color:I = 0x7f0600ec
+
+.field public static final host_activity_secondary_color:I = 0x7f0600ed
+
+.field public static final host_activity_tertiary_color:I = 0x7f0600ee
+
+.field public static final host_app_tab_color_selector:I = 0x7f0600ef
+
+.field public static final hotpink:I = 0x7f0600f0
+
+.field public static final huggg_pill_background_color:I = 0x7f0600f1
+
+.field public static final icon_foreground_dark_on_light:I = 0x7f0600f2
+
+.field public static final invisible:I = 0x7f0600f3
+
+.field public static final isabelline:I = 0x7f0600f4
+
+.field public static final junglegreen:I = 0x7f0600f5
+
+.field public static final licenses_activity_background_color:I = 0x7f0600f6
+
+.field public static final light_btn:I = 0x7f0600f7
+
+.field public static final light_dim:I = 0x7f0600f8
+
+.field public static final light_home:I = 0x7f0600f9
+
+.field public static final light_key:I = 0x7f0600fa
+
+.field public static final light_shade:I = 0x7f0600fb
+
+.field public static final light_swipe:I = 0x7f0600fc
+
+.field public static final light_tile:I = 0x7f0600fd
+
+.field public static final lightcyan:I = 0x7f0600fe
+
+.field public static final manatee:I = 0x7f0600ff
+
+.field public static final material_blue_grey_800:I = 0x7f060100
+
+.field public static final material_blue_grey_900:I = 0x7f060101
+
+.field public static final material_blue_grey_950:I = 0x7f060102
+
+.field public static final material_deep_teal_200:I = 0x7f060103
+
+.field public static final material_deep_teal_500:I = 0x7f060104
+
+.field public static final material_grey_100:I = 0x7f060105
+
+.field public static final material_grey_300:I = 0x7f060106
+
+.field public static final material_grey_50:I = 0x7f060107
+
+.field public static final material_grey_600:I = 0x7f060108
+
+.field public static final material_grey_800:I = 0x7f060109
+
+.field public static final material_grey_850:I = 0x7f06010a
+
+.field public static final material_grey_900:I = 0x7f06010b
+
+.field public static final mediumturquoise:I = 0x7f06010c
+
+.field public static final mtrl_bottom_nav_colored_item_tint:I = 0x7f06010d
+
+.field public static final mtrl_bottom_nav_item_tint:I = 0x7f06010e
+
+.field public static final mtrl_btn_bg_color_disabled:I = 0x7f06010f
+
+.field public static final mtrl_btn_bg_color_selector:I = 0x7f060110
+
+.field public static final mtrl_btn_ripple_color:I = 0x7f060111
+
+.field public static final mtrl_btn_stroke_color_selector:I = 0x7f060112
+
+.field public static final mtrl_btn_text_btn_ripple_color:I = 0x7f060113
+
+.field public static final mtrl_btn_text_color_disabled:I = 0x7f060114
+
+.field public static final mtrl_btn_text_color_selector:I = 0x7f060115
+
+.field public static final mtrl_btn_transparent_bg_color:I = 0x7f060116
+
+.field public static final mtrl_chip_background_color:I = 0x7f060117
+
+.field public static final mtrl_chip_close_icon_tint:I = 0x7f060118
+
+.field public static final mtrl_chip_ripple_color:I = 0x7f060119
+
+.field public static final mtrl_chip_text_color:I = 0x7f06011a
+
+.field public static final mtrl_fab_ripple_color:I = 0x7f06011b
+
+.field public static final mtrl_scrim_color:I = 0x7f06011c
+
+.field public static final mtrl_tabs_colored_ripple_color:I = 0x7f06011d
+
+.field public static final mtrl_tabs_icon_color_selector:I = 0x7f06011e
+
+.field public static final mtrl_tabs_icon_color_selector_colored:I = 0x7f06011f
+
+.field public static final mtrl_tabs_legacy_text_color_selector:I = 0x7f060120
+
+.field public static final mtrl_tabs_ripple_color:I = 0x7f060121
+
+.field public static final mtrl_text_btn_text_color_selector:I = 0x7f060122
+
+.field public static final mtrl_textinput_default_box_stroke_color:I = 0x7f060123
+
+.field public static final mtrl_textinput_disabled_color:I = 0x7f060124
+
+.field public static final mtrl_textinput_filled_box_default_background_color:I = 0x7f060125
+
+.field public static final mtrl_textinput_hovered_box_stroke_color:I = 0x7f060126
+
+.field public static final notification_action_color_filter:I = 0x7f060127
+
+.field public static final notification_icon_bg_color:I = 0x7f060128
+
+.field public static final notification_material_background_media_default_color:I = 0x7f060129
+
+.field public static final onboarding_activity_text_color:I = 0x7f06012a
+
+.field public static final onboarding_background:I = 0x7f06012b
+
+.field public static final outer_space:I = 0x7f06012c
+
+.field public static final outerspace:I = 0x7f06012d
+
+.field public static final paleblue:I = 0x7f06012e
+
+.field public static final palette_blue:I = 0x7f06012f
+
+.field public static final palette_blue_50:I = 0x7f060130
+
+.field public static final palette_charcoal:I = 0x7f060131
+
+.field public static final palette_green:I = 0x7f060132
+
+.field public static final palette_indigo:I = 0x7f060133
+
+.field public static final palette_orange:I = 0x7f060134
+
+.field public static final palette_pink:I = 0x7f060135
+
+.field public static final palette_shadow_blue:I = 0x7f060136
+
+.field public static final palette_shadow_green:I = 0x7f060137
+
+.field public static final palette_shadow_orange:I = 0x7f060138
+
+.field public static final palette_shadow_pink:I = 0x7f060139
+
+.field public static final palette_soft_blue:I = 0x7f06013a
+
+.field public static final pearlaqua:I = 0x7f06013b
+
+.field public static final pistachio:I = 0x7f06013c
+
+.field public static final platinum:I = 0x7f06013d
+
+.field public static final preference_fallback_accent_color:I = 0x7f06013e
+
+.field public static final primary_dark_material_dark:I = 0x7f06013f
+
+.field public static final primary_dark_material_light:I = 0x7f060140
+
+.field public static final primary_material_dark:I = 0x7f060141
+
+.field public static final primary_material_light:I = 0x7f060142
+
+.field public static final primary_text_default_material_dark:I = 0x7f060143
+
+.field public static final primary_text_default_material_light:I = 0x7f060144
+
+.field public static final primary_text_disabled_material_dark:I = 0x7f060145
+
+.field public static final primary_text_disabled_material_light:I = 0x7f060146
+
+.field public static final radical_red:I = 0x7f060147
+
+.field public static final radicalred:I = 0x7f060148
+
+.field public static final red_personalization:I = 0x7f060149
+
+.field public static final ripple_material_dark:I = 0x7f06014a
+
+.field public static final ripple_material_light:I = 0x7f06014b
+
+.field public static final rust:I = 0x7f06014c
+
+.field public static final search_field:I = 0x7f06014d
+
+.field public static final secondary_text_default_material_dark:I = 0x7f06014e
+
+.field public static final secondary_text_default_material_light:I = 0x7f06014f
+
+.field public static final secondary_text_disabled_material_dark:I = 0x7f060150
+
+.field public static final secondary_text_disabled_material_light:I = 0x7f060151
+
+.field public static final semitransparent:I = 0x7f060152
+
+.field public static final settings_accent:I = 0x7f060153
+
+.field public static final settings_accentDark:I = 0x7f060154
+
+.field public static final settings_primary:I = 0x7f060155
+
+.field public static final settings_primaryDark:I = 0x7f060156
+
+.field public static final settings_statusbar:I = 0x7f060157
+
+.field public static final silver:I = 0x7f060158
+
+.field public static final skyblue:I = 0x7f060159
+
+.field public static final skyscanner_pill_background_color:I = 0x7f06015a
+
+.field public static final spotify:I = 0x7f06015b
+
+.field public static final switch_thumb_disabled_material_dark:I = 0x7f06015c
+
+.field public static final switch_thumb_disabled_material_light:I = 0x7f06015d
+
+.field public static final switch_thumb_material_dark:I = 0x7f06015e
+
+.field public static final switch_thumb_material_light:I = 0x7f06015f
+
+.field public static final switch_thumb_normal_material_dark:I = 0x7f060160
+
+.field public static final switch_thumb_normal_material_light:I = 0x7f060161
+
+.field public static final taupegray:I = 0x7f060162
+
+.field public static final tenPercentTransparent:I = 0x7f060163
+
+.field public static final theme_preview_background_stroke_color:I = 0x7f060164
+
+.field public static final thulianpink:I = 0x7f060165
+
+.field public static final timberwolf:I = 0x7f060166
+
+.field public static final tooltip_background_dark:I = 0x7f060167
+
+.field public static final tooltip_background_light:I = 0x7f060168
+
+.field public static final transparent:I = 0x7f060169
+
+.field public static final tw__blue_default:I = 0x7f06016a
+
+.field public static final tw__blue_pressed:I = 0x7f06016b
+
+.field public static final tw__composer_black:I = 0x7f06016c
+
+.field public static final tw__composer_blue:I = 0x7f06016d
+
+.field public static final tw__composer_blue_text:I = 0x7f06016e
+
+.field public static final tw__composer_deep_gray:I = 0x7f06016f
+
+.field public static final tw__composer_light_gray:I = 0x7f060170
+
+.field public static final tw__composer_red:I = 0x7f060171
+
+.field public static final tw__composer_white:I = 0x7f060172
+
+.field public static final tw__light_gray:I = 0x7f060173
+
+.field public static final tw__solid_white:I = 0x7f060174
+
+.field public static final twitter_color:I = 0x7f060175
+
+.field public static final urobilin:I = 0x7f060176
+
+.field public static final vboard_overlay_background_color:I = 0x7f060177
+
+.field public static final vboard_pill_background_color:I = 0x7f060178
+
+.field public static final vboard_pill_text_color:I = 0x7f060179
+
+.field public static final vboard_tv_button_background_color:I = 0x7f06017a
+
+.field public static final verdigris:I = 0x7f06017b
+
+.field public static final verdigris_1:I = 0x7f06017c
+
+.field public static final vimodji_pill_background_color:I = 0x7f06017d
+
+.field public static final vlipsy_duration_background_color:I = 0x7f06017e
+
+.field public static final vlipsy_pill_background_color:I = 0x7f06017f
+
+.field public static final wallet_bright_foreground_disabled_holo_light:I = 0x7f060180
+
+.field public static final wallet_bright_foreground_holo_dark:I = 0x7f060181
+
+.field public static final wallet_bright_foreground_holo_light:I = 0x7f060182
+
+.field public static final wallet_dim_foreground_disabled_holo_dark:I = 0x7f060183
+
+.field public static final wallet_dim_foreground_holo_dark:I = 0x7f060184
+
+.field public static final wallet_highlighted_text_holo_dark:I = 0x7f060185
+
+.field public static final wallet_highlighted_text_holo_light:I = 0x7f060186
+
+.field public static final wallet_hint_foreground_holo_dark:I = 0x7f060187
+
+.field public static final wallet_hint_foreground_holo_light:I = 0x7f060188
+
+.field public static final wallet_holo_blue_light:I = 0x7f060189
+
+.field public static final wallet_link_text_light:I = 0x7f06018a
+
+.field public static final wallet_primary_text_holo_light:I = 0x7f06018b
+
+.field public static final wallet_secondary_text_holo_dark:I = 0x7f06018c
+
+.field public static final web_store_bg:I = 0x7f06018d
+
+.field public static final white:I = 0x7f06018e
+
+.field public static final white_1:I = 0x7f06018f
+
+.field public static final white_smoke:I = 0x7f060190
+
+.field public static final whitesmokebackground:I = 0x7f060191
+
+.field public static final yelp:I = 0x7f060192
+
+.field public static final yelp_pill_background_color:I = 0x7f060193
+
+.field public static final youtube:I = 0x7f060194
+
+.field public static final youtubelight:I = 0x7f060195
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

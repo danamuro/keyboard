@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/section_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="1.0" android:layout_alignParentLeft="true" android:layout_alignParentTop="true">
+        <TextView android:textAppearance="@style/TextAppearance.AppCompat.Menu" android:id="@id/section_text" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/settings_offset_min" android:layout_weight="1.0" />
+        <TextView android:textAppearance="@style/TextAppearance.AppCompat.Menu" android:id="@id/section_select" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/settings_offset_min" android:alpha="0.6" />
+    </LinearLayout>
+    <RadioGroup android:orientation="vertical" android:id="@id/section_radio_group" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/settings_offset_min" android:layout_marginRight="@dimen/settings_offset_min" android:layout_marginBottom="@dimen/settings_offset_min" android:layout_below="@id/section_container" android:layout_alignParentLeft="true" />
+</RelativeLayout>

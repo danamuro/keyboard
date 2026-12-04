@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="fadingIcons_settings">
+        <item>@string/fadingIcons_always</item>
+        <item>@string/fadingIcons_fade</item>
+        <item>@string/fadingIcons_off</item>
+    </string-array>
+    <string-array name="magic_settings">
+        <item>Emoji</item>
+        <item>Microphone</item>
+        <item>Settings</item>
+        <item>Comma</item>
+        <item>Autocorrect On/Off</item>
+        <item>Change Language</item>
+    </string-array>
+    <string-array name="tutor_candies">
+        <item>xxxxxxx</item>
+        <item>awesome</item>
+        <item>easy</item>
+        <item>amazing</item>
+        <item>simple</item>
+        <item>effortless</item>
+    </string-array>
+    <string-array name="tutor_intro_craps">
+        <item>Tioksa</item>
+        <item>ligeb</item>
+        <item>vdigne</item>
+        <item>mjdinse</item>
+    </string-array>
+    <string-array name="tutor_intro_words">
+        <item>Fleksy</item>
+        <item>makes</item>
+        <item>typing</item>
+        <item>mjdinse</item>
+    </string-array>
+    <string-array name="tutor_learning_fails">
+        <item>Flekscellent</item>
+    </string-array>
+    <string-array name="tutor_learning_words">
+        <item>Flekscellent</item>
+    </string-array>
+</resources>

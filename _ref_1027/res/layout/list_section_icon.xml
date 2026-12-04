@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="@dimen/settings_offset_section"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/section_icon" android:layout_width="@dimen/settings_offset_section_image" android:layout_height="@dimen/settings_offset_section_image" android:layout_marginLeft="@dimen/settings_offset_min" android:layout_centerVertical="true" />
+    <TextView android:textAppearance="@style/TextAppearance.AppCompat.Body2" android:id="@id/section_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/settings_offset_max" android:layout_marginRight="@dimen/settings_offset_min" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+</RelativeLayout>

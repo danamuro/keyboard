@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/setting_header" />
+    <LinearLayout android:orientation="vertical" android:id="@id/settingExpandedView" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <co.thingthing.fleksy.core.settings.ui.views.SettingSoundView android:id="@id/settingSoundTypeFleksyOriginal" android:layout_width="match_parent" android:layout_height="@dimen/settings_sound_type_view_height" app:soundTypeLabel="1. Fleksy Original" />
+        <co.thingthing.fleksy.core.settings.ui.views.SettingSoundView android:id="@id/settingSoundTypeArcade" android:layout_width="match_parent" android:layout_height="@dimen/settings_sound_type_view_height" app:soundTypeLabel="2. Arcade" />
+        <co.thingthing.fleksy.core.settings.ui.views.SettingSoundView android:id="@id/settingSoundTypeClack" android:layout_width="match_parent" android:layout_height="@dimen/settings_sound_type_view_height" app:soundTypeLabel="3. Clack" />
+        <co.thingthing.fleksy.core.settings.ui.views.SettingSoundView android:id="@id/settingSoundTypeGrit" android:layout_width="match_parent" android:layout_height="@dimen/settings_sound_type_view_height" app:soundTypeLabel="4. Grit" />
+    </LinearLayout>
+</LinearLayout>

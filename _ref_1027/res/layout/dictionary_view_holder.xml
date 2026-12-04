@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/host_activity_secondary_color" android:id="@id/dictionaryWord" android:padding="@dimen/spacing_large" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="@font/gilroy_medium" />
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end|center" android:id="@id/dictionaryWordDelete" android:padding="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_delete" app:tint="@color/host_activity_secondary_color" />
+</FrameLayout>

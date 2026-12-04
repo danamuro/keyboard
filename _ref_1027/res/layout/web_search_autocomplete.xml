@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge style="@style/autocomplete"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/suggestion1" layout="@layout/web_search_suggestion" style="@style/websearch_suggestion" />
+    <include android:id="@id/suggestion2" layout="@layout/web_search_suggestion" style="@style/websearch_suggestion" />
+    <include android:id="@id/suggestion3" layout="@layout/web_search_suggestion" style="@style/websearch_suggestion" />
+    <include android:id="@id/suggestion4" layout="@layout/web_search_suggestion" style="@style/websearch_suggestion" />
+</merge>

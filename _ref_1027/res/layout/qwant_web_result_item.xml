@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<co.thingthing.framework.ui.view.ResultsCardView style="@style/app_result_card_big"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout style="@style/app_result_card_content">
+        <androidx.emoji.widget.EmojiTextView android:textAppearance="@style/app_result_card_title" android:ellipsize="end" android:id="@id/title" android:layout_width="210.0dp" android:layout_height="wrap_content" android:maxLines="1" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <androidx.emoji.widget.EmojiTextView android:textAppearance="@style/app_result_card_text_description" android:ellipsize="end" android:id="@id/description" android:layout_width="210.0dp" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:maxLines="4" android:lineSpacingExtra="2.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/title" />
+        <androidx.emoji.widget.EmojiTextView android:textAppearance="@style/app_result_card_text_footer" android:ellipsize="end" android:id="@id/freshness" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="0.0dp" android:layout_marginTop="0.0dp" android:layout_marginRight="8.0dp" android:layout_marginBottom="0.0dp" android:maxLines="1" app:layout_constraintBottom_toBottomOf="@id/external_open_button" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toLeftOf="@id/external_open_button" app:layout_constraintTop_toTopOf="@id/external_open_button" />
+        <FrameLayout android:layout_gravity="end|bottom" android:id="@id/external_open_button" android:layout_width="@dimen/card_external_open_icon_clickable_size" android:layout_height="@dimen/card_external_open_icon_clickable_size" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/external_open" app:srcCompat="@drawable/icon_open" style="@style/app_result_open_external_icon" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</co.thingthing.framework.ui.view.ResultsCardView>

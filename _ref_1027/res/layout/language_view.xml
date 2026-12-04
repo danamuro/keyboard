@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/languageView" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/languageViewBackButton" android:padding="@dimen/settings_back_button_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_settings_back_button" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/font_xx_large" android:textColor="@color/palette_indigo" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/languageSettingsLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settings_menu_languages" android:textAllCaps="true" android:layout_marginStart="@dimen/spacing_large" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/languageRecyclerView" android:paddingTop="@dimen/spacing_large" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </LinearLayout>
+    <ProgressBar android:layout_gravity="center" android:id="@id/languagesViewLoader" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <include android:id="@id/connectionErrorView" android:visibility="gone" layout="@layout/connection_error_view" />
+</merge>

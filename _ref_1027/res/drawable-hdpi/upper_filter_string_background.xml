@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:enterFadeDuration="@android:integer/config_longAnimTime" android:exitFadeDuration="@android:integer/config_longAnimTime"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <layer-list>
+            <item android:left="-2.0dp" android:top="-2.0dp" android:right="-2.0dp">
+                <shape android:shape="rectangle">
+                    <stroke android:width="2.0dp" android:color="#ff0000" />
+                    <solid android:color="@android:color/transparent" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_selected="false" android:drawable="@drawable/filter_string_off" />
+</selector>

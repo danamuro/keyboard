@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="efficient">
+        <item quantity="other">&lt;b>-&lt;/> membuat Anda lt;b>%1$s&lt;/b> lebih efisien</item>
+    </plurals>
+    <plurals name="in_days">
+        <item quantity="other">&lt;br/>In &lt;b>%1$s&lt;/b> days, Fleksy&lt;br/></item>
+    </plurals>
+    <plurals name="keystrokes">
+        <item quantity="other">&lt;b>-&lt;/> menghemat &lt;b>%1$s&lt;/b> ketukan tombol</item>
+    </plurals>
+    <plurals name="typos">
+        <item quantity="other">&lt;b>-&lt;/> dikoreksi &lt;b>%1$s&lt;/b> salah tik</item>
+    </plurals>
+</resources>

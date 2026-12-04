@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="shared_media" path="SharedContent/.nomedia/" />
+    <files-path name="user_theme_imgs" path="/UserThemes/imgs/" />
+    <external-path name="external_files" path="." />
+</paths>

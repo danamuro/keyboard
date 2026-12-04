@@ -1,0 +1,72 @@
+.class Lio/grpc/j0/d$a;
+.super Ljava/lang/Object;
+.source "OkHttpChannelBuilder.java"
+
+# interfaces
+.implements Lio/grpc/i0/J0$c;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lio/grpc/j0/d;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lio/grpc/i0/J0$c<",
+        "Ljava/util/concurrent/Executor;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()Ljava/lang/Object;
+    .locals 2
+
+    const/4 v0, 0x1
+
+    const-string v1, "grpc-okhttp-%d"
+
+    .line 1
+    invoke-static {v1, v0}, Lio/grpc/i0/Q;->e(Ljava/lang/String;Z)Ljava/util/concurrent/ThreadFactory;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ljava/util/concurrent/Executors;->newCachedThreadPool(Ljava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ExecutorService;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public b(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Ljava/util/concurrent/Executor;
+
+    .line 2
+    check-cast p1, Ljava/util/concurrent/ExecutorService;
+
+    invoke-interface {p1}, Ljava/util/concurrent/ExecutorService;->shutdown()V
+
+    return-void
+.end method

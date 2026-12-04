@@ -1,0 +1,55 @@
+.class final enum Lcom/google/common/cache/g$f$a;
+.super Lcom/google/common/cache/g$f;
+.source "LocalCache.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/google/common/cache/g$f;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x4008
+    name = null
+.end annotation
+
+
+# direct methods
+.method constructor <init>(Ljava/lang/String;I)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 1
+    invoke-direct {p0, p1, p2, v0}, Lcom/google/common/cache/g$f;-><init>(Ljava/lang/String;ILcom/google/common/cache/g$a;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method d(Lcom/google/common/cache/g$r;Ljava/lang/Object;ILcom/google/common/cache/i;)Lcom/google/common/cache/i;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<K:",
+            "Ljava/lang/Object;",
+            "V:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lcom/google/common/cache/g$r<",
+            "TK;TV;>;TK;I",
+            "Lcom/google/common/cache/i<",
+            "TK;TV;>;)",
+            "Lcom/google/common/cache/i<",
+            "TK;TV;>;"
+        }
+    .end annotation
+
+    .line 1
+    new-instance p1, Lcom/google/common/cache/g$w;
+
+    invoke-direct {p1, p2, p3, p4}, Lcom/google/common/cache/g$w;-><init>(Ljava/lang/Object;ILcom/google/common/cache/i;)V
+
+    return-object p1
+.end method

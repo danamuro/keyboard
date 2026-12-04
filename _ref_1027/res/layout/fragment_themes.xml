@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:paddingTop="@dimen/spacing_large" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.google.android.material.tabs.TabLayout android:id="@id/themesTabs" android:layout_width="match_parent" android:layout_height="38.0dp" android:layout_marginStart="@dimen/spacing_large" android:layout_marginEnd="@dimen/spacing_large" app:tabIndicatorColor="@color/host_activity_primary_color" app:tabIndicatorHeight="@dimen/themes_fragment_tabs_indicator_height" app:tabSelectedTextColor="@color/host_activity_primary_color" app:tabTextAppearance="@style/HostActivityTabText" app:tabTextColor="@color/host_activity_secondary_color" />
+        <androidx.viewpager.widget.ViewPager android:id="@id/themesViewPager" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </LinearLayout>
+    <include android:layout_gravity="end|bottom" android:id="@id/createThemeButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_xx_large" android:layout_marginStart="0.0dp" android:layout_marginEnd="@dimen/spacing_large" layout="@layout/create_theme_button" />
+</FrameLayout>

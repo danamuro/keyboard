@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<co.thingthing.framework.ui.view.ResultsCardView style="@style/app_result_card_square"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/image" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/wrap" android:background="@color/palette_shadow_pink" android:paddingTop="12.0dp" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:layout_width="91.0dp" android:layout_height="82.0dp" android:src="@drawable/gift_box" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/white" android:gravity="center_horizontal" android:id="@id/prompt" android:paddingLeft="6.0dp" android:paddingRight="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:fontFamily="@font/fakt_semi" />
+    </LinearLayout>
+</co.thingthing.framework.ui.view.ResultsCardView>

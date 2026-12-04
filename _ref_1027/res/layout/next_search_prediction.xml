@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/next_search_background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/next_service_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_x_small" android:adjustViewBounds="true" android:paddingStart="@dimen/spacing_x_small" app:srcCompat="@drawable/link_icon" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@android:color/white" android:ellipsize="end" android:gravity="center" android:id="@id/next_search_label" android:layout_width="match_parent" android:layout_height="match_parent" android:maxLines="1" android:layout_marginEnd="16.0dp" app:autoSizeMaxTextSize="16.0sp" app:autoSizeMinTextSize="4.0sp" app:autoSizeStepGranularity="1.0sp" app:autoSizeTextType="uniform" />
+</LinearLayout>

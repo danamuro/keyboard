@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge style="@style/app_results"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <co.thingthing.framework.ui.view.MultiStateView android:id="@id/results_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" app:msvAnimateViewChanges="true" app:msvEmptyLayout="@layout/app_results_empty" app:msvErrorNetworkLayout="@layout/app_results_error_network" app:msvErrorUnknownLayout="@layout/app_results_error_unknown" app:msvLoadingLayout="@layout/app_results_loading">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/results_recycler" android:paddingTop="@dimen/app_results_top_spacing" android:paddingBottom="@dimen/app_results_spacing_results_filter" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </co.thingthing.framework.ui.view.MultiStateView>
+    <co.thingthing.framework.ui.results.AppResultsPreview android:id="@id/preview" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/app_results_preview" />
+</merge>

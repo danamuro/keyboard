@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<co.thingthing.framework.integrations.giphy.stickers.ui.StickerCardView android:id="@id/imageCard" android:clipChildren="false" android:layout_width="@dimen/sticker_card_size" android:layout_height="@dimen/sticker_card_size"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

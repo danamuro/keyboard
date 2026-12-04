@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@color/host_activity_background_color" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/welcome_activity_check_icon_size" android:layout_height="@dimen/welcome_activity_check_icon_size" app:srcCompat="@drawable/ic_welcome_check" app:tint="@color/host_activity_primary_color" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/welcome_activity_label_text_size" android:textColor="@color/host_activity_secondary_color" android:id="@id/welcomeActivityLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_large" android:text="@string/welcome_activity_label" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/welcome_activity_sublabel_text_size" android:textColor="@color/host_activity_secondary_color" android:gravity="center" android:id="@id/welcomeActivitySublabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_x_small" android:text="@string/welcome_activity_sublabel" android:lineSpacingExtra="@dimen/spacing_xx_small" android:layout_marginStart="@dimen/welcome_activity_sublabel_horizontal_padding" android:layout_marginEnd="@dimen/welcome_activity_sublabel_horizontal_padding" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@id/welcomeActivityButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/welcome_activity_button_margin_top" android:text="@string/welcome_activity_button" style="@style/FleksyPinkButton" />
+    </LinearLayout>
+    <androidx.emoji.widget.EmojiAppCompatEditText android:textSize="@dimen/welcome_activity_hint_text_size" android:textColor="@color/darkgray" android:textColorHint="@color/darkgray" android:layout_gravity="bottom" android:id="@id/openKeyboardEditText" android:background="@color/host_activity_background_color" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_small" android:hint="@string/look_hint" android:maxLines="1" android:inputType="textCapSentences">
+        <requestFocus />
+    </androidx.emoji.widget.EmojiAppCompatEditText>
+</FrameLayout>

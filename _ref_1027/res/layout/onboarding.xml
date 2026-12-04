@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/onboarding_background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.viewpager.widget.ViewPager android:id="@id/onboarding_view_pager" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <RelativeLayout android:gravity="top" android:layout_width="match_parent" android:layout_height="@dimen/onboarding_bottom_part">
+        <com.syntellia.fleksy.onboarding.PaginationDotsView android:id="@id/dots" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/white" android:id="@id/skip_onboarding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dp" android:text="@string/onboarding_skip" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:alpha="0.7" android:textAllCaps="true" android:fontFamily="@font/fakt_pro_medium" />
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,632 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ACT">Aktifkan</string>
+    <string name="ENA">Pilih</string>
+    <string name="aboutYourPrivacy">Privasimu</string>
+    <string name="about_your_privacy_contact_email_activity_subject">Kontak privasi Fleksy</string>
+    <string name="about_your_privacy_contact_email_activity_title">Hubungi Fleksy</string>
+    <string name="about_your_privacy_delete_data_confirmation_message">Apakah Anda ingin menghapus data pribadi Anda? Ini akan menghapus tautan data Fleksy yang tersinkron dengan perangkat-perangkat Anda</string>
+    <string name="about_your_privacy_delete_data_confirmation_title">Hapus data pribadi Anda</string>
+    <string name="about_your_privacy_description">Fleksy mendukung hak Anda untuk mendapat informasi tentang cara kami menggunakan data Anda, dan bahwa kami hanya menyimpan data anonim. Silakan tinjau pengaturan dan <a href="https://www.fleksy.com/privacy">Kebijakan Privasi</a> kami ini.</string>
+    <string name="about_your_privacy_do_not_track">jangan lacak</string>
+    <string name="about_your_privacy_email">privacy@fleksy.com</string>
+    <string name="about_your_privacy_erase_personal_data">Hapus data saya</string>
+    <string name="about_your_privacy_erase_personal_data_info">Pemberitahuan: Menghapus data Anda akan membatalkan sinkronasi Fleksy dari semua perangkat Anda (kamus, tema, dll.).</string>
+    <string name="about_your_privacy_export_email_activity_title">Kirim data saya</string>
+    <string name="about_your_privacy_export_email_subject">Ekspor data Fleksy</string>
+    <string name="about_your_privacy_export_personal_data">Kirimi saya data saya</string>
+    <string name="about_your_privacy_issue">Ada pertanyaan seputar privasi? Kirim surel ke kami</string>
+    <string name="about_your_privacy_privacy_policy"><u>privacy policy</u></string>
+    <string name="about_your_privacy_title">Privasi Anda</string>
+    <string name="account_picker_negative_label">Nanti</string>
+    <string name="account_picker_positive_label">Masuk</string>
+    <string name="achievements_notification_redirect_action">Lencana Saya</string>
+    <string name="achievements_notification_share_action">Bagikan</string>
+    <string name="achievements_notification_summary">Selamat!</string>
+    <string name="achievements_notification_ticker">Membuka Lencana %1$s!</string>
+    <string name="achievements_share_text">Saya baru meraih %1$sLencana%2$s</string>
+    <string name="achievements_share_text_download_message">- Cobalah Gratis di %1$s</string>
+    <string name="add_Languages">Tambah bahasa</string>
+    <string name="addedToFavs">Ditambahkan ke Favorit</string>
+    <string name="advanced">Lanjutan</string>
+    <string name="anniversary_achievement_desc">Terima kasih telah menggunakan Fleksy</string>
+    <string name="anniversary_achievement_title">Anniversary</string>
+    <string name="app_update_notification_text">Pembaruan paket bahasa dibutuhkan. Ketuk untuk memasang!</string>
+    <string name="app_update_notification_title">Peningkatan besar-besaran!</string>
+    <string name="autoCaps">Kapitalisasi otomatis</string>
+    <string name="autoCorrectErrors">Koreksi kesalahan otomatis</string>
+    <string name="autoCorrectPunct">Koreksi otomatis dengan tanda baca</string>
+    <string name="autoLearnWords">Pelajari kata otomatis</string>
+    <string name="auto_keyboard_setup" />
+    <string name="backup_complete">Data Anda berhasil dicadangkan</string>
+    <string name="backup_title">Cadangkan</string>
+    <string name="badgeMuted">Pemberitahuan lencana diheningkan</string>
+    <string name="badgesAndStats">Lencana &amp; Statistik</string>
+    <string name="bilingual_achivement_desc">Unduh satu atau lebih pak bahasa.</string>
+    <string name="bilingual_achivement_share_text">Untuk mengunduh pak bahasa lain untuk kibor @Fleksy.</string>
+    <string name="bilingual_achivement_title">Bilingual</string>
+    <string name="blueCard_4_button">PAHAM</string>
+    <string name="blueCard_4_subtitle">Ketuk papan ketik untuk mencari dan mengirimkan GIF kapan saja!</string>
+    <string name="blueCard_4_title">GIF di Papan Ketik</string>
+    <string name="blurred_lines_achievement_desc">Tikkan 500 kata dengan meluputkan setiap huruf.</string>
+    <string name="blurred_lines_achievement_share_text">untuk @Fleksy koreksi otomatis semua huruf dalam 500 kata!</string>
+    <string name="blurred_lines_achievement_title">Blurred Lines</string>
+    <string name="bronze_card_achievement_desc">Tikkan 100 kata denganFleksy</string>
+    <string name="bronze_card_achievement_title">Bronze Card</string>
+    <string name="caseSensitiveLayout">Tata letak peka huruf besar/kecil</string>
+    <string name="chameleon_hint">Selamat Mengetik!</string>
+    <string name="channel_desc_backup">Pencadangan dan pemulihan otomatis</string>
+    <string name="channel_desc_badges">Lencana dan pencapaian</string>
+    <string name="channel_desc_updates">Pembaruan paket Bahasa</string>
+    <string name="channel_name_backup">Cadangkan</string>
+    <string name="channel_name_badges">Lencana</string>
+    <string name="channel_name_updates">Pembaruan</string>
+    <string name="cl_hint">Rahasia Fleksy kuno, ya?</string>
+    <string name="cloud_life_achievement_desc">Masuk ke Fleksy Saya</string>
+    <string name="cloud_life_achievement_title">Cloud Life</string>
+    <string name="cloud_sync_account_desc">Masuk sebagai: %s</string>
+    <string name="cloud_sync_backup">Cadangkan Data</string>
+    <string name="cloud_sync_connection_problem_toast">Masalah koneksi. Silakan coba lagi nanti.</string>
+    <string name="cloud_sync_delete_progress_text">Menghapus…</string>
+    <string name="cloud_sync_delete_sync_error_toast">Terjadi kesalahan saat menghapus data Anda. Silakan coba lagi.</string>
+    <string name="cloud_sync_delete_sync_ok_toast">Data Anda telah dihapus.</string>
+    <string name="cloud_sync_desc">Sinkronkan tema, kamus, ekstensi, dan lencana dengan Fleksy Cloud agar tersinkron secara pribadi di seluruh perangkat Anda.</string>
+    <string name="cloud_sync_desc_logged_in">Fleksy Cloud menyinkronkan tema, kamus, ekstensi dan lencana secara pribadi.</string>
+    <string name="cloud_sync_dialog_message_found">Menemukan cadangan untuk akun Anda. Pulihkan pengaturan Anda dari penyimpanan awan?</string>
+    <string name="cloud_sync_dialog_message_not_found">Tidak dapat menemukan cadangan untuk akun Anda. Cadangkan pengaturan Anda ke penyimpanan awan?</string>
+    <string name="cloud_sync_dialog_title_found">Pulihkan Sekarang</string>
+    <string name="cloud_sync_dialog_title_not_found">Cadangkan Sekarang</string>
+    <string name="cloud_sync_last_update_text">Sinkronisasi terakhir yang berhasil: %1$s</string>
+    <string name="cloud_sync_logout">Keluar</string>
+    <string name="cloud_sync_logout_problem_toast">Terjadi masalah saat keluar.</string>
+    <string name="cloud_sync_no_network_toast">Silakan periksa koneksi internet Anda.</string>
+    <string name="cloud_sync_now">Sinkronkan Sekarang</string>
+    <string name="cloud_sync_progress_text">Menyinkronkan…</string>
+    <string name="cloud_sync_restore">Pulihkan Data</string>
+    <string name="cloud_sync_restore_done_alert">Pemulihan selesai. Untuk memulihkan item yang dibeli dari toko, silakan periksa bilah sisi.</string>
+    <string name="cloud_sync_restore_done_alert_positive">Oke</string>
+    <string name="cloud_sync_restore_done_alert_title">Berhasil</string>
+    <string name="cloud_sync_revoke_access">Cabut akses</string>
+    <string name="cloud_sync_sync_error_toast">Terjadi kesalahan saat menyinkronkan data Anda. Silakan coba lagi.</string>
+    <string name="cloud_sync_title">Sinkronkan dengan Fleksy Cloud</string>
+    <string name="cloud_sync_title_logged_in">Sinkronkan data Anda</string>
+    <string name="color_pop_dialog_negative">Batal</string>
+    <string name="color_pop_dialog_positive">Atur</string>
+    <string name="content_action_seatgeek">SeatGeek</string>
+    <string name="content_action_soundcloud">SoundCloud</string>
+    <string name="content_action_spotify">Spotify</string>
+    <string name="content_action_stubhub">StubHub</string>
+    <string name="content_action_travel">Perjalanan</string>
+    <string name="content_emoji">Emoji</string>
+    <string name="content_featured_gifs">Gif Pilihan</string>
+    <string name="content_featured_stickers">Stiker Pilihan</string>
+    <string name="content_gif">GIF</string>
+    <string name="content_pinnatta">e-Card</string>
+    <string name="content_search">Cari Web</string>
+    <string name="content_stickers">Stiker</string>
+    <string name="contextual_onboarding_ok">Oke</string>
+    <string name="contextual_onboarding_swipe_left">Menggesek kiri di baris tengah berfungsi untuk menghapus seluruh kata</string>
+    <string name="corruptLibrary">Ups, terjadi kesalahan dengan pemasangan. Mohon ulangi pemasangan</string>
+    <string name="currentWordPrediction">Tampilkan Prediksi</string>
+    <string name="currentWordPrediction_details">Prediksi akan tampil di ekstensi Sorotan</string>
+    <string name="custom_share_more_button">Lainnya</string>
+    <string name="custom_share_title">Bagikan</string>
+    <string name="debug">debug</string>
+    <string name="debug_laguage_pack_version" />
+    <string name="defaultBtn">DEFAULT</string>
+    <string name="defaultUs">Kamu perlu mengatur %1$s sebagai metode input default.</string>
+    <string name="default_achievement_share_text">Saya baru meraih lencana %1$s untuk kibor saya @Fleksy untuk Android</string>
+    <string name="delete">HAPUS</string>
+    <string name="delete_data">Hapus data</string>
+    <string name="delete_data_summary">Hapus semua data yang telah disinkronkan di antara semua perangkatmu yang tersimpan di server kami</string>
+    <string name="delete_dialog_negative_label">Batal</string>
+    <string name="delete_dialog_personalization_message">Menghapus akan menghilangkan semua kata yang telah ditambahkan dari sumber daya personalisasi ke perangkat dan penyimpanan awan Anda.</string>
+    <string name="delete_dialog_personalization_title">Hapus personalisasi</string>
+    <string name="delete_dialog_positive_label">Hapus</string>
+    <string name="delete_dialog_words_message">Menghapus akan menghilangkan kamus dan kata yang dipelajari secara otomatis dari perangkat dan penyimpanan awan Anda.</string>
+    <string name="delete_dialog_words_title">Hapus Kamus</string>
+    <string name="delete_theme_confirmation_text">Ini tidak bisa dibatalkan!</string>
+    <string name="delete_theme_confirmation_title">Hapus tema ini?</string>
+    <string name="device_preference_default_summary">Personalisasi perangkat berjalan secara otomatis sekali sehari</string>
+    <string name="dictionary">Kamus</string>
+    <string name="dictionaryBtn">TAMBAH KE KAMUS</string>
+    <string name="doNotTrack">Nonaktifkan pelacakan</string>
+    <string name="doNotTrack_summary">Fleksy akan berhenti mengumpulkan data performa yang tidak dibutuhkan untuk pengoperasian papan ketik yang benar</string>
+    <string name="doubleTapSpacing">Spasi ganda untuk tanda baca</string>
+    <string name="downloading">Mengunduh</string>
+    <string name="email_list_warning">Terima email tentang Fleksy</string>
+    <string name="emojiCompat">Gunakan emoji Android Oreo</string>
+    <string name="emojiCompatDownloadConfirmation">Kamu akan mengunduh berkas berukuran besar. Pastikan koneksi internetmu stabil.</string>
+    <string name="emojiCompatDownloading">Mengunduh emoji</string>
+    <string name="emojiCompatError">Terjadi kesalahan.</string>
+    <string name="emojiCompatInitFailed">Terjadi kesalahan. Jika masalah berlanjut, matikan dan hidupkan kembali perangkat, lalu coba lagi.</string>
+    <string name="emojiCompatNoInternet">Tampaknya kamu offline. Silakan periksa koneksi internetmu dan coba lagi.</string>
+    <string name="emojiCompatSummary">-1</string>
+    <string name="emojiSkinTone_default">-1</string>
+    <string name="emojiSkinTone_dialogTitle">Warna kulit</string>
+    <string name="emojiSkinTone_title">Warna kulit emoji</string>
+    <string name="emoji_fanatic_achievement_desc">Tikkan 100 Emoji.</string>
+    <string name="emoji_fanatic_achievement_title">Emoji Fanatic</string>
+    <string name="enable">"Kamu perlu mengaktifkan %1$s di pengaturan Bahasa dan Input.
+
+Tekan tombol kembali saat selesai."</string>
+    <string name="enableUs">Aktifkan %1$s</string>
+    <string name="enabled">Diaktifkan</string>
+    <string name="enterNewPhrase">Masukkan kata</string>
+    <string name="enterNewShortcut">aku dalam perjalanan</string>
+    <string name="enterNewWord">Masukkan kata baru</string>
+    <string name="evangelist_achievement_desc">Bagikan Lencana Master Fleksy.</string>
+    <string name="evangelist_achievement_share_text">untuk berbagi kasih kibor @Fleksy!</string>
+    <string name="evangelist_achievement_title">Evangelist</string>
+    <string name="everyone_gets_a_theme_achievement_desc">Kirim tema kepada 10 teman via Google Messenger, WhatsApp, Hangouts, atau Facebook Messenger</string>
+    <string name="everyone_gets_a_theme_achievement_title">Semua orang mendapatkan Tema</string>
+    <string name="exampleShortcut">dalam perjalanan</string>
+    <string name="exec_producer_achievement_desc"><i>Awarded to true supporters of Fleksy. Thank you for investing in us!</i></string>
+    <string name="exec_producer_achievement_title">Executive Producer</string>
+    <string name="expiresOn">Periode percobaan Fleksy berakhir dalam %1$s hari</string>
+    <string name="export_data">Ekspor data</string>
+    <string name="export_data_summary">Kumpulkan kamus pribadimu dan siapkan untuk mengirimkannya kepadamu melalui email</string>
+    <string name="extensionToggle">Usap untuk Menyembunyikan Ekstensi</string>
+    <string name="extension_highlight_hint">Cari GIF &amp; Stiker</string>
+    <string name="extension_hotkeys_warning">Tambahkan lebih banyak Ekstensi Hotkey untuk lebih banyak hotkey</string>
+    <string name="extension_key_current_word_prediction_description">Saran saat mengetik; Ketuk saja untuk memasukkan!</string>
+    <string name="extension_key_current_word_prediction_title">Prediksi</string>
+    <string name="extension_key_editor_description">Potong, salin, tempel, dan tarik untuk menggerakkan kursor. Geser ke atas pada baris teratas untuk mengaktifkan ekstensi.</string>
+    <string name="extension_key_editor_title">Editor</string>
+    <string name="extension_key_fireworks_description">Buat tombol Anda mencuat bagai kembang api!</string>
+    <string name="extension_key_fireworks_title">Cuatan Api</string>
+    <string name="extension_key_gif_description">Kirim Gif langsung dari Fleksy! Cari Gif tertentu atau telusuri yang populer dan sedang tren! Geser ke atas pada baris teratas untuk mengaktifkan ekstensi.</string>
+    <string name="extension_key_gif_title">Keyboard Gif</string>
+    <string name="extension_key_heartpops_description">Buat tombol Anda mencuat bagai hati yang berdebar!</string>
+    <string name="extension_key_heartpops_title">Cuatan Hati</string>
+    <string name="extension_key_highlights_description">Dapatkan prediksi kata, emoji, gif, dan stiker saat Anda mengetik! Ketuk saja #keren untuk konten yang luar biasa :D</string>
+    <string name="extension_key_highlights_title">Sorotan</string>
+    <string name="extension_key_hotkeys_description">Tambahkan sederet tombol untuk hal-hal yang sering Anda ketik seperti emoji, simbol, atau alamat email.</string>
+    <string name="extension_key_hotkeys_title">Hotkey</string>
+    <string name="extension_key_imoji_description">Kirim stiker Imoji langsung dari Fleksy! Cari Imoji tertentu atau telusuri yang populer dan sedang tren! Ketuk + untuk menyelaraskan akun Imoji Anda ke koleksi pribadi Anda.</string>
+    <string name="extension_key_imoji_title">Stiker</string>
+    <string name="extension_key_invisible_description">Buat keyboard Anda jadi tak terlihat! Geser ke bawah dan tahan untuk mengaktifkan, geser ke atas dan tahan untuk menonaktifkan</string>
+    <string name="extension_key_invisible_title">Keyboard Tak Terlihat</string>
+    <string name="extension_key_launcher_description">Luncurkan aplikasi favorit Anda. Geser ke atas pada baris teratas untuk mengaktifkan ekstensi. Ketuk + untuk menambahkan aplikasi saat ini, ketuk dan tahan untuk menghapus.</string>
+    <string name="extension_key_launcher_title">Peluncur</string>
+    <string name="extension_key_numbers_description">Tambahkan baris angka di atas Fleksy Anda. Geser ke atas pada baris teratas untuk mengaktifkan ekstensi.</string>
+    <string name="extension_key_numbers_title">Baris Angka</string>
+    <string name="extension_key_popcolor_description">Atur warna dari cuatan tombol Anda!</string>
+    <string name="extension_key_popcolor_title">Cuatan Warna</string>
+    <string name="extension_key_rainbow_description">Buat tombol Anda mencuat seperti pelangi!</string>
+    <string name="extension_key_rainbow_title">Cuatan Pelangi</string>
+    <string name="extension_key_shortcuts_description">Izinkan Fleksy untuk memperbaiki cuplikan yang telah ditentukan menjadi kata yang lebih panjang. Contoh: omw-> on my way!</string>
+    <string name="extension_key_shortcuts_title">Pintasan</string>
+    <string name="extension_pullup_notification">Tarik ke atas untuk membuka ekstensi</string>
+    <string name="extension_pushdown_notification">Dorong ke bawah untuk menyembunyikan ekstensi</string>
+    <string name="extension_shortcuts_warning">Pintasan diselaraskan dengan Fleksy Cloud</string>
+    <string name="extension_slide_notification">Geser untuk ekstensi berikutnya</string>
+    <string name="eyes_free_achievement_desc">Tikkan 200 kata dengan meluputkan setiap huruf.</string>
+    <string name="eyes_free_achievement_share_text">untuk @Fleksy koreksi otomatis semua huruf dalam 200 kata!</string>
+    <string name="eyes_free_achievement_title">Eyes Free!</string>
+    <string name="facebook_preference_title">Facebook</string>
+    <string name="fadingIcons_always">Selalu</string>
+    <string name="fadingIcons_default">@string/fadingIcons_always</string>
+    <string name="fadingIcons_fade">Pudar</string>
+    <string name="fadingIcons_off">Mati</string>
+    <string name="failedResults">"Ups!
+Terjadi Kesalahan"</string>
+    <string name="fleksyNotLoaded">"Pemasangan gagal.
+Atur Fleksy sebagai papan ketik default."</string>
+    <string name="fleksy_bird_achivement_desc">Bagikan Fleksy.</string>
+    <string name="fleksy_bird_achivement_share_text">Kibor masa depan ponsel Anda</string>
+    <string name="fleksy_bird_achivement_title">Fleksy Bird</string>
+    <string name="fleksy_expert_achievement_share_text">Kibor masa depan ponsel Anda</string>
+    <string name="fleksy_expert_achivement_desc">Selesaikan tutorial.</string>
+    <string name="fleksy_expert_achivement_title">Fleksy Expert</string>
+    <string name="fleksy_master_achievement_desc">Gunakan Fleksy untuk 10 hari.</string>
+    <string name="fleksy_master_achievement_share_text">untuk menguasai seluruh fitur kibor @Fleksy untuk Android!</string>
+    <string name="fleksy_master_achievement_title">Fleksy Master</string>
+    <string name="fluent_in_gibberish_achievement_desc">Tikkan 1.000 kata dengan meluputkan setiap huruf.</string>
+    <string name="fluent_in_gibberish_achievement_share_text">untuk @Fleksy koreksi otomatis semua huruf dalam 1.000 kata!</string>
+    <string name="fluent_in_gibberish_achievement_title">Fluent in Gibberish</string>
+    <string name="followAt">Ikuti @Fleksy</string>
+    <string name="forgot">Lupa</string>
+    <string name="free">GRATIS</string>
+    <string name="free_fleksy_achivement_desc">Fleksy kini berfitur lengkap selamanya!</string>
+    <string name="free_fleksy_achivement_title">Fleksy! Gratis</string>
+    <string name="free_fleksy_update_notif_free_title">Fleksy GRATIS selamanya!</string>
+    <string name="freefleksy_dialog_button_label">Buka Gratis</string>
+    <string name="freefleksy_dialog_desc">Seorang teman telah menghadiahimu versi penuh Fleksy, hadiah senilai $2! Jangan lupa untuk mengirimkan pesan terima kasih kepadanya :D</string>
+    <string name="gesture_guru_achivement_desc">200 penekanan tombol via sistem gestur Fleksy.</string>
+    <string name="gesture_guru_achivement_share_text">untuk menyimpan 200 penekanan tombol dengan gestur kibor @Fleksy.</string>
+    <string name="gesture_guru_achivement_title">Gesture Guru</string>
+    <string name="gesture_sensei_achivement_desc">1.000 penekanan tombol disimpan via sistem gestur Fleksy.</string>
+    <string name="gesture_sensei_achivement_share_text">untuk menyimpan 1.000 penekanan tombol dengan gestur kibor @Fleksy.</string>
+    <string name="gesture_sensei_achivement_title">Gesture Sensei</string>
+    <string name="gesture_wizard_achivement_desc">10.000 penekanan tombol disimpan via sistem gestur Fleksy.</string>
+    <string name="gesture_wizard_achivement_share_text">untuk menyimpan 10.000 penekanan tombol dengan gestur kibor @Fleksy.</string>
+    <string name="gesture_wizard_achivement_title">Gesture Wizard</string>
+    <string name="ghost_achivement_desc">Tikkan 1.000 kata menggunakan kibor tak terlihat.</string>
+    <string name="ghost_achivement_title">Ghost</string>
+    <string name="ghost_share_text">Untuk mengetik dengan kibor tak terlihat @Fleksy!</string>
+    <string name="gif_brothers_achievement_desc">Bagikan GIF ke 5 teman</string>
+    <string name="gif_brothers_achievement_title">Saudara GIF</string>
+    <string name="gif_explore">explore</string>
+    <string name="gif_featured">featured</string>
+    <string name="gmail_preference_title">Gmail</string>
+    <string name="goat_achievement_desc">&lt;i>Baaa!&lt;/i></string>
+    <string name="goat_achievement_title">Got Goat?</string>
+    <string name="gold_card_achievement_desc">Tikkan 10.000 kata denganFleksy</string>
+    <string name="gold_card_achievement_title">Gold Card</string>
+    <string name="got_got_need_achievement_desc">Kirim 100 Stiker ke teman</string>
+    <string name="got_got_need_achievement_title">Dapat, Dapat, PERLU</string>
+    <string name="helpAndFeedback">Bantuan &amp; Umpan Balik</string>
+    <string name="hideButton">SEMBUNYIKAN</string>
+    <string name="hideExtMessage">Sembunyikan baris ekstensi?</string>
+    <string name="high_roller_achievement_desc">Buka dua Tema Premium.</string>
+    <string name="high_roller_achievement_title">High Roller</string>
+    <string name="homerow">Tampilkan Barisan Awal</string>
+    <string name="hotkey">Tombol Cepat</string>
+    <string name="hotkeys">Tombol Cepat</string>
+    <string name="howdoesitwork">Bagaimana cara kerjanya?</string>
+    <string name="igjtrt_achievement_desc">Kirim tema kepada 5 teman via Google Messenger, WhatsApp, Hangouts, atau Facebook Messenger</string>
+    <string name="igjtrt_achievement_title">Saya baru punya sesuatu yang pas</string>
+    <string name="imoji_create">Buat</string>
+    <string name="importContacts">Impor kontak</string>
+    <string name="internet_not_found">Koneksi Jaringan Tidak Ditemukan</string>
+    <string name="invalid_image_toast">Pilih gambar lain dan coba lagi</string>
+    <string name="invertSwipes">Balikkan Usapan</string>
+    <string name="invisible_achivement_title">Invisible</string>
+    <string name="invisible_desc">Tikkan 10 kata menggunakan kibor tak terlihat.</string>
+    <string name="invisible_share_text">Untuk mengetik dengan kibor tak terlihat @Fleksy!</string>
+    <string name="kddi_attr">"%1$s &lt;br/>&lt;i>&lt;small>&lt;font color='#696969'>dikembangkan dengan KDDI&lt;/font>&lt;/small>&lt;/i>"</string>
+    <string name="keyboardFont">Jenis Huruf Papan Ketik</string>
+    <string name="keyboardFont_FLBadges">flbadges</string>
+    <string name="keyboardFont_FLKeyboard">flicon</string>
+    <string name="keyboardFont_FLSettings">fliconsettings</string>
+    <string name="keypressVib">Getaran Saat Menekan Tombol</string>
+    <string name="king_of_keyboards_achievement_desc">Gunakan Fleksy selama 21 hari berturut-turut.</string>
+    <string name="king_of_keyboards_achievement_share_text">untuk menggunakan kibor @Fleksy pada Android selama 21 hari berturut-turut!</string>
+    <string name="king_of_keyboards_achievement_title">King of Keyboards</string>
+    <string name="languageAvailable">tersedia! Muat ulang daftar bahasa untuk mengunduhnya.</string>
+    <string name="language_update_negative_btn">mungkin nanti</string>
+    <string name="language_update_positive_btn">perbarui semua</string>
+    <string name="language_update_text">Dapatkan paket bahasa terbaru untuk pengetikan yang semakin akurat</string>
+    <string name="language_update_title">Pembaruan Bahasa</string>
+    <string name="languages">Bahasa</string>
+    <string name="launcher_step1_title">Aktifkan %1$s</string>
+    <string name="launcher_step2_title">Konfigurasikan %1$s</string>
+    <string name="launcher_step3_title">Tambah bahasa</string>
+    <string name="layoutDialogLayout">Tata Letak</string>
+    <string name="learned">Dipelajari</string>
+    <string name="legacyLayout">Tata letak lama</string>
+    <string name="lexicon_achievement_desc">Tambah sebuah kata ke kamus.</string>
+    <string name="lexicon_achievement_title">Lexicon</string>
+    <string name="login_do_not_track_message">"Apakah Anda ingin kami menyimpan kamus pribadi Anda?
+
+Sehubungan dengan itu, pengaturan Jangan lacak\" akan diperbarui karena kami akan menyimpan data pribadi dari Anda"</string>
+    <string name="login_do_not_track_title">Penyimpanan data pribadi</string>
+    <string name="longPressNums">Tekan dan tahan untuk Simbol &amp; Angka</string>
+    <string name="look_hint">Ayo lihat!</string>
+    <string name="loyalty_achievement_desc">Gunakan Fleksy selama 3 hari berturut-turut.</string>
+    <string name="loyalty_achievement_share_text">untuk menggunakan kibor @Fleksy pada Android selama 3 hari berturut-turut!</string>
+    <string name="loyalty_achievement_title">Loyalty</string>
+    <string name="magicBtn">Tombol ajaib</string>
+    <string name="magic_default">@string/icon_emoji</string>
+    <string name="makeDefault">Jadikan %1$s default</string>
+    <string name="messenger_optimized_share_reply_prompt_kb_closed">Buka papan ketik Fleksy untuk membalas dengan GIF atau Stiker.</string>
+    <string name="messenger_optimized_share_reply_prompt_kb_open">Papan ketik Fleksy Anda terbuka. Ke pemilih GIF atau Stiker untuk membalas.</string>
+    <string name="meta_achievement_desc">Raih 8 lencana.</string>
+    <string name="meta_achievement_title">Meta</string>
+    <string name="midas_type_achievement_reward_text">Hadiah&lt;br/>&lt;i>: Tema Emas&lt;/i></string>
+    <string name="midas_type_achivement_desc">Fleksy Anda berfitur lengkap selamanya. Terima kasih atas dukungan Anda. Nikmati lencana dan tema ini!</string>
+    <string name="midas_type_achivement_title">Early Supporter</string>
+    <string name="migrate_get_new_fleksy_btn">dapatkan fleksy baru</string>
+    <string name="migrate_maybe_later_btn">mungkin nanti</string>
+    <string name="migration_message"><Data> &lt;html> &lt;style> @font-face { font-family: Roboto-Light; src: url(file:///android_asset/fonts/Roboto-Light.ttf) } body { font-family: Roboto-Light; } li { color:#d20050; } &lt;/style> &lt;body> &lt;p align=center>&lt;b>&lt;font size=5>Time to jump!&lt;/font>&lt;/b>&lt;/p> &lt;p align=center>Fleksy is now a single, fully free app, so it is time to retire Fleksy Legacy - it will not receive any more updates.&lt;/p> &lt;p align=center>Get new Fleksy for the latest features:&lt;/p> &lt;ul style=list-style-type:disk align=left> &lt;li>&lt;span style=color:#000000>Theme Builder&lt;/li> &lt;li>&lt;span style=color:#000000>Gift of $8 worth of in-app purchases&lt;/li> &lt;li>&lt;span style=color:#000000>Exclusive Executive Producer Badge&lt;/li> &lt;li>&lt;span style=color:#000000>ALL purchases/stats/dictionaries/badges synched over&lt;/li> &lt;/ul> &lt;/body>&lt;/html> </Data></string>
+    <string name="mini_me_achievement_desc">Sembunyikan baris spasi dan tikkan 10 kata dengan kibor Mini.</string>
+    <string name="mini_me_achievement_title">Mini Me</string>
+    <string name="movie_maker_achievement_desc">Bagikan 1 GIF ke 1 teman</string>
+    <string name="movie_maker_achievement_title">Pembuat Film</string>
+    <string name="muted">Diheningkan</string>
+    <string name="my_fleksy_integration_achievement_desc">Hubungkan 1 akun ke Fleksy Saya untuk personalisasi yang lebih baik.</string>
+    <string name="my_fleksy_integration_achievement_share_text">untuk menautkan 1 sumber personalisasi ke kibor @Fleksy.</string>
+    <string name="my_fleksy_integration_achievement_title">Integration</string>
+    <string name="my_fleksy_synergy_achievement_desc">Hubungkan 3 akun ke Fleksy Saya untuk personalisasi yang lebih baik.</string>
+    <string name="my_fleksy_synergy_achievement_share_text">untuk menautkan 3 sumber personalisasi ke kibor @Fleksy</string>
+    <string name="my_fleksy_synergy_achievement_title">Synergy</string>
+    <string name="noInternet">"Tidak dapat menyegarkan daftar bahasa.
+Periksa koneksi internet Anda."</string>
+    <string name="noInternetMsg">Tidak dapat terhubung ke internet</string>
+    <string name="noLanguageDL">"Tidak dapat mengunduh %1$s
+Periksa koneksi internet Anda."</string>
+    <string name="noLaunchers">Peluncur Tidak Ditemukan</string>
+    <string name="noRecents">Belum Ada Emoji yang Dikirimkan</string>
+    <string name="noResults">Hasil Tidak Ditemukan</string>
+    <string name="no_extension_toast">Aktifkan Ekstensi di Pengaturan</string>
+    <string name="no_internet_toast">Koneksi internet tidak tersedia. Periksa koneksi Anda dan coba lagi.</string>
+    <string name="no_playservices_toast">Mohon pastikan Layanan Google Play aktif dan menjalankan versi yang terbaru.</string>
+    <string name="nothing" />
+    <string name="nothing_to_restore">Tidak ada pembelian</string>
+    <string name="ok">OKE</string>
+    <string name="onboarding_done">Selesai</string>
+    <string name="onboarding_framework_1">Fleksyapp baru!</string>
+    <string name="onboarding_framework_2">GIF baru sedang tren!</string>
+    <string name="onboarding_framework_3">Stiker hanya dalam sekali ketuk!</string>
+    <string name="onboarding_skip">Lewati</string>
+    <string name="onboarding_step1_text">"Temukan dunia untuh
+konten melalui fleksyapps
+dan pencarian web kami."</string>
+    <string name="onboarding_step1_title">fleksyapps</string>
+    <string name="onboarding_step2_text">"Banyak gestur cerdas
+dan pintasan, seperti gesek kiri
+untuk menghapus kata dengan cepat."</string>
+    <string name="onboarding_step2_title">Gestur</string>
+    <string name="onboarding_step3_text">"Dapatkan Fleksy: ganti
+tema, ubah ukuran,
+fitur yang ditawarkan segudang!"</string>
+    <string name="onboarding_step3_title">Kustomisasi</string>
+    <string name="personBtn">Masuk dengan Google</string>
+    <string name="personalize">Personalisasikan</string>
+    <string name="platinum_card_achievement_desc">Tikkan 100.000 kata denganFleksy</string>
+    <string name="platinum_card_achievement_title">Platinum Card</string>
+    <string name="power_user_achievement_desc">Gunakan Fleksy selama 7 hari berturut-turut.</string>
+    <string name="power_user_achievement_share_text">untuk menggunakan kibor @Fleksy pada Android selama 7 hari berturut-turut!</string>
+    <string name="power_user_achievement_title">Power User</string>
+    <string name="pp">Kebijakan Privasi</string>
+    <string name="preference_default_summary">Ketuk untuk personalisasi</string>
+    <string name="preference_updated_summary">Personalisasi berhasil.</string>
+    <string name="preference_working_summary">Mempersonalisasikan…</string>
+    <string name="preparing_theme">Menyiapkan tema</string>
+    <string name="privacyPolicy">Kebijakan Privasi</string>
+    <string name="privacy_consent">Persetujuan privasi</string>
+    <string name="privacy_consent_agree_and_continue_button">setuju dan lanjutkan</string>
+    <string name="privacy_consent_description">"Fleksy peduli dengan privasi Anda.
+
+ Kami memperbarui Kebijakan Privasi dan Ketentuan Layanan kami, mohon luangkan waktu beberapa menit untuk meninjaunya kembali. Anda dapat mengakses dan mengubah pengaturan pada Fleksy Anda kapan saja di bawah Pengaturan Privasi."</string>
+    <string name="privacy_consent_description_2">"Data yang kami kumpulkan tidak dapat diidentifikasi; dengan kata lain, data yang dikumpulkan lewat aplikasi dan papan ketik tidak dapat diasosiasikan kepada orang/pengguna. Di bawah ini adalah ringkasan keren (jika Anda tidak ingin membaca keseluruhan Kebijakan Privasi :):
+
+"<b>Bantuan:</b>" mengirimkan email ke support@fleksy.com: kami mengumpulkan email Anda dan, jika Anda sediakan, dengan nama Anda, OS, peranti, dll. Ini tidak berhubungan dengan pemakaian pribadi Anda di dalam aplikasi.
+
+"<b>Email pemasaran:</b>" kami mengumpulkan alamat email Anda, dan jika Anda sediakan, dengan nama Anda. Ini tidak berhubungan dengan pemakaian pribadi Anda di dalam aplikasi dan kami dapat menanyakan informasi seperti OS Anda untuk mengirimkan kepada Anda komunikasi yang disesuaikan lebih baik.
+
+"<b>Analytics:</b>" tidak ada data pribadi yang dikumpulkan, dan kami telah memiliki perjanjian di tempat dengan solusi pihak ketiga yang menyatakan bahwa mereka patuh terhadap aturan GDPR. Data yang dikumpulkan adalah anonim, cth. berapa kali papan ketik dibuka, di negara mana papan ketik dibuka, seberapa sering tautan dibagikan lewat fleksyapp (dengan tanpa akses ke konten pada tautan tersebut).
+
+"<b>Sinkronisasi Android:</b>" kami menyimpan data pribadi terenkripsi dan teranonimkan.
+
+Fleksy tidak mengumpulkan data pribadi dengan cara lain dalam bentuk apa pun."</string>
+    <string name="privacy_consent_text">Dengan melanjutkan, Anda menyetujui Kebijakan Privasi serta Syarat dan Ketentuan Kami.</string>
+    <string name="privacy_consent_title">Privasi Anda</string>
+    <string name="privacy_header_1">Bangga menjadi Pribadi</string>
+    <string name="privacy_header_2">Bagaimana cara kerjanya?</string>
+    <string name="privacy_header_3">Kebijakan Privasi Kami</string>
+    <string name="privacy_html">&lt;p>&lt;b> Pengendali Data dan Pemilik &lt;/b>&lt;/p> Thingthing Ltd.&lt;br> 12 East Passage&lt;br> London, UK&lt;br> EC1A 7LP&lt;br> &lt;p>Kontak email pemilik: legal@thingthing.co&lt;/p> &lt;p>&lt;b>Jenis Data yang dikumpulkan&lt;/b>&lt;/p> &lt;p>Di antara jenis Data Pribadi yang dikumpulkan oleh Aplikasi ini, baik dengan sendirinya atau melalui pihak ketiga, yaitu: penanda unik peranti untuk periklanan (sebagai contoh, ID Pengiklan Google atau IDFA), posisi geografis, Kuki, Penggunaan Data, alamat email, izin Mikrofon, dan izin Penyimpanan.&lt;/p> &lt;p>Rincian lengkap untuk setiap jenis Data Pribadi yang dikumpulkan telah disediakan dalam bagian khusus dari kebijakan privasi ini atau dengan teks penjelasan spesifik yang ditampilkan sebelum pengumpulan Data.&lt;/p> &lt;p>Data Pribadi dapat disediakan secara bebas oleh Pengguna, atau, jika dalam Penggunaan Data, dikumpulkan secara otomatis ketika menggunakan Aplikasi ini.&lt;/p> &lt;p>Semua Data yang diminta oleh Aplikasi ini adalah wajib dan kegagalan menyediakan Data ini dapat menyebabkan aplikasi ini mustahil untuk menyediakan layanannya. Jika seandainya saat aplikasi ini secara spesifik menyatakan bahwa sebagian Data itu tidak wajib, maka Pengguna bebas untuk tidak mengkomunikasikan Data ini tanpa konsekuensi apa pun terhadap ketersediaan atau kinerja layanan ini.&lt;/p> &lt;p>Pengguna yang tidak yakin tentang Data Pribadi mana yang wajib itu dipersilakan untuk menghubungi Pemilik.&lt;/p> &lt;p>Pengunaan apa pun dari Kuki – atau dari alat pelacakan lainnya – dengan Aplikasi ini atau oleh pemilik layanan pihak ketiga yang digunakan oleh Aplikasi ini bertujuan untuk menyediakan layanan yang dibutuhkan oleh Pengguna, sebagai tambahan untuk tujuan lainnya yang dijelaskan dalam dokumen saat ini dan di dalam Kebijakan Kuki, jika tersedia.&lt;/p> &lt;p>Pengguna bertanggung jawab atas Data Pribadi pihak ketiga mana pun yang diperoleh, diterbitkan, atau dibagikan melalui Aplikasi ini dan mengkonfirmasi bahwa mereka memiliki persetujuan pihak ketiga untuk menyediakan Data ke Pemilik.&lt;/p> &lt;p>&lt;b>Modus dan tempat pemrosesan Data&lt;/b>&lt;/p> &lt;p>&lt;b>Metode pemrosesan&lt;/b>&lt;/p> &lt;p>Pengendali Data memproses Data Pengguna dengan cara yang baik dan akan mengambil tindakan keamanan yang sesuai untuk mencegah akses tak berizin, penyingkapan, pengubahan, atau pengrusakan tak berizin dari Data.&lt;/p> &lt;p>Pemrosesan Data diambil menggunakan komputer dan/atau alat IT yang , mengikuti prosedur yang teratur dan modus terbatas yang terkait dengan tujuan tersebut. Sebagai tambahan untuk Pengendali Data, dalam beberapa kasus, Data dapat diakses oleh jenis tertentu dari orang yang bertanggung jawab, yang terikat dengan pekerjaan situs (administrasi, penjualan, pemasaran, hukum, sistem administrasi) atau pihak luar (seperti penyedia layanan teknis pihak ketiga, pengantar surat, layanan hosting, perusahaan IT, agen komunikasi) yang ditugaskan, jika diperlukan, sebagai Pemroses Data oleh Pemilik. Daftar terbaru dari pihak-pihak tersebut dapat diminta dari Pengendali Data di waktu kapan saja.&lt;/p> &lt;p>&lt;b>Tempat&lt;/b>&lt;/p> &lt;p>Data diproses di kantor kerja Pengendali Data dan tempat lain di mana pun para pihak terkait dengan pemrosesan berada. Untuk informasi selanjutnya, silakan hubungi Pengendali Data.&lt;/p> &lt;p>&lt;b>Waktu retensi&lt;/b>&lt;/p> &lt;p>Data disimpan sesuai lama yang dibutuhkan untuk menyediakan permintaan layanan oleh Pengguna, atau dinyatakan oleh tujuan yang diuraikan dalam dokumen ini, dan Pengguna selalu dapat meminta Pengendali Data untuk menghentikan atau menghapus data.&lt;/p> &lt;p>&lt;b>Manfaat dari Data yang dikumpulkan&lt;/b>&lt;/p> &lt;p>Data mengenai Pengguna yang dikumpulkan untuk mengizinkan Pemilik agar dapat menyediakan layanannya, demikian pula untuk tujuan berikut ini: Pemantauan infrastruktur, Analytics, Menghubungi Pengguna, izin Peranti untuk Data Pribadi, Hosting dan infrastruktur backend, Mengelola bantuan, dan permintaan kontak dan layanan Platform serta hosting.&lt;/p> &lt;p>Data Pribadi yang digunakan untuk setiap tujuan diuraikan di bagian spesifik dalam dokumen ini.&lt;/p> &lt;p>&lt;b>Izin peranti untuk akses Data Pribadi&lt;/b>&lt;/p> &lt;p>Tergantung pada peranti spesifik Pengguna, Aplikasi ini dapat meminta izin tertentu yang mengizinkannya untuk mengakses Data peranti Pengguna seperti dijelaskan di bawah ini.&lt;/p> &lt;p>Secara bawaan, izin tersebut harus diberikan oleh Pengguna sebelum informasi terkait dapat diakses. Sekali izin telah diberikan, izin tersebut dapat dicabut oleh Pengguna di waktu kapan saja. Untuk mencabut izin tersebut, Pengguna dapat merujuk ke pengaturan peranti atau menghubungi Pemilik untuk bantuan yang terdapat di rincian kontak yang tersedia dalam dokumen saat ini.&lt;/p> &lt;p>Prosedur terperinci untuk mengendalikan izin aplikasi dapat bergantung pada peranti Pengguna dan perangkat lunak.&lt;/p> &lt;p>Mohon dicatat bahwa pencabutan izin tersebut mungkin berdampak pada kinerja yang baik dari Aplikasi ini.&lt;/p> &lt;p>Jika Pengguna memberikan izin apa pun yang terdaftar dibawah ini, Data Pribadi terkait dapat diproses (cth. diakses ke, diubah, atau dihapus) oleh Aplikasi ini.&lt;/p> &lt;p>&lt;b>Izin mikrofon&lt;/b>&lt;/p> &lt;p>Digunakan untuk mengakses dan merekam audio mikrofon dari peranti Pengguna.&lt;/p> &lt;p>&lt;b>Izin penyimpanan&lt;/b>&lt;/p> &lt;p>Digunakan untuk mengakses penyimpanan eksternal bersama, termasuk membaca dan menambahkan hal apa pun.&lt;/p> &lt;p>&lt;b>Informasi terperinci pada Data Pribadi yang diproses&lt;/b>&lt;/p> &lt;p>Data Pribadi dikumpulkan untuk tujuan dan dengan menggunakan layanan berikut ini:&lt;/p> &lt;p>&lt;b>Analytics&lt;/b>&lt;/p> &lt;p>Layanan yang terdapat pada bagian ini memungkinkan Pemilik untuk memantau dan menganalisa lalu lintas web dan dapat digunakan untuk terus melacak perilaku Pengguna.&lt;/p> &lt;p>&lt;b>TestFlight (Apple Inc.)&lt;/b>&lt;/p> &lt;p>TestFlight adalah layanan analisa yang disediakan oleh Apple Inc.&lt;/p> &lt;p>Data Pribadi yang dikumpulkan: Kuki, alamat email, dan Penggunaan Data.&lt;/p> &lt;p>Tempat pemrosesan: US – &lt;a href=https://www.apple.com/legal/internet-services/itunes/testflight/sren/terms.html>Kebijakan Privasi&lt;/a>&lt;/p> &lt;p>&lt;b>Menghubungi Pengguna&lt;/b>&lt;/p> &lt;p>&lt;b>Daftar milis atau surat kabar (Aplikasi Ini)&lt;/b>&lt;/p> &lt;p>Dengan mendaftar pada daftar milis atau surat kabar, alamat email Pengguna akan ditambahkan ke daftar kontak dari orang yang dapat menerima pesan email berisi informasi komersial atau promosi terkait dari Aplikasi ini. Alamat email Anda mungkin juga ditambahkan ke daftar ini sebagai hasil dari mendaftarkan diri ke Aplikasi ini atau setelah menyelesaikan pembelian.&lt;/p> &lt;p>Data Pribadi yang dikumpulkan: alamat email.&lt;/p> &lt;p>&lt;b>Izin peranti untuk akses Data Pribadi&lt;/b>&lt;/p> &lt;p>Aplikasi ini meminta izin tertentu dari Pengguna yang mengizinkannya untuk mengakses Data peranti Pengguna seperti dijelaskan di bawah ini.&lt;/p> &lt;p>&lt;b>Izin peranti untuk akses Data Pribadi (Aplikasi Ini)&lt;/b>&lt;/p> &lt;p>Aplikasi ini meminta izin tertentu dari Pengguna yang mengizinkannya untuk mengakses Data peranti Pengguna seperti yang dirangkum di sini dan dijelaskan dalam dokumen ini.&lt;/p> &lt;p>Data Pribadi yang dikumpulkan: Izin Mikrofon dan izin Penyimpanan.&lt;/p> &lt;p>&lt;b>Hosting dan infrastruktur backend&lt;/b>&lt;/p> &lt;p>Layanan jenis ini memiliki tujuan untuk menyimpan data dan berkas yang memungkinkan Aplikasi ini dapat berjalan dan didistribusikan sekaligus menyediakan infrastruktur yang telah disiapkan untuk menjalankan fitur tertentu atau bagian dari Aplikasi ini. Sebagian dari layanan tersebut bekerja melalui server yang didistribusikan secara geografis, sehingga menyebabkan sulitnya untuk menentukan lokasi aktual di mana Data Pribadi itu disimpan.&lt;/p> &lt;p>&lt;b>Amazon Web Services (AWS) (Amazon)&lt;/b>&lt;/p> &lt;p>Amazon Web Services adalah hosting dan layanan backend yang disediakan oleh Amazon.com Inc.&lt;/p> &lt;p>Data Pribadi yang dikumpulkan: berbagai jenis Data seperti ditentukan dalam kebijakan privasi dari layanan tersebut.&lt;/p> &lt;p>Tempat pemprosesan: Lihat kebijakan privasi Amazon – &lt;a href=https://aws.amazon.com/privacy/>Kebijakan Privasi&lt;/a>&lt;/p> &lt;p>&lt;b>Pemantauan Infrastruktur&lt;/b>&lt;/p> &lt;p>Layanan jenis ini mengizinkan Aplikasi ini untuk memantau penggunaan dan perilaku komponen aplikasi sehingga kinerja, operasi, pemeliharaan, dan penyelesaian masalah dapat ditingkatkan.&lt;/p> &lt;p>Data Pribadi mana saja yang diproses tergantung pada karakteristik dan modus dari implementasi layanan tersebut, di mana fungsinya adalah untuk menyaring aktifitas Aplikasi ini.&lt;/p> &lt;p> &lt;b>Crashlytics (Google Inc.)&lt;/b> &lt;/p> &lt;p>Crashlytics adalah layanan pemantauan yang disediakan oleh Google Inc.&lt;/p> &lt;p>Data Pribadi yang dikumpulkan: posisi geografis, penanda peranti unik untuk periklanan (sebagai contoh, ID Pengiklan Google atau IDFA) dan berbagai jenis Data yang ditentukan dalam kebijakan privasi dari layanan tersebut.&lt;/p> &lt;p>Tempat pemrosesan: US – &lt;a href=https://try.crashlytics.com/terms/privacy-policy.pdf>Kebijakan Privasi&lt;/a>&lt;/p> &lt;p>&lt;b>Mengelola bantuan dan permintaan kontak&lt;/b>&lt;/p> &lt;p>Layanan jenis ini mengizinkan Aplikasi ini untuk mengelola bantuan dan permintaan kontak yang diterima lewat email atau dengan cara yang lain, contohnya formulir kontak.&lt;/p> &lt;p>Data Pribadi diproses tergantung pada informasi yang disediakan oleh Pengguna di dalam pesan dan digunakan bertujuan untuk komunikasi (cth. alamat email).&lt;/p> &lt;p>&lt;b>Freshdesk (Freshdesk Inc.)&lt;/b>&lt;/p> &lt;p>Freshdesk adalah layanan manajemen permintaan kontak dan bantuan yang disediakan oleh Freshdesk Inc.&lt;/p> &lt;p>Data Pribadi yang dikumpulkan: berbagai jenis Data seperti yang ditentukan dalam kebijakan privasi dari layanan tersebut.&lt;/p> &lt;p>Tempat pemrosesan: US – &lt;a href=https://freshdesk.com/privacy>Kebijakan Privasi&lt;/a>&lt;/p> &lt;p>&lt;b>Layanan platform dan hosting&lt;/b>&lt;/p> &lt;p>Layanan tersebut memiliki tujuan menyimpan dan menjalankan komponen kunci dari Aplikasi ini, dengan demikian mengizinkan ketentuan Aplikasi ini dari dalam platform tunggal. Platform tersebut menyediakan berbagai alat untuk Pemilik – cth. analytics, pendaftaran pengguna, berkomentar, manajemen basis data, e-commerce, pemroses pembayaran – yang berarti pengumpulan dan penanganan Data Pribadi. Sebagian layanan tersebut bekerja melalui server yang terdistribusi secara geografis, sehingga menyebabkannya sulit untuk menentukan lokasi aktual di mana Data Pribadi tersebut disimpan.&lt;/p> &lt;p>&lt;b>WordPress.com (Automattic Inc.)&lt;/b>&lt;/p> &lt;p>WordPress.com adalah platform yang disediakan oleh Automattic Inc. yang mengizinkan Pemilik untuk membangun, menjalankan, dan menyimpan Aplikasi ini.&lt;/p> &lt;p>Data Pribadi yang dikumpulkan: berbagai jenis Data seperti yang ditentukan dalam kebijakan privasi dari layanan tersebut.&lt;/p> &lt;p>Tempat pemrosesan: USA – &lt;a href=https://automattic.com/privacy/>Kebijakan Privasi&lt;/a>&lt;/p> &lt;p>&lt;b>Info selengkapnya tentang Data Pribadi&lt;/b>&lt;/p> &lt;p>&lt;b>Notifikasi Push&lt;/b>&lt;/p> &lt;p>Aplikasi ini dapat mengirimkan notifikasi push ke Pengguna.&lt;/p> &lt;p>&lt;b>Kebijakan Kuki&lt;/b>&lt;/p> &lt;p>Aplikasi ini menggunakan Kuki. Untuk mempelajari lebih lanjut dan melihat lebih terperinci tentang kuki, Anda dapat memeriksa keterangan ke Kebijakan Kuki.&lt;/p> &lt;p>&lt;b>Informasi tambahan tentang pengumpulan Data dan pemrosesan&lt;/b>&lt;/p> &lt;p>&lt;b>Tindakan hukum&lt;/b>&lt;/p> &lt;p>Data Pribadi Pengguna dapat digunakan untuk tujuan hukum oleh Pengendali Data, di Pengadilan atau di tahapan yang mengarah ke kemungkinan tindakan hukum yang muncul dari tindakan tidak benar dari Aplikasi ini atau pada layanan terkait.&lt;/p> &lt;p>Pengguna menyatakan dengan sadar bahwa Pengendali Data dapat dibutuhkan untuk mengungkap data pribadi atas permintaan otoritas publik.&lt;/p> &lt;p>&lt;b>Informasi tambahan tentang Data Pribadi Pengguna&lt;/b>&lt;/p> &lt;p>Sebagai tambahan untuk informasi yang terkandung dalam kebijakan privasi ini, Aplikasi ini dapat menyediakan pada Pengguna dengan informasi tambahan dan kontekstual mengenai layanan tertentu atau tentang pengumpulan dan pemrosesan Data Pribadi sesuai permintaan.&lt;/p> &lt;p>&lt;b>Pemeliharaan dan log sistem&lt;/b>&lt;/p> &lt;p>Untuk tujuan pemeliharaan dan operasi, Aplikasi ini dan layanan pihak ketiga mana pun dapat mengumpulkan berkas yang merekam interaksi dengan Aplikasi ini (log Sistem) atau memanfaatkannya untuk tujuan ini selain dari Data Pribadi (seperti Alamat IP).&lt;/p> &lt;p>&lt;b>Informasi yang tidak terkandung dalam kebijakan ini&lt;/b>&lt;/p> &lt;p>Rincian lengkap mengenai pengumpulan atau pemrosesan Data Pribadi dapat diminta ke Pengendali Data di waktu kapan saja. Silakan lihat informasi kontak di awal dokumen ini.&lt;/p> &lt;p>&lt;b>Hak Pengguna&lt;/b>&lt;/p> &lt;p>Pengguna memiliki hak, di waktu kapan saja, untuk mengetahui apakah Data Pribadi mereka telah disimpan dan dapat memeriksa keterangan ke Pengendali Data untuk mempelajari isi dan asalnya, untuk memverifikasi keakuratan atau meminta mereka untuk melengkapi, membatalkan, memperbarui, atau mengoreksi, atau untuk perubahan data menjadi format anonim atau untuk memblokir data apa pun yang ditahan karena pelanggaran hukum, dan juga menentang perlakuan mereka untuk hal apa pun serta untuk semua alasan yang masuk akal. Permintaan harus dikirimkan ke Pengendali Data di informasi kontak yang telah ditetapkan di atas.&lt;/p> &lt;p>Aplikasi ini tidak mendukung permintaan Do Not Track.&lt;/p> &lt;p>Untuk menentukan apakah layanan pihak ketiga mana pun yang menghargai permintaan Do Not Track, silakan baca kebijakan privasi mereka.&lt;/p> &lt;p>&lt;b>Perubahan terhadap kebijakan privasi ini&lt;/b>&lt;/p> &lt;p>Pengendali Data berhak membuat perubahan ke kebijakan ini di waktu kapan saja dengan memberitahukan ke Pengguna di laman ini. Sangat disarankan untuk selalu memeriksa laman ini, merujuk ke tanggal terakhir pengubahan yang terdaftar laman paling bawah. Jika Pengguna keberatan dengan perubahan pada Kebijakan, Pengguna harus menghentikan penggunaan Aplikasi ini dan dapat meminta Pengendali Data untuk menghapus Data Pribadi. Kecuali dinyatakan sebaliknya, maka kebijakan privasi saat ini berlaku untuk semua Data Pribadi yang dimiliki oleh Pengendali Data tentang Pengguna.&lt;/p> &lt;p>&lt;b>Informasi tentang kebijakan privasi ini&lt;/b>&lt;/p> &lt;p>Pengendali Data bertanggung jawab atas kebijakan privasi ini, disiapkan mulai dari modul yang disediakan oleh lubenda dan disimpan pada server lubenda.&lt;/p> &lt;p>&lt;b>Definisi dan referensi hukum&lt;/b>&lt;/p> &lt;p>&lt;b>Data Pribadi (atau Data)&lt;/b>&lt;/p> &lt;p>Informasi apa pun mengenai orang biasa, orang hukum, sebuah institusi atau asosiasi, yang mana, atau dapat menjadi, diidentifikasi, bahkan secara tidak langsung, dengan referensi ke informasi lainnya, termasuk&lt;/p> &lt;p>&lt;b>Penggunaan Data&lt;/b>&lt;/p> &lt;p>Informasi yang dikumpulkan secara otomatis dari Aplikasi ini (atau dari layanan pihak ketiga yang digunakan dalam Aplikasi ini), yang mana termasuk: alamat IP atau nama domain dari komputer yang dipakai oleh Pengguna untuk menggunakan Aplikasi ini, alamat URI (Uniform Resource Identifier), waktu permintaan, metode yang dipakai untuk mengirimkan permintaan ke server, ukuran berkas yang diterima sebagai tanggapan, kode numerik yang menunjukan status dari jawaban server (hasil sukses, kesalahan, dll.), negara asal, fitur dari peramban dan sistem operasi yang dipakai oleh Pengguna, rincian berbagai waktu per kunjungan (cth. waktu yang disisihkan untuk setiap laman di dalam Aplikasi) dan rincian tentang alur yang diikuti di dalam Aplikasi dengan referensi khusus ke urutan laman yang dikunjungi, dan parameter lainnya tentang sistem operasi peranti dan/atau lingkungan IT Pengguna.&lt;/p> &lt;p>&lt;b>Pengguna&lt;/b>&lt;/p> &lt;p>Individu yang menggunakan Aplikasi ini, yang harus sesuai dengan atau telah diizinkan oleh Subjek Data, kepada siapa pun Data Pribadi mengacu.&lt;/p> &lt;p>&lt;b>Subjek Data&lt;/b>&lt;/p> &lt;p>Hukum atau orang biasa kepada siapa pun Data Pribadi mengacu.&lt;/p> &lt;p>&lt;b>Pemroses Data (atau Supervisor Data)&lt;/b>&lt;/p> &lt;p>Orang biasa, orang hukum, administrasi publik, atau badan lain mana pun, asosiasi atau organisasi yang diizinkan oleh Pengendali Data untuk memproses Data Pribadi sesuai dengan kebijakan privasi ini.&lt;/p> &lt;p>&lt;b>Pengendali Data (atau Pemilik)&lt;/b>&lt;/p> &lt;p>Orang biasa, orang hukum, administrasi publik, atau badan lain mana pun, asosiasi atau organisasi yang berhak, juga bersama dengan Pengendali Data, untuk membuat keputusan mengenai tujuan, dan metode pemrosesan Data Pribadi dan digunakan bertujuan, termasuk tindakan keamanan yang berkaitan dengan operasi dan penggunaan Aplikasi ini. Pengendali Data, kecuali ditentukan sebaliknya, adalah Pemilik dari Aplikasi ini.&lt;/p> &lt;p>&lt;b>Aplikasi Ini&lt;/b>&lt;/p> &lt;p>Alat perangkat keras atau perangkat lunak &lt;/p> &lt;p>&lt;b>Kuki&lt;/b>&lt;/p> &lt;p>Bagian kecil data yang tersimpan dalam peranti Pengguna.&lt;/p> &lt;p>&lt;b>Informasi hukum&lt;/b>&lt;/p> &lt;p>Pemberitahuan untuk Pengguna dari Eropa: pernyataan privasi ini telah disiapkan untuk memenuhi kewajiban di bawah Seni. 10 of EC Directive n. 95/46/EC, dan di bawah ketentuan Pedoman 2002/58/EC, sebagaimana direvisi oleh Pedoman 2009/136/EC, tentang subjek Kuki.&lt;/p> &lt;p>Kebijakan privasi ini semata-mata berkaitan untuk Aplikasi ini.&lt;/p> &lt;p>Pembaruan terakhir: 12 Desember 2017&lt;/p></string>
+    <string name="privacy_our_privacy_policy"><u>Privacy Policy</u></string>
+    <string name="privacy_our_terms_of_service"><u>Terms of Service</u></string>
+    <string name="privacy_settings">Pengaturan privasi</string>
+    <string name="privacy_summary_text">Di Fleksy, kami menjaga privasi dengan sangat serius. Kami tidak mengakses apa yang Anda ketik, tidak pula info kartu kredit atau informasi pribadi lainnya. Apa yang terjadi pada peranti Anda tetap berada di peranti Anda.</string>
+    <string name="private_club_achievement_desc">Buka satu Tema Premium.</string>
+    <string name="private_club_achievement_title">Private Club</string>
+    <string name="radio_star_achivement_desc">Gesek ke Mik dari 123 untuk suara ke teks</string>
+    <string name="radio_star_achivement_share_text">Untuk menggunakan suara ke teks di kibor @Fleksy untuk Android.</string>
+    <string name="radio_star_achivement_title">Radio Star</string>
+    <string name="refreshDialogRefreshBtn">Muat Ulang</string>
+    <string name="reinstallFleksy">Ulangi Pemasangan</string>
+    <string name="removedShortcut">Pintasan Dihapus</string>
+    <string name="removedWord">Kata Dihapus</string>
+    <string name="reply_with_fleksy">Balas dengan Fleksy</string>
+    <string name="resotred_purchases">Memulihkan %1$d pembelian</string>
+    <string name="restorePurchases">Pulihkan pembelian</string>
+    <string name="restore_error">Ada yang salah… Coba lagi nanti</string>
+    <string name="restore_purchases_toast">Memulihkan pembelian…</string>
+    <string name="same_shortcut_toast">Pintasan sudah digunakan</string>
+    <string name="save_theme_dialog_negative_btn_text">Buang</string>
+    <string name="save_theme_dialog_positive_btn_text">Simpan</string>
+    <string name="save_theme_dialog_title">Simpan Tema?</string>
+    <string name="settings">Pengaturan</string>
+    <string name="settings_title_cloud_sync">Sinkronisasi Awan</string>
+    <string name="shareFailedMsg">Terjadi kesalahan. Coba lagi</string>
+    <string name="share_with">Bagikan dengan…</string>
+    <string name="shortcutBtn">TAMBAH PINTASAN</string>
+    <string name="shortcuts">Pintasan</string>
+    <string name="showCandies">Tampilkan Saran</string>
+    <string name="showExtMessage">Usap ke atas di baris atas untuk mengembalikannya</string>
+    <string name="signIn">Masuk</string>
+    <string name="signOut">Keluar</string>
+    <string name="silver_card_achievement_desc_1">Tikkan 1.000 kata denganFleksy</string>
+    <string name="silver_card_achievement_desc_2">1.000 kata pertama! Pertahankan kinerja Anda!</string>
+    <string name="silver_card_achievement_title">Silver Card</string>
+    <string name="silver_card_achivement_share_text">Saya baru punya kode promo untuk Fleksy + GIF Keyboard! Upgrade gratis untuk Anda:</string>
+    <string name="smartSpacing">Spasi pintar</string>
+    <string name="sms_preference_title">SMS</string>
+    <string name="snapshot_achievement_desc">Bagikan infografis Fleksy Anda.</string>
+    <string name="snapshot_achievement_title">Snapshot</string>
+    <string name="social_butterfly_achivement_desc">Bagikan 5 lencana Fleksy.</string>
+    <string name="social_butterfly_achivement_title">Social Butterfly</string>
+    <string name="something_went_wrong_toast">Terjadi kesalahan… Coba lagi nanti</string>
+    <string name="soundAndVibration">Suara &amp; Getaran</string>
+    <string name="spaceInfo">Info di bilah spasi</string>
+    <string name="spacebarVib">Getaran Bilah Spasi</string>
+    <string name="speed_game_bronze_achivement_desc">Selesaikan gim kurang dari 50 detik.</string>
+    <string name="speed_game_bronze_achivement_share_text">untuk menyelesaikan Gim Kecepatan Kibor @Fleksy!</string>
+    <string name="speed_game_bronze_achivement_title">Bronze</string>
+    <string name="speed_game_gold_achivement_desc">Selesaikan gim kurang dari 30 detik.</string>
+    <string name="speed_game_gold_achivement_share_text">untuk menyelesaikan Gim Kecepatan Kibor @Fleksy!</string>
+    <string name="speed_game_gold_achivement_title">Gold</string>
+    <string name="speed_game_platinum_achivement_desc">Selesaikan gim kurang dari 20,53 detik.</string>
+    <string name="speed_game_platinum_achivement_title">Platinum</string>
+    <string name="speed_game_silver_achivement_desc">Selesaikan gim kurang dari 40 detik.</string>
+    <string name="speed_game_silver_achivement_share_text">untuk menyelesaikan Gim Kecepatan Kibor @Fleksy!</string>
+    <string name="speed_game_silver_achivement_title">Silver</string>
+    <string name="sticker_love_achievement_desc">Kirim 1 Stiker ke 1 teman</string>
+    <string name="sticker_love_achievement_title">Gemar Stiker</string>
+    <string name="stickers_everywhere_achievement_desc">Berbagi Stiker ke 5 teman</string>
+    <string name="stickers_everywhere_achievement_title">Stiker Di Mana-Mana</string>
+    <string name="subLearning">Pembelajaran</string>
+    <string name="subTyping">Pengetikan</string>
+    <string name="swapEnterDelete">Tukar tombol enter/hapus</string>
+    <string name="swipeChangeLanguage">Usap bilah spasi untuk mengganti bahasa</string>
+    <string name="swipeDownTutor">Usap ke bawah untuk memilih kata ini</string>
+    <string name="swipeLeftTutor">Usap ke kiri untuk menghapus lebih cepat</string>
+    <string name="swipeLength">Panjang usapan</string>
+    <string name="swipe_dash_achivement_desc">Gesel dengan total jarak sejauh 91 meter.</string>
+    <string name="swipe_dash_achivement_share_text">untuk menggesek sejauh 91 meter dengan gestur kibor @Fleksy.</string>
+    <string name="swipe_dash_achivement_title">Dash Swiper</string>
+    <string name="swipe_marathon_achivement_desc">Gesel dengan total jarak 1,6 km.</string>
+    <string name="swipe_marathon_achivement_share_text">untuk menggesek sejauh 1,6 km dengan gestur kibor @Fleksy.</string>
+    <string name="swipe_marathon_achivement_title">Marathon Swiper</string>
+    <string name="swipe_sprint_achivement_desc">Gesel dengan total jarak sejauh 914 meter.</string>
+    <string name="swipe_sprint_achivement_share_text">untuk menggesek sejauh 914 meter dengan gestur kibor @Fleksy.</string>
+    <string name="swipe_sprint_achivement_title">Swipe Sprinter</string>
+    <string name="swipe_to_enter_achievement_desc">Gesek ke arah atas dari spasi ke samping M di kibor Mini untuk Masuk.</string>
+    <string name="swipe_to_enter_achievement_title">Swipe to Enter</string>
+    <string name="syncNow">Sinkronkan sekarang</string>
+    <string name="syncToast">"Masuk untuk menyinkronkan kata,
+tema, dan lencanamu!"</string>
+    <string name="sync_now_toast">Menyinkronkan sekarang…</string>
+    <string name="tabExtensions">EKSTENSI</string>
+    <string name="tabGifStickers">GIF &amp; Stiker</string>
+    <string name="tabSize">UKURAN</string>
+    <string name="tabTheme">TEMA</string>
+    <string name="tapNHoldDelay">Penundaan Ketuk &amp; Tahan</string>
+    <string name="tap_to_share_link_toast">Ketuk bidang teks untuk membagikan tautan untuk mengunduh tema</string>
+    <string name="taste_more_rainbow_achievement_desc">Rahasia Fleksy kuno, ha?</string>
+    <string name="taste_more_rainbow_achievement_reward_text">Hadiah&lt;br/>&lt;i>: Tema Pelangi Putih&lt;/i></string>
+    <string name="taste_more_rainbow_achievement_title">Taste More Rainbow</string>
+    <string name="taste_the_rainbow_achievement_desc">&lt;i>Cobalah&lt;/i></string>
+    <string name="taste_the_rainbow_achievement_reward_text">Hadiah&lt;br/>&lt;i>: Tema Pelangi Hitam&lt;/i></string>
+    <string name="taste_the_rainbow_achievement_title">Taste the Rainbow</string>
+    <string name="text_a_theme_achievement_desc">Kirim tema kepada 1 teman via Google Messenger, WhatsApp, Hangouts, atau Facebook Messenger</string>
+    <string name="text_a_theme_achievement_title">Kirim tema</string>
+    <string name="themeBuilder">Perancang Tema</string>
+    <string name="theme_builder_achievement_desc">Ciptakan tema sendiri</string>
+    <string name="theme_builder_achievement_title">Pembuat Tema</string>
+    <string name="theme_share_text">Lihat tema kustomku untuk Papan Ketik Fleksy!</string>
+    <string name="theme_share_text_generic">Lihat tema kustomku untuk Papan Ketik Fleksy! Ciptakan kreasimu sendiri ➡ fleksy.com/download</string>
+    <string name="tracking_settings">Pengaturan pelacakan pengguna</string>
+    <string name="trial_expired">Periode percobaan Fleksy telah berakhir.</string>
+    <string name="trial_extended_notification_text">Hadiah Datang lagi</string>
+    <string name="trial_extended_notification_title">Percobaan Diperpanjang: +5 hari!</string>
+    <string name="tutor_beginHint">Ketuk untuk Mulai</string>
+    <string name="tutor_changeUpHint">Geser ke Atas Dua Kali!</string>
+    <string name="tutor_change_large1">Bukan kata yang tepat?&lt;br /></string>
+    <string name="tutor_change_large2">"&lt;b> &lt;font color='#34A0C2'>Geser Dua Kali&lt;/font>&lt;/b> untuk menggilir saran"</string>
+    <string name="tutor_change_title">Ubah</string>
+    <string name="tutor_change_watch1">"Tidak Benar? &lt;b>&lt;font color='#34A0C2'> Geser ke Bawah&lt;/font>&lt;/b>"</string>
+    <string name="tutor_change_watch2" />
+    <string name="tutor_defaultHint">Lihat ini!</string>
+    <string name="tutor_defaultName">Teman</string>
+    <string name="tutor_delete_large1">"&lt;b>&lt;font color='#34A0C2'>Geser ke Kiri&lt;/font>&lt;/b> untuk menghapus &lt;b> &lt;font color='#34A0C2'>kata&lt;/font>&lt;/b>&lt;br />&lt;b>&lt;font color='#34A0C2'>Spasi Balik&lt;/font>&lt;/b> untuk &lt;b>&lt;font color='#34A0C2'>karakter&lt;/font>&lt;/b>"</string>
+    <string name="tutor_delete_large2">&lt;br />Berusaha menghapus semua teks</string>
+    <string name="tutor_delete_title">Hapus</string>
+    <string name="tutor_delete_watch1">"&lt;b>&lt;font color='#34A0C2'>Geser ke Kiri&lt;/font>&lt;/b> untuk &lt;b> &lt;font color='#34A0C2'>menghapus&lt;/font>&lt;/b>"</string>
+    <string name="tutor_delete_watch2">Berusaha menghapus semua teks</string>
+    <string name="tutor_dict_large1">"&lt;b>&lt;font color='#34A0C2'>Geser ke Atas&lt;/font>&lt;/b> untuk membatalkan koreksi &lt;br />"</string>
+    <string name="tutor_dict_large2">"Ulangi ke &lt;b>&lt;font color='#34A0C2'>menambah&lt;/font>&lt;/b> atau menghapus kata dari &lt;b> &lt;font color='#34A0C2'>kamus&lt;/font>&lt;/b>"</string>
+    <string name="tutor_dict_title">Kamus</string>
+    <string name="tutor_dict_watch1">"&lt;b>&lt;font color='#34A0C2'>Geser ke Atas&lt;/font>&lt;/b> akan memulihkan koreksi."</string>
+    <string name="tutor_dict_watch2">"Lagi untuk &lt;b> &lt;font color='#34A0C2'>belajar&lt;/font>&lt;/b>"</string>
+    <string name="tutor_done">Selesai</string>
+    <string name="tutor_ext2_large1">"Dapatkan saran &lt;b>&lt;font color='#34A0C2'>emoji&lt;/font>&lt;/b>, &lt;b>&lt;font color='#34A0C2'>stiker&lt;/font>&lt;/b> &amp; &lt;b>&lt;font color='#34A0C2'>GIF&lt;/font>&lt;/b> selagi mengetik!!&lt;br />"</string>
+    <string name="tutor_ext2_large2">"Ketuk &lt;b>&lt;font color='#34A0C2'>#Awesome&lt;/font>&lt;/b>"</string>
+    <string name="tutor_ext2_title">Ekspresi Visual</string>
+    <string name="tutor_ext_large1">"Dapatkan saran &lt;b>&lt;font color='#34A0C2'>emoji&lt;/font>&lt;/b>, &lt;b>&lt;font color='#34A0C2'>stiker&lt;/font>&lt;/b> &amp; &lt;b>&lt;font color='#34A0C2'>GIF&lt;/font>&lt;/b> selagi mengetik!!&lt;br />"</string>
+    <string name="tutor_ext_large2">"&lt;b>&lt;font color='#34A0C2'>Geser ke atas&lt;/font>&lt;/b> pada baris atas untuk mengakses Ekstensi"</string>
+    <string name="tutor_ext_title">Ekspresi Visual</string>
+    <string name="tutor_finish_large1">Anda baru saja mengalami Fleksy!&lt;br /></string>
+    <string name="tutor_finish_large2">"Hapus bilah spasi dengan &lt;b>&lt;font color='#34A0C2'> Menggeser ke Bawah Dua Kali &lt;/font>&lt;/b>&lt;br />"</string>
+    <string name="tutor_finish_title">"&lt;font color='#34A0C2'>Fleksy Ahli!&lt;/font>"</string>
+    <string name="tutor_finish_watch1">"Anda baru saja mengalami &lt;b>&lt;font color='#34A0C2'>Fleksy!&lt;/font>&lt;/b>"</string>
+    <string name="tutor_finish_watch2">"Ketuk &lt;b>&lt;font color='#34A0C2'>beranda&lt;/font>&lt;/b> untuk mulai mengetik!"</string>
+    <string name="tutor_hide_watch1">"&lt;b>&lt;font color='#34A0C2'>Geser ke Bawah&lt;/font>&lt;/b> dengan &lt;b>&lt;font color='#34A0C2'> Dua Jari&lt;/font>&lt;/b> untuk menyembunyikan"</string>
+    <string name="tutor_hide_watch2" />
+    <string name="tutor_intro_large1">"Aku &lt;b>&lt;font color='#34A0C2'>Fleksy&lt;/font>&lt;/b> dan aku ingin membantumu mengetik dengan mudah.&lt;br />"</string>
+    <string name="tutor_intro_large2">"Tak perlu mengkhawatirkan akurasinya,&lt;br />aku &lt;b>&lt;font color='#34A0C2'> sangat pemaaf&lt;/font>&lt;/b>"</string>
+    <string name="tutor_intro_title">Hai %1$s!</string>
+    <string name="tutor_intro_watch1">"Hai! Aku &lt;b>&lt;font color='#34A0C2'> Fleksy&lt;/font>&lt;/b>, papan ketikmu"</string>
+    <string name="tutor_intro_watch2" />
+    <string name="tutor_punct_large1">"&lt;b>&lt;font color='#34A0C2'>Tekan Spasi Lagi&lt;/font>&lt;/b> untuk memberi tanda baca"</string>
+    <string name="tutor_punct_large2">&lt;br /></string>
+    <string name="tutor_punct_title">Tanda Baca</string>
+    <string name="tutor_punct_watch1">"&lt;b>&lt;font color='#34A0C2'>Geser ke Kanan lagi&lt;/font>&lt;/b> untuk &lt;b> &lt;font color='#34A0C2'>tanda baca&lt;/font>&lt;/b>"</string>
+    <string name="tutor_punct_watch2" />
+    <string name="tutor_shift_watch1">"&lt;b>&lt;font color='#34A0C2'>Geser ke Atas&lt;/font>&lt;/b> dengan &lt;b>&lt;font color='#34A0C2'> Dua Jari&lt;/font>&lt;/b> untuk &lt;b>&lt;font color='#34A0C2'>Pindah&lt;/font>&lt;/b>"</string>
+    <string name="tutor_shift_watch2" />
+    <string name="tutor_space_large1">"Setelah siap membuat spasi, &lt;b>&lt;font color='#34A0C2'> Geser ke Kanan&lt;/font>&lt;/b>&lt;br />"</string>
+    <string name="tutor_space_large2">"(atau tekan &lt;b>&lt;font color= '#34A0C2'>Bilah Spasi&lt;/font>&lt;/b>)"</string>
+    <string name="tutor_space_title">Spasi</string>
+    <string name="tutor_space_watch1">"Untuk membuat spasi, &lt;b>&lt;font color='#34A0C2'>Geser ke Kanan&lt;/font>&lt;/b>"</string>
+    <string name="tutor_space_watch2" />
+    <string name="tutor_toggle_watch1">"&lt;b>&lt;font color='#34A0C2'>Mengetuk dengan dua jari&lt;/font>&lt;/b> akan menyala/matikan &lt;b> &lt;font color='#34A0C2'>Simbol&lt;/font>&lt;/b>"</string>
+    <string name="tutor_toggle_watch2" />
+    <string name="tutorial">Tutorial</string>
+    <string name="twentieth_century_gif_achievement_desc">Bagikan GIF ke 5 teman</string>
+    <string name="twentieth_century_gif_achievement_title">GIF Abad ke-20</string>
+    <string name="twittastic_achivement_desc">Ikuti Fleksy di Twitter.</string>
+    <string name="twittastic_achivement_title">Twittastic</string>
+    <string name="twitter_preference_title">Twitter</string>
+    <string name="typingEff">Efisiensi Pengetikan</string>
+    <string name="typingSounds">Suara Saat Mengetik</string>
+    <string name="typingStrokes">Penekanan Tombol Disimpan</string>
+    <string name="typingTypos">Kesalahan Ketik Dikoreksi</string>
+    <string name="underDev">"sedang dikembangkan!
+Bahasa yang memperoleh suara terbanyak akan segera dirilis!"</string>
+    <string name="undoBtn">BATALKAN</string>
+    <string name="unlockForFree">Buka Fleksy sekarang!</string>
+    <string name="unlockThemesSlotsFree">Buka 10 tema dan 3 slot</string>
+    <string name="unpacking_theme">Mengekstrak tema</string>
+    <string name="update_to_keyboard_rewards_confirmation_share_button">SEBARKAN KABAR GEMBIRA INI</string>
+    <string name="update_to_keyboard_rewards_confirmation_share_text">Saatnya mencari tahu mengapa @fleksy adalah papan ketik favoritku! Akhirnya GRATIS! http://fleksy.com/free</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_body">Fleksy kini tersedia gratis! Sebagai ungkapan terima kasih atas dukunganmu, kami ingin menawarkan Lencana dan Paket Executive Producer GRATIS kepadamu, hadiah senilai total $8!</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_body_partner">Terima kasih karena telah memilih Fleksy di perangkat %1$s milikmu! Kami ingin menawarkan 19 tema tambahan GRATIS kepadamu, hadiah senilai total $15!</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_partner_title">Hadiah $15 GRATIS!</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_title">Hadiah $8 GRATIS!</string>
+    <string name="update_to_keyboard_rewards_confirmation_unlock_button">LUAR BIASA!</string>
+    <string name="upgradeBtn">TINGKATKAN</string>
+    <string name="upgrade_free">Peningkatan Gratis</string>
+    <string name="upgrade_no">Mungkin Nanti</string>
+    <string name="upgrade_now">&lt;br/>Tingkatkan sekarang untuk &lt;br/>Mengetik dengan Gembira&lt;br/> tanpa batas!</string>
+    <string name="upgrade_yes">Tingkatkan Sekarang</string>
+    <string name="user_dictionary_preference_title">Perangkat</string>
+    <string name="valentines_achievement_desc">"Selamat Valentine's day 2015!"</string>
+    <string name="valentines_achievement_title">"Valentine's Day 2015"</string>
+    <string name="vanish_achivement_desc">Tikkan 500 kata menggunakan kibor tak terlihat.</string>
+    <string name="vanish_achivement_title">Vanish</string>
+    <string name="vanish_share_text">Untuk mengetik dengan kibor tak terlihat @Fleksy!</string>
+    <string name="verNumber">version %1$s</string>
+    <string name="version">Versi</string>
+    <string name="voiceFeedback">Umpan Balik Suara</string>
+    <string name="voteForLang">Pilih</string>
+    <string name="weHaveExpired">Periode percobaan Fleksy telah berakhir</string>
+    <string name="web_store_string_extensions_activation_limit_message">Tak bisa mengaktifkan lebih banyak salinan ekstensi ini.</string>
+    <string name="web_store_string_extensions_add_extension_button">Tambahkan</string>
+    <string name="web_store_string_extensions_extensions_full_message">Slot penuh, hapus ekstensi untuk membuat tempat.</string>
+    <string name="web_store_string_extensions_remove_extension_button">Hapus</string>
+    <string name="web_store_string_extensions_setup_extension_button">Pengaturan</string>
+    <string name="web_store_string_extensions_tutorial_dismiss_button">Saya mengerti</string>
+    <string name="web_store_string_extensions_tutorial_text">Tarik dan jatuhkan kartu ekstensi untuk menambah atau menghapus fitur yang Anda nikmati. <b>Tap cards for more info</b>. </string>
+    <string name="web_store_string_extensions_tutorial_title">Ekstensi</string>
+    <string name="web_store_string_extensions_tweet_button">Minta lebih banyak Ekstensi</string>
+    <string name="web_store_string_extensions_tweet_text">Saya suka sekali Keyboard @Fleksy saya! Saya ingin melihat lebih banyak lagi #FleksyExtensions! https://fleksy.io/DtVPWT4SkL</string>
+    <string name="web_store_string_size_Large">Besar</string>
+    <string name="web_store_string_size_Original">Besar</string>
+    <string name="web_store_string_size_Small">Medium</string>
+    <string name="web_store_string_size_Tiny">Kecil</string>
+    <string name="web_store_string_size_minimal">Minimal</string>
+    <string name="web_store_string_size_spacebar">Spasi</string>
+    <string name="web_store_string_themes_bundle_buy_button">MEMBELI</string>
+    <string name="web_store_string_themes_free_button">GRATIS</string>
+    <string name="web_store_string_themes_free_theme_callout">Pilih Tema Gratis Anda</string>
+    <string name="web_store_string_themes_free_theme_unlock" formatted="false">Buka tema %theme_name%</string>
+    <string name="web_store_string_themes_tweet_button">Minta lebih banyak Tema</string>
+    <string name="web_store_string_themes_tweet_text">Saya suka sekali Keyboard @Fleksy saya! Saya ingin melihat lebih banyak lagi #FleksyThemes!https://fleksy.io/DtVPWT4SkL</string>
+    <string name="web_store_string_themes_unlock_label">Buka</string>
+    <string name="web_store_string_themes_upgrade">TINGKATKAN</string>
+    <string name="wordornot_achievement_rank1_desc">Mencapai Rank I di Tema WordorNot.com &lt;br/>&lt;i>Reward: Material Dark &lt;/i></string>
+    <string name="wordornot_achievement_rank1_title">Rank I</string>
+    <string name="wordornot_achievement_rank2_desc">Mencapai Rank II di Tema WordorNot.com &lt;br/>&lt;i>Reward: Emerald and Blue Journey &lt;/i></string>
+    <string name="wordornot_achievement_rank2_title">Rank II</string>
+    <string name="wordornot_achievement_rank3_desc">Mencapai Rank III di Tema WordorNot.com &lt;br/>&lt;i>Reward: Chameleon &lt;/i></string>
+    <string name="wordornot_achievement_rank3_title">Rank III</string>
+    <string name="worksOnlyOn4_0">Fleksy hanya berfungsi di Android 4.0+</string>
+    <string name="worlds_fastest_achievement_desc">Pecahkan tantangan rekor Dunia kurang dari 18,19 detik, rekor dunia saat ini untuk mengetik tercepat di perangkat seluler.&lt;i>Rekor diciptakan dengan kibor Fleksy!&lt;/i></string>
+    <string name="worlds_fastest_achievement_reward_text">Hadiah &lt;br/>&lt;i>: 60 hari percobaan&lt;/i></string>
+    <string name="worlds_fastest_achievement_share_text">Saya baru mengetik lebih cepat dari rekor dunia menggunakan kibor Fleksy! Cobalah di kurang dari fleksy.com/challenge</string>
+    <string name="worlds_fastest_achievement_title">"World's Fastest"</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="efficient">
+        <item quantity="other">&lt;b>-&lt;/> повысило вашу продуктивность на &lt;b>%1$s&lt;/b></item>
+    </plurals>
+    <plurals name="in_days">
+        <item quantity="other">&lt;br/>За &lt;b>%1$s&lt;/b> дн. приложение Fleksy&lt;br/></item>
+    </plurals>
+    <plurals name="keystrokes">
+        <item quantity="other">&lt;b>-&lt;/> сэкономило вам &lt;b>%1$s&lt;/b> нажат. клавиш</item>
+    </plurals>
+    <plurals name="typos">
+        <item quantity="other">&lt;b>-&lt;/> исправило ошибки: &lt;b>%1$s&lt;/b></item>
+    </plurals>
+</resources>

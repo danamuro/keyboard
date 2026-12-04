@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_large" android:layout_marginBottom="@dimen/spacing_large" android:layout_marginStart="@dimen/about_activity_languages_margin_start" android:layout_marginEnd="@dimen/spacing_normal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/font_large" android:textColor="@color/host_activity_secondary_color" android:id="@id/aboutLanguageCode" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/font_normal" android:textColor="@color/host_activity_secondary_color" android:id="@id/aboutDictionaryVersion" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

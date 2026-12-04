@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="efficient">
+        <item quantity="other">&lt;b>-&lt;/> ti ha reso il &lt;b>%1$s&lt;/b> più efficiente</item>
+    </plurals>
+    <plurals name="in_days">
+        <item quantity="other">&lt;br/>In &lt;b>%1$s&lt;/b> giorni, Fleksy&lt;br/></item>
+    </plurals>
+    <plurals name="keystrokes">
+        <item quantity="other">&lt;b>-&lt;/> ti ha fatto risparmiare &lt;b>%1$s&lt;/b> battute</item>
+    </plurals>
+    <plurals name="typos">
+        <item quantity="other">&lt;b>-&lt;/> ha corretto &lt;b>%1$s&lt;/b> errori ortografici</item>
+    </plurals>
+</resources>

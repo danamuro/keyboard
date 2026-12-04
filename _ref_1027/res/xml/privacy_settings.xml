@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/tracking_settings">
+        <CheckBoxPreference android:title="@string/doNotTrack" android:key="@string/donottrack_key" android:summary="@string/doNotTrack_summary" android:defaultValue="false" />
+        <Preference android:title="@string/export_data" android:key="@string/exportdata_key" android:summary="@string/export_data_summary" />
+        <Preference android:title="@string/delete_data" android:key="@string/deletedata_key" android:summary="@string/delete_data_summary" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<co.thingthing.framework.ui.websearch.WebSearchSuggestionView android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/websearch_suggest_padding_left" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/suggest_icon" android:layout_width="@dimen/websearch_suggest_icon_size" android:layout_height="@dimen/websearch_suggest_icon_size" />
+    <androidx.emoji.widget.EmojiTextView android:textSize="@dimen/websearch_suggest_text_size" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/suggest_text" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/websearch_suggest_text_padding" android:layout_marginRight="@dimen/search_margin_right" android:maxLines="1" android:fontFamily="@font/fakt" />
+</co.thingthing.framework.ui.websearch.WebSearchSuggestionView>

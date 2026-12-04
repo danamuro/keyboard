@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ACT">Aktifkan</string>
+    <string name="ENA">Pilih</string>
+    <string name="abc_action_bar_home_description">Tunjukkan jalan ke rumah</string>
+    <string name="abc_action_bar_up_description">Kembali ke atas</string>
+    <string name="abc_action_menu_overflow_description">Opsi lain</string>
+    <string name="abc_action_mode_done">Selesai</string>
+    <string name="abc_activity_chooser_view_see_all">Lihat semua</string>
+    <string name="abc_activitychooserview_choose_application">Pilih aplikasi</string>
+    <string name="abc_capital_off">NONAKTIF</string>
+    <string name="abc_capital_on">AKTIF</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">spasi</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Telusuri...</string>
+    <string name="abc_searchview_description_clear">Hapus kueri</string>
+    <string name="abc_searchview_description_query">Telusuri kueri</string>
+    <string name="abc_searchview_description_search">Telusuri</string>
+    <string name="abc_searchview_description_submit">Kirim kueri</string>
+    <string name="abc_searchview_description_voice">Penelusuran suara</string>
+    <string name="abc_shareactionprovider_share_with">Bagikan dengan</string>
+    <string name="abc_shareactionprovider_share_with_application">Bagikan dengan %s</string>
+    <string name="abc_toolbar_collapse_description">Ciutkan</string>
+    <string name="account_picker_negative_label">Nanti</string>
+    <string name="account_picker_positive_label">Masuk</string>
+    <string name="add_Languages">Tambahkan bahasa</string>
+    <string name="addedToFavs">Ditambahkan ke Favorit</string>
+    <string name="advanced">Tingkat Lanjut</string>
+    <string name="app_update_notification_text">Membutuhkan pembaruan paket bahasa. Ketuk untuk memasang!</string>
+    <string name="app_update_notification_title">Penyempurnaan besar-besaran</string>
+    <string name="autoCaps">Kapitalisasi otomatis</string>
+    <string name="autoCorrectErrors">Koreksi otomatis kesalahan</string>
+    <string name="autoCorrectPunct">Koreksi otomatis dengan tanda baca</string>
+    <string name="autoLearnWords">Pembelajaran kata otomatis</string>
+    <string name="badgeMuted">Pemberitahuan lencana disenyapkan</string>
+    <string name="badgesAndStats">Lencana &amp; Statistik</string>
+    <string name="caseSensitiveLayout">Tata letak peka kapitaisasi</string>
+    <string name="chameleon_hint">Selamat Mengetik!</string>
+    <string name="cl_hint">Rahasia kuno Fleksy nih?</string>
+    <string name="cloud_sync_title">Sinkronkan dengan Fleksy Cloud</string>
+    <string name="color_pop_dialog_negative">Batalkan</string>
+    <string name="color_pop_dialog_positive">Atur</string>
+    <string name="common_google_play_services_enable_button">Aktifkan</string>
+    <string name="common_google_play_services_enable_text">%1$s tidak akan berfungsi jika layanan Google Play tidak diaktifkan.</string>
+    <string name="common_google_play_services_enable_title">Aktifkan layanan Google Play</string>
+    <string name="common_google_play_services_install_button">Instal</string>
+    <string name="common_google_play_services_install_text">%1$s tidak akan berjalan tanpa layanan Google Play, yang tidak ada di perangkat Anda.</string>
+    <string name="common_google_play_services_install_title">Dapatkan layanan Google Play</string>
+    <string name="common_google_play_services_notification_channel_name">Ketersediaan layanan Google Play</string>
+    <string name="common_google_play_services_notification_ticker">Kesalahan layanan Google Play</string>
+    <string name="common_google_play_services_unknown_issue">%1$s mengalami masalah dengan layanan Google Play. Coba lagi.</string>
+    <string name="common_google_play_services_unsupported_text">%1$s tidak akan berjalan tanpa layanan Google Play, yang tidak didukung oleh perangkat Anda.</string>
+    <string name="common_google_play_services_update_button">Update</string>
+    <string name="common_google_play_services_update_text">%1$s tidak akan berjalan jika layanan Google Play tidak diperbarui.</string>
+    <string name="common_google_play_services_update_title">Perbarui layanan Google Play</string>
+    <string name="common_google_play_services_updating_text">%1$s tidak akan berjalan tanpa layanan Google Play, yang saat ini sedang diperbarui.</string>
+    <string name="common_google_play_services_wear_update_text">Perlu versi baru layanan Google Play. Akan segera memperbarui sendiri.</string>
+    <string name="common_open_on_phone">Buka di ponsel</string>
+    <string name="common_signin_button_text">Login</string>
+    <string name="common_signin_button_text_long">Login dengan Google</string>
+    <string name="content_emoji">Emoji</string>
+    <string name="content_gif">GIF</string>
+    <string name="content_search">Cari di Web</string>
+    <string name="content_stickers">Imoji</string>
+    <string name="corruptLibrary">Ups, terjadi kesalahan saat pemasangan. Mohon ulangi</string>
+    <string name="crop__cancel">BATAL</string>
+    <string name="crop__done">SELESAI</string>
+    <string name="crop__pick_error">Tidak ada sumber gambar yang tersedia</string>
+    <string name="crop__saving">Menyimpan gambar…</string>
+    <string name="crop__wait">Silakan tunggu…</string>
+    <string name="debug">debug</string>
+    <string name="defaultBtn">DEFAULT</string>
+    <string name="defaultUs">Anda harus menetapkan %1$s sebagai metode input default.</string>
+    <string name="delete_dialog_negative_label">Batalkan</string>
+    <string name="delete_dialog_personalization_message">Menghapus akan menghilangkan semua kata yang ditambahkan dari sumber daya personalisasi ke perangkat dan cloud.</string>
+    <string name="delete_dialog_personalization_title">Hapus Personalisasi</string>
+    <string name="delete_dialog_positive_label">Hapus</string>
+    <string name="delete_dialog_words_message">Menghapus akan menghilangkan kamus dan kata-kata yang dipelajari secara otomatis dari perangkat dan cloud.</string>
+    <string name="delete_dialog_words_title">Hapus Kamus</string>
+    <string name="dictionary">Kamus</string>
+    <string name="dictionaryBtn">TAMBAHKAN KE KAMUS</string>
+    <string name="doubleTapSpacing">Spasi ganda untuk tanda baca</string>
+    <string name="downloading">Mengunduh</string>
+    <string name="email_list_warning">Terima email tentang Fleksy</string>
+    <string name="enable">"Anda harus mengaktifkan %1$s di Bahasa dan pengaturan input.
+
+Tekan tombol kembali setelah selesai."</string>
+    <string name="enableUs">Aktifkan %1$s</string>
+    <string name="enabled">Diaktifkan</string>
+    <string name="enterNewPhrase">Masukkan frase</string>
+    <string name="enterNewShortcut">sedang di perjalanan</string>
+    <string name="enterNewWord">Masukkan kata baru</string>
+    <string name="exampleShortcut">sdj</string>
+    <string name="expand_button_title">Lanjutan</string>
+    <string name="expiresOn">Uji coba Fleksy berakhir dalam %1$s hari</string>
+    <string name="extensionToggle">Geser untuk Menyembunyikan Ekstensi</string>
+    <string name="extension_highlight_hint">Cari Sorotan</string>
+    <string name="extension_hotkeys_warning">Tambahkan Ekstensi Hotkey lainnya untuk memperoleh hotkey lainnya</string>
+    <string name="extension_key_editor_description">Pangkas, salin, tempel, dan seret untuk memindahkan kursor. Geser ke atas di baris teratas untuk mengaktifkan ekstensi.</string>
+    <string name="extension_key_editor_title">Editor</string>
+    <string name="extension_key_gif_description">Kirim langsung Gif dari Fleksy! Cari Gif spesifik atau jelajahi yang sedang populer dan trend! Geser ke atas di bagian baris teratas untuk mengaktifkan ekstensi.</string>
+    <string name="extension_key_gif_title">Keyboard Gif</string>
+    <string name="extension_key_heartpops_description">Jadikan tombol Anda menyembul seperti jantung yang berdegup!</string>
+    <string name="extension_key_heartpops_title">Sembulan Hati</string>
+    <string name="extension_key_highlights_description">Dapatkan saran emoji, stiker, dan GIF saat Anda mengetik! Cukup ketuk #awesome untuk memperoleh konten menakjubkan di ujung jari Anda.</string>
+    <string name="extension_key_highlights_title">GIF, stiker, &amp; emoji</string>
+    <string name="extension_key_hotkeys_description">Tambahkan baris tombol untuk segala hal yang paling sering Anda ketik seperti emoji, simbol, atau alamat email.</string>
+    <string name="extension_key_hotkeys_title">Tombol Cepat</string>
+    <string name="extension_key_imoji_description">Kirim langsung stiker Imoji Fleksy! Cari Imoji spesifik atau jelajahi yang populer dam sedang tren! Ketuk + untuk menyinkronkan akun Imoji ke koleksi pribadi Anda.</string>
+    <string name="extension_key_imoji_title">Stiker</string>
+    <string name="extension_key_invisible_description">Jadikan keyboard Anda tak terlihat! Geser ke bawah dan tahan untuk mengaktifkan, geser ke atas dan tahan untuk menonaktifkan.</string>
+    <string name="extension_key_invisible_title">Keyboard Tak Terlihat</string>
+    <string name="extension_key_launcher_description">Luncurkan aplikasi favorit Anda. Geser ke atas di baris teratas untuk mengaktifkan ekstensi. Ketuk + untuk menambahkan apliksai saat ini, ketuk dan tahan untuk menghapus.</string>
+    <string name="extension_key_launcher_title">Peluncur</string>
+    <string name="extension_key_numbers_description">Tambahkan angka di atas Fleksy Anda. Geser ke atas di baris teratas untuk mengaktifkan ekstensi.</string>
+    <string name="extension_key_numbers_title">Baris Angka</string>
+    <string name="extension_key_popcolor_description">Atur warna sembulan tombol Anda!</string>
+    <string name="extension_key_popcolor_title">Sembulan Warna</string>
+    <string name="extension_key_rainbow_description">Jadikan tombol Anda menyembul seperti pelangi!</string>
+    <string name="extension_key_rainbow_title">Sembulan Pelangi</string>
+    <string name="extension_key_shortcuts_description">Izinkan Fleksy untuk mengoreksi cuplikan yang telah didefinisikan sebelumnya untuk kata-kata yang lebih panjang. Misalnya. sdj -> sedang di jalan!</string>
+    <string name="extension_key_shortcuts_title">Pintasan</string>
+    <string name="extension_pullup_notification">Tarik ke atas untuk memunculkan ekstensi</string>
+    <string name="extension_pushdown_notification">Tekan ke bawah untuk menyembunyikan ekstensi</string>
+    <string name="extension_shortcuts_warning">Pintasan sinkronkan dengan Fleksy Cloud</string>
+    <string name="extension_slide_notification">Geser untuk ekstensi berikutnya</string>
+    <string name="facebook_preference_title">Facebook</string>
+    <string name="fadingIcons_always">Selalu</string>
+    <string name="fadingIcons_default">@string/fadingIcons_fade</string>
+    <string name="fadingIcons_fade">Meredup</string>
+    <string name="fadingIcons_off">Mati</string>
+    <string name="failedResults">"Ups!
+Terjadi Kesalahan"</string>
+    <string name="fcm_fallback_notification_channel_label">Lain-Lain</string>
+    <string name="fleksyNotLoaded">"Gagal menginstal.
+Jadikan Fleksy sebagai keyboard default."</string>
+    <string name="followAt">Ikuti @Fleksy</string>
+    <string name="forgot">Lupa</string>
+    <string name="free">GRATIS</string>
+    <string name="freefleksy_dialog_button_label">Peningkatan Gratis</string>
+    <string name="freefleksy_dialog_desc">Seorang teman telah memberi Anda versi lengkap Fleksy, hadiah yang bernilai $2!! Jangan lupa untuk mengetikkan pesan terima kasih kepada mereka:D</string>
+    <string name="gcm_fallback_notification_channel_label">Lain-Lain</string>
+    <string name="gif_explore">explore</string>
+    <string name="gif_featured">featured</string>
+    <string name="gmail_preference_title">Gmail</string>
+    <string name="helpAndFeedback">Bantuan &amp; Umpan Balik</string>
+    <string name="homerow">Homerow tampilan</string>
+    <string name="hotkey">Tombol Cepat</string>
+    <string name="hotkeys">Tombol Cepat</string>
+    <string name="imoji_create">Buat</string>
+    <string name="importContacts">Impor kontak</string>
+    <string name="invertSwipes">Balik Geseran</string>
+    <string name="keyboardFont">Font Keyboard</string>
+    <string name="keyboardFont_FLBadges">flbadges</string>
+    <string name="keyboardFont_FLKeyboard">flicon</string>
+    <string name="keyboardFont_FLSettings">fliconsettings</string>
+    <string name="keypressVib">Getaran Tombol Tekan</string>
+    <string name="languageAvailable">tersedia! Muat kembali daftar bahasa untuk mengunduhnya.</string>
+    <string name="language_update_negative_btn">mungkin nanti</string>
+    <string name="language_update_positive_btn">perbarui semua</string>
+    <string name="language_update_text">Dapatkan paket bahasa terbaru untuk meningkatkan akurasi</string>
+    <string name="language_update_title">Pembaruan Bahasa</string>
+    <string name="languages">Bahasa</string>
+    <string name="layoutDialogLayout">Tata Letak</string>
+    <string name="learned">Dipelajari</string>
+    <string name="legacyLayout">Tata letak bawaan</string>
+    <string name="look_hint">Lihat info!</string>
+    <string name="magicBtn">Tombol Ajaib</string>
+    <string name="magic_default">@string/icon_emoji</string>
+    <string name="makeDefault">Jadikan %1$s sebagai default</string>
+    <string name="migrate_get_new_fleksy_btn">dapatkan fleksy baru</string>
+    <string name="migrate_maybe_later_btn">mungkin nanti</string>
+    <string name="migration_message"><Data>"
+ &lt;html>
+ &lt;style>
+ @font-face {
+ font-family: Roboto-Light;
+ src: url(\"file:///android_asset/fonts/Roboto-Light.ttf\")
+ }
+ body {
+ font-family: Roboto-Light;
+ }
+ li {
+ color:#d20050;
+ }
+ &lt;/style>
+ &lt;body>
+ &lt;p align=center>&lt;b>&lt;font size=5>Waktunya bergembira!&lt;/font>&lt;/b>&lt;/p>
+ &lt;p align=center>Fleksy sekarang menjadi aplikasi tunggal yang sepenuhnya gratis, jadi kini waktunya untuk mengistirahatkan Warisan Fleksy - tidak akan ada lagi pembaruan yang akan diterima.&lt;/p>
+ &lt;p align=center>Dapatkan Fleksy baru untuk pembaruan terbaru:&lt;/p>
+ &lt;ul style=list-style-type:disk align=left>
+ &lt;li>&lt;span style=color:#000000>Pembuat Tema&lt;/li>
+ &lt;li>&lt;span style=color:#000000>Hadiah senilai $8 dari pembelian dalam aplikasi&lt;/li>
+ &lt;li>&lt;span style=color:#000000>Emblem Produksi Eksekutif Ekslusif&lt;/li>
+ &lt;li>&lt;span style=color:#000000>SEMUA pembelian/statistik/kamus/emblem disinkronkan&lt;/li>
+ &lt;/ul>
+ &lt;/body>&lt;/html> "</Data></string>
+    <string name="muted">Disenyapkan</string>
+    <string name="noInternet">"Tidak dapat memperbarui daftar bahasa.
+Periksa koneksi internet Anda."</string>
+    <string name="noLanguageDL">"Tidak bisa mengunduh %1$s
+Periksa koneksi internet Anda."</string>
+    <string name="noRecents">Belum Ada Emoji Terkini yang Dikirim</string>
+    <string name="noResults">Tidak Ada Hasil Ditemukan</string>
+    <string name="no_extension_toast">Aktifkan Ekstensi di Pengaturan</string>
+    <string name="no_internet_toast">Tampaknya tidak ada koneksi internet yang tersedia. Periksa koneksi Anda dan coba lagi.</string>
+    <string name="nothing" />
+    <string name="nothing_to_restore">Tidak ditemukan pembelian</string>
+    <string name="ok">Oke</string>
+    <string name="personBtn">Masuk dengan Google</string>
+    <string name="personalize">Personalisasikan</string>
+    <string name="pp">Kebijakan Privasi</string>
+    <string name="preference_default_summary">Ketuk untuk mempersonalisasikan</string>
+    <string name="preference_updated_summary">Personalisasi berhasil.</string>
+    <string name="preference_working_summary">Mempersonalisasikan…</string>
+    <string name="preparing_theme">Menyiapkan tema</string>
+    <string name="privacyPolicy">Kebijakan Privasi</string>
+    <string name="refreshDialogRefreshBtn">Perbarui</string>
+    <string name="reinstallFleksy">Pasang Ulang Sekarang</string>
+    <string name="removedShortcut">Pintasan Dihapus</string>
+    <string name="removedWord">Kata Dihapus</string>
+    <string name="resotred_purchases">Memulihkan %1$d pembelian</string>
+    <string name="restorePurchases">Pulihkan pembelian</string>
+    <string name="restore_error">Ada yang salah… Coba lagi nanti</string>
+    <string name="restore_purchases_toast">Memulihkan pembelian…</string>
+    <string name="same_shortcut_toast">Pintasan sudah digunakan</string>
+    <string name="search_menu_title">Telusuri</string>
+    <string name="settings">Pengaturan</string>
+    <string name="shareFailedMsg">Terjadi kesalahan. Coba lagi</string>
+    <string name="shortcutBtn">TAMBAHKAN PINTASAN</string>
+    <string name="shortcuts">Pintasan</string>
+    <string name="showCandies">Tampilkan Saran</string>
+    <string name="signIn">Masuk</string>
+    <string name="signOut">Keluar</string>
+    <string name="smartSpacing">Penjarakan spasi cerdas</string>
+    <string name="sms_preference_title">SMS</string>
+    <string name="something_went_wrong_toast">Terjadi kesalahan… Coba lagi nanti</string>
+    <string name="soundAndVibration">Suara &amp; Getaran</string>
+    <string name="spaceInfo">Info di tombol spasi</string>
+    <string name="spacebarVib">Getaran Tombol Spasi</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="subLearning">Pembelajaran</string>
+    <string name="subTyping">Mengetik</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="swapEnterDelete">Tukar tombol enter/hapus</string>
+    <string name="swipeDownTutor">Geser ke bawah untuk memilih kata ini</string>
+    <string name="swipeLeftTutor">Geser ke kiri untuk menghapus lebih cepat</string>
+    <string name="swipeLength">Panjang geseran</string>
+    <string name="syncNow">Sinkronkan sekarang</string>
+    <string name="syncToast">"Masuk untuk menyinkronkan kata-kata Anda,
+tema, dan lencana!"</string>
+    <string name="sync_now_toast">Menyinkronkan sekarang…</string>
+    <string name="tabExtensions">EKSTENSI</string>
+    <string name="tabSize">UKURAN</string>
+    <string name="tabTheme">TEMA</string>
+    <string name="tapNHoldDelay">Jeda Ketuk &amp; Tahan</string>
+    <string name="themeBuilder">Pembuat Tema</string>
+    <string name="theme_share_text">Lihat tema khusus saya untuk Keyboard Fleksy!</string>
+    <string name="trial_expired">Versi uji coba Fleksy Anda telah berakhir.</string>
+    <string name="trial_extended_notification_text">"Hadiah \"Selamat datang kembali'"</string>
+    <string name="trial_extended_notification_title">Uji Coba Diperpanjang: +5 hari!</string>
+    <string name="tutor_beginHint">Ketuk untuk Memulai</string>
+    <string name="tutor_changeUpHint">Geser Dua Kali ke Atas!</string>
+    <string name="tutor_change_large1">Salah kata?&lt;br /></string>
+    <string name="tutor_change_large2">"&lt;b>
+ &lt;font color='#34A0C2'>Geser ke Bawah&lt;/font>&lt;/b> untuk menampilkan 
+ saran kata"</string>
+    <string name="tutor_change_title">Mengganti</string>
+    <string name="tutor_change_watch1">"Salah? &lt;b>&lt;font color='#34A0C2'>
+ Geser ke Bawah&lt;/font>&lt;/b>"</string>
+    <string name="tutor_change_watch2" />
+    <string name="tutor_defaultHint">Lihat info!</string>
+    <string name="tutor_defaultName">Teman</string>
+    <string name="tutor_delete_large1">"&lt;b>&lt;font color='#34A0C2'>Geser ke KiriLeft&lt;/font>&lt;/b> untuk menghapus &lt;b>
+ &lt;font color='#34A0C2'>words&lt;/font>&lt;/b>&lt;br />&lt;b>&lt;font color='#34A0C2'>Spasi Mundur
+ &lt;/font>&lt;/b> untuk &lt;b>&lt;font color='#34A0C2'>karakter&lt;/font>&lt;/b>"</string>
+    <string name="tutor_delete_large2">&lt;br />Cobalah menghapus semua teks</string>
+    <string name="tutor_delete_title">Hapus</string>
+    <string name="tutor_delete_watch1">"&lt;b>&lt;font color='#34A0C2'>Geser ke Kiri&lt;/font>&lt;/b> untuk &lt;b>
+ &lt;font color='#34A0C2'>menghapus&lt;/font>&lt;/b>"</string>
+    <string name="tutor_delete_watch2">Cobalah menghapus semua teks</string>
+    <string name="tutor_dict_large1">"&lt;b>&lt;font color='#34A0C2'>Geser ke Atas&lt;/font>&lt;/b> untuk membatalkan koreksi
+ &lt;br />"</string>
+    <string name="tutor_dict_large2">"Ulangi &lt;b>&lt;font color='#34A0C2'>add&lt;/font>&lt;/b> atau hapus kata dari &lt;b>
+ &lt;font color='#34A0C2'>kamus&lt;/font>&lt;/b>"</string>
+    <string name="tutor_dict_title">Kamus</string>
+    <string name="tutor_dict_watch1">"&lt;b>&lt;font color='#34A0C2'>Geser ke Atas&lt;/font>&lt;/b> mengembalikan koreksi."</string>
+    <string name="tutor_dict_watch2">"Sekali lagi untuk &lt;b>
+ &lt;font color='#34A0C2'>mempelajari &lt;/font>&lt;/b>"</string>
+    <string name="tutor_done">Selesai</string>
+    <string name="tutor_finish_large1">Anda baru saja mencoba Fleksy!&lt;br /></string>
+    <string name="tutor_finish_large2">"Hapus tanda spasi dengan &lt;b>&lt;font color='#34A0C2'>
+ Geser Ganda ke Bawah&lt;/font>&lt;/b>&lt;br />"</string>
+    <string name="tutor_finish_title">"&lt;font color='#34A0C2'>Fleksy Pakar!&lt;/font>"</string>
+    <string name="tutor_finish_watch1">"Anda baru saja mencoba &lt;b>&lt;font color='#34A0C2'>Fleksy!&lt;/font>&lt;/b>"</string>
+    <string name="tutor_finish_watch2">"Ketuk &lt;b>&lt;font color='#34A0C2'>rumah&lt;/font>&lt;/b> untuk mulai mengetik!"</string>
+    <string name="tutor_hide_watch1">"&lt;b>&lt;font color='#34A0C2'>Geser ke Bawah&lt;/font>&lt;/b> dengan &lt;b>&lt;font color='#34A0C2'>
+ Dua Jari&lt;/font>&lt;/b> untuk menyembunyikan"</string>
+    <string name="tutor_hide_watch2" />
+    <string name="tutor_intro_large1">"Saya &lt;b>&lt;font color='#34A0C2'>Fleksy&lt;/font>&lt;/b>
+ dan saya akan membantu Anda mengetik dengan mudah.&lt;br />"</string>
+    <string name="tutor_intro_large2">"Jangan khawatir 
+ harus akurat,&lt;br />Saya &lt;b>&lt;font color='#34A0C2'>
+ sangat memaklumi&lt;/font>&lt;/b>"</string>
+    <string name="tutor_intro_title">Halo %1$s!</string>
+    <string name="tutor_intro_watch1">"Halo! Saya &lt;b>&lt;font color='#34A0C2'>
+ Fleksy&lt;/font>&lt;/b>, keyboard Anda"</string>
+    <string name="tutor_intro_watch2" />
+    <string name="tutor_punct_large1">"&lt;b>&lt;font color='#34A0C2'>Tekan Spasi Lagi&lt;/font>&lt;/b> untuk memasukkan tanda baca"</string>
+    <string name="tutor_punct_large2">&lt;br /></string>
+    <string name="tutor_punct_title">Tanda Baca</string>
+    <string name="tutor_punct_watch1">"&lt;b>&lt;font color='#34A0C2'>Geser ke Kanan sekali lagi&lt;/font>&lt;/b> untuk &lt;b>
+ &lt;font color='#34A0C2'>tanda baca&lt;/font>&lt;/b>"</string>
+    <string name="tutor_punct_watch2" />
+    <string name="tutor_shift_watch1">"&lt;b>&lt;font color='#34A0C2'>Geser ke Atas&lt;/font>&lt;/b> dengan lt;b>&lt;font color='#34A0C2'>
+ Dua Jari&lt;/font>&lt;/b> untuk menekan lt;b>&lt;font color='#34A0C2'>Shift&lt;/font>&lt;/b>"</string>
+    <string name="tutor_shift_watch2" />
+    <string name="tutor_space_large1">"Saat siap memberi spasi, &lt;b>&lt;font color='#34A0C2'>
+ Geser ke Kanan&lt;/font>&lt;/b>&lt;br />"</string>
+    <string name="tutor_space_large2">"(atau tekan &lt;b>&lt;font color=
+ '#34A0C2'>Tombol Spasi&lt;/font>&lt;/b>)"</string>
+    <string name="tutor_space_title">Spasi</string>
+    <string name="tutor_space_watch1">"Untuk memberi spasi, &lt;b>&lt;font color='#34A0C2'>Geser ke Kanan&lt;/font>&lt;/b>"</string>
+    <string name="tutor_space_watch2" />
+    <string name="tutor_toggle_watch1">"&lt;b>&lt;font color='#34A0C2'>Ketukan dua jari&lt;/font>&lt;/b> akan mengganti-ganti &lt;b>
+ &lt;font color='#34A0C2'>Simbol&lt;/font>&lt;/b>"</string>
+    <string name="tutor_toggle_watch2" />
+    <string name="tutorial">Tutorial</string>
+    <string name="tw__composer_hint">Apa yang Sedang Terjadi?</string>
+    <string name="tw__login_btn_txt">Masuk dengan Twitter</string>
+    <string name="tw__max_tweet_chars">140</string>
+    <string name="tw__post_tweet">Tweet</string>
+    <string name="twitter_preference_title">Twitter</string>
+    <string name="typingEff">Efisiensi Mengetik</string>
+    <string name="typingSounds">Suara Mengetik</string>
+    <string name="typingStrokes">Ketukan Dihemat</string>
+    <string name="typingTypos">Salah Ketik Dikoreksi</string>
+    <string name="underDev">"sedang dikembangkan!
+Bahasa dengan suara paling banyak akan dirilis lebih cepat!"</string>
+    <string name="undoBtn">URUNGKAN</string>
+    <string name="unlockForFree">Buka Fleksy sekarang!</string>
+    <string name="unlockThemesSlotsFree">Buka 10 tema dan 3 slot</string>
+    <string name="unpacking_theme">Membuka paket tema</string>
+    <string name="update_to_keyboard_rewards_confirmation_share_button">SEBARKAN BERITANYA!</string>
+    <string name="update_to_keyboard_rewards_confirmation_share_text">Waktunya untuk mengetahui mengapa @fleksy merupakan keyboard favorit saya! Akhirnya aplikasi ini GRATIS! http://fleksy.com/free</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_body">Fleksy sekarang menjadi aplikasi gratis! Sebagai ungkapan terima kasih atas dukungan Anda, kami ingin menawarkan Anda Paket Executive Producer dan Lencana GRATIS, hadiah senilai total $8!</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_body_partner">Terima kasih telah memilih Fleksy di perangkat %1$s Anda! Kami ingin menawarkan kepada Anda 19 tema ekstra GRATIS, hadiah yang bernilai total $15!</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_partner_title">Hadiah $15 GRATIS!</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_title">Hadiah GRATIS $8!</string>
+    <string name="update_to_keyboard_rewards_confirmation_unlock_button">KEREN!</string>
+    <string name="upgradeBtn">TINGKATKAN</string>
+    <string name="upgrade_free">Peningkatan Gratis</string>
+    <string name="upgrade_no">Mungkin Nanti</string>
+    <string name="upgrade_now">&lt;br/>Tingkatkan untuk meniadakan batas d&lt;br/>Selamat mengetik!&lt;br/></string>
+    <string name="upgrade_yes">Tingkatkan Sekarang</string>
+    <string name="user_dictionary_preference_title">Perangkat</string>
+    <string name="v7_preference_off">NONAKTIF</string>
+    <string name="v7_preference_on">AKTIF</string>
+    <string name="verNumber">version %1$s</string>
+    <string name="voiceFeedback">Umpan Balik Suara</string>
+    <string name="voteForLang">Pilih</string>
+    <string name="wallet_buy_button_place_holder">Beli dengan Google</string>
+    <string name="weHaveExpired">Uji coba Fleksy telah berakhir</string>
+    <string name="web_store_string_extensions_activation_limit_message">Tidak bisa mengaktifkan lebih banyak salinan ekstensi ini.</string>
+    <string name="web_store_string_extensions_add_extension_button">Tambahkan</string>
+    <string name="web_store_string_extensions_extensions_full_message">Slot penuh, hapus satu ekstensi untuk mengosongkan ruang.</string>
+    <string name="web_store_string_extensions_remove_extension_button">Hapus</string>
+    <string name="web_store_string_extensions_setup_extension_button">Konfigurasi</string>
+    <string name="web_store_string_extensions_tutorial_dismiss_button">Oke</string>
+    <string name="web_store_string_extensions_tutorial_text">Seret dan taruh kartu ekstensi untuk menambahkan atau menghapus fitur yang Anda nikmati. <b>Ketuk kartu untuk info lebih lanjut</b>.</string>
+    <string name="web_store_string_extensions_tutorial_title">Ekstensi</string>
+    <string name="web_store_string_extensions_tweet_button">Minta Ekstensi lainnya</string>
+    <string name="web_store_string_extensions_tweet_text">Saya suka Keyboard @Fleksy! Saya ingin melihat lebih banyak #FleksyExtensions! https://fleksy.io/DtVPWT4SkL</string>
+    <string name="web_store_string_size_Large">Besar</string>
+    <string name="web_store_string_size_minimal">Minim</string>
+    <string name="web_store_string_size_spacebar">Spasi</string>
+    <string name="web_store_string_themes_bundle_buy_button">MEMBELI</string>
+    <string name="web_store_string_themes_free_button">GRATIS</string>
+    <string name="web_store_string_themes_free_theme_callout">Pilih Tema Gratis Anda</string>
+    <string name="web_store_string_themes_free_theme_unlock" formatted="false">Buka tema %theme_name%</string>
+    <string name="web_store_string_themes_tweet_button">Minta Tema lainnya</string>
+    <string name="web_store_string_themes_tweet_text">Saya suka Keyboard @Fleksy! Saya ingin melihat lebih banyak #FleksyThemes! https://fleksy.io/DtVPWT4SkL</string>
+    <string name="web_store_string_themes_unlock_label">Buka</string>
+    <string name="web_store_string_themes_upgrade">TINGKATKAN</string>
+    <string name="worksOnlyOn4_0">Fleksy hanya berfungsi di Android 4.0+</string>
+</resources>

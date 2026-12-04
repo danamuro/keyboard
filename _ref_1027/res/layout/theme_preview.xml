@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="@dimen/host_activity_theme_preview_size" android:layout_height="@dimen/host_activity_theme_preview_size" android:layout_marginTop="@dimen/theme_preview_margin" android:layout_marginBottom="@dimen/theme_preview_margin" android:layout_marginStart="@dimen/theme_preview_margin" android:layout_marginEnd="@dimen/theme_preview_margin" app:cardCornerRadius="@dimen/card_radius_medium" app:cardElevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/themeBackground" android:background="@drawable/round_background_6" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/themePreview" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <View android:layout_gravity="end|bottom" android:id="@id/themePopColor" android:background="@drawable/round_background" android:layout_width="@dimen/host_activity_theme_preview_pop_size" android:layout_height="@dimen/host_activity_theme_preview_pop_size" android:layout_margin="@dimen/spacing_x_small" />
+    <ProgressBar android:id="@id/themeProgressBar" android:padding="@dimen/spacing_normal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/themeSelectedMark" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/spacing_xx_small" android:scaleType="centerInside" android:layout_marginStart="@dimen/spacing_xx_small" app:srcCompat="@drawable/theme_selected_check" />
+</androidx.cardview.widget.CardView>

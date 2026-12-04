@@ -1,0 +1,28 @@
+.class public Lco/thingthing/fleksy/core/g/a/d$a$c;
+.super Ljava/lang/Object;
+.source "EventNextService.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lco/thingthing/fleksy/core/g/a/d$a;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = "c"
+.end annotation
+
+
+# instance fields
+.field public a:Ljava/lang/String;
+    .annotation runtime Lcom/google/gson/q/c;
+        value = "search_term"
+    .end annotation
+.end field
+
+.field public b:Ljava/lang/String;
+    .annotation runtime Lcom/google/gson/q/c;
+        value = "category"
+    .end annotation
+.end field

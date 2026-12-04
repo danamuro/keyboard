@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ACT">有効にする</string>
+    <string name="ENA">選択</string>
+    <string name="abc_action_bar_home_description">ホームに戻る</string>
+    <string name="abc_action_bar_up_description">前に戻る</string>
+    <string name="abc_action_menu_overflow_description">その他のオプション</string>
+    <string name="abc_action_mode_done">完了</string>
+    <string name="abc_activity_chooser_view_see_all">すべて表示</string>
+    <string name="abc_activitychooserview_choose_application">アプリの選択</string>
+    <string name="abc_capital_off">OFF</string>
+    <string name="abc_capital_on">ON</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">Delete</string>
+    <string name="abc_menu_enter_shortcut_label">Enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">Space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">検索…</string>
+    <string name="abc_searchview_description_clear">検索キーワードを削除</string>
+    <string name="abc_searchview_description_query">検索キーワード</string>
+    <string name="abc_searchview_description_search">検索</string>
+    <string name="abc_searchview_description_submit">検索キーワードを送信</string>
+    <string name="abc_searchview_description_voice">音声検索</string>
+    <string name="abc_shareactionprovider_share_with">共有</string>
+    <string name="abc_shareactionprovider_share_with_application">%sと共有</string>
+    <string name="abc_toolbar_collapse_description">折りたたむ</string>
+    <string name="add_Languages">言語を追加</string>
+    <string name="addedToFavs">お気に入りに追加しました</string>
+    <string name="advanced">詳細設定</string>
+    <string name="app_update_notification_text">言語パックのアップデートが必要です。タップしてインストール！</string>
+    <string name="app_update_notification_title">大幅アップデート！</string>
+    <string name="autoCaps">オート文頭大文字化</string>
+    <string name="autoCorrectErrors">オートコレクトエラー</string>
+    <string name="autoCorrectPunct">句読点でオートコレクト</string>
+    <string name="autoLearnWords">単語オート学習</string>
+    <string name="auto_keyboard_setup">autoKeyboardSetUpKey</string>
+    <string name="badgeMuted">バッジ通知をミュートしました</string>
+    <string name="badgesAndStats">バッジ &amp; データ</string>
+    <string name="caseSensitiveLayout">大小文字を区別したレイアウト</string>
+    <string name="chameleon_hint">楽しいタイピングを！</string>
+    <string name="cl_hint">古代からの Fleksy の秘密を知りたい？知りたい？</string>
+    <string name="cloud_sync_desc">データ、テーマ、エクステンションを Flesky Cloudに同期しましょう。</string>
+    <string name="color_pop_dialog_negative">キャンセル</string>
+    <string name="color_pop_dialog_positive">設定する</string>
+    <string name="common_google_play_services_enable_button">有効にする</string>
+    <string name="common_google_play_services_enable_text">%1$sの実行には、Google Play開発者サービスの有効化が必要です。</string>
+    <string name="common_google_play_services_enable_title">Google Play開発者サービスの有効化</string>
+    <string name="common_google_play_services_install_button">インストール</string>
+    <string name="common_google_play_services_install_text">「%1$s」の実行には Google Play 開発者サービスが必要ですが、お使いの端末にはインストールされていません。</string>
+    <string name="common_google_play_services_install_title">Google Play開発者サービスの入手</string>
+    <string name="common_google_play_services_notification_channel_name">Google Play 開発者サービスの利用</string>
+    <string name="common_google_play_services_notification_ticker">Google Play開発者サービスのエラー</string>
+    <string name="common_google_play_services_unknown_issue">「%1$s」で Google Play 開発者サービスに問題が発生しています。もう一度お試しください。</string>
+    <string name="common_google_play_services_unsupported_text">「%1$s」の実行には Google Play 開発者サービスが必要ですが、お使いの端末ではサポートされていません。</string>
+    <string name="common_google_play_services_update_button">更新</string>
+    <string name="common_google_play_services_update_text">%1$sの実行にはGoogle Play開発者サービスの更新が必要です。</string>
+    <string name="common_google_play_services_update_title">Google Play開発者サービスの更新</string>
+    <string name="common_google_play_services_updating_text">%1$sの実行にはGoogle Play開発者サービスが必要ですが、このサービスは現在更新中です。</string>
+    <string name="common_google_play_services_wear_update_text">Google Play開発者サービスの新しいバージョンが必要です。まもなく自動更新されます。</string>
+    <string name="common_open_on_phone">スマートフォンで開く</string>
+    <string name="common_signin_button_text">ログイン</string>
+    <string name="common_signin_button_text_long">Googleにログイン</string>
+    <string name="content_action_travel">トラベル</string>
+    <string name="content_emoji">絵文字</string>
+    <string name="content_featured_gifs">注目GIF画像</string>
+    <string name="content_featured_stickers">注目ステッカー</string>
+    <string name="content_gif">GIF画像</string>
+    <string name="content_search">ウェブ検索</string>
+    <string name="content_stickers">ステッカー</string>
+    <string name="corruptLibrary">あれあれ、インストールが上手くできませんでした。お手数ですが、インストールをやり直してください</string>
+    <string name="crop__cancel">キャンセル</string>
+    <string name="crop__done">決定</string>
+    <string name="crop__pick_error">画像が見つかりません</string>
+    <string name="crop__saving">保存中…</string>
+    <string name="crop__wait">お待ちください…</string>
+    <string name="debug">debug</string>
+    <string name="defaultBtn">デフォルト</string>
+    <string name="defaultUs">%1$s をデフォルトの文字入力方法に設定する必要があります。</string>
+    <string name="delete">消去</string>
+    <string name="delete_dialog_negative_label">キャンセル</string>
+    <string name="delete_dialog_personalization_message">消去を実行すると、パーソナライズのリソースから追加したすべての単語が、デバイスとクラウドから削除されます。</string>
+    <string name="delete_dialog_personalization_title">パーソナライズを消去</string>
+    <string name="delete_dialog_positive_label">消去</string>
+    <string name="delete_dialog_words_message">消去を実行すると、辞書と自動学習した単語が、デバイスとクラウドから削除されます。</string>
+    <string name="delete_dialog_words_title">辞書を消去</string>
+    <string name="delete_theme_confirmation_text">このアクションはやり直しが効きません！</string>
+    <string name="delete_theme_confirmation_title">このテーマを本当に消去しますか？</string>
+    <string name="device_preference_default_summary">デバイスのパーソナライズを1日1回自動で実行</string>
+    <string name="dictionary">辞書</string>
+    <string name="dictionaryBtn">辞書へ追加</string>
+    <string name="doubleTapSpacing">ダブルスペースで句読点</string>
+    <string name="downloading">ダウンロード中</string>
+    <string name="email_list_warning">Fleksy からのメールを受け取る</string>
+    <string name="enable">"「言語と文字入力」設定で %1$s を有効にする必要があります。
+
+設定を終えたら、戻るボタンを押してください。"</string>
+    <string name="enableUs">%1$s を有効にする</string>
+    <string name="enabled">ミュート解除</string>
+    <string name="enterNewPhrase">語句を入力</string>
+    <string name="enterNewShortcut">今すぐ行くよ</string>
+    <string name="enterNewWord">新しい単語を入力</string>
+    <string name="exampleShortcut">すぐ</string>
+    <string name="expand_button_title">詳細設定</string>
+    <string name="expiresOn">Fleksy のお試し期間はあと %1$s 日で終了です</string>
+    <string name="extensionToggle">スワイプでエクステンションを非表示</string>
+    <string name="extension_highlight_hint">Search GIF やステッカーを検索しよう</string>
+    <string name="extension_hotkeys_warning">ホットキーエクステンションを追加して、もっとホットキーを利用しましょう</string>
+    <string name="extension_key_editor_description">カーソルを動かすだけで、カットやコピー、ペーストやドラッグができます。一番上の列で上スワイプすると、エクステンションが有効になります。</string>
+    <string name="extension_key_editor_title">エディター</string>
+    <string name="extension_key_fireworks_description">文字キーを花火みたいにポップさせよう！</string>
+    <string name="extension_key_fireworks_title">ファイヤーポップ</string>
+    <string name="extension_key_gif_description">Fleksy! ならGIF画像を直接送れます！特定のGIF画像を検索したり、人気や流行りの画像を見て探すこともできますよ！一番上の列で上スワイプすると、エクステンションが有効になります。</string>
+    <string name="extension_key_gif_title">GIF キーボード</string>
+    <string name="extension_key_heartpops_description">文字キーをドキドキしているハートみたいにポップさせよう！</string>
+    <string name="extension_key_heartpops_title">ハートポップ</string>
+    <string name="extension_key_highlights_description">文字入力中に、使えそうな絵文字やステッカー、GIF画像をサジェスト！例えば #awesome と入力するだけで、楽しいコンテンツを指先でいろいろ楽しめます。</string>
+    <string name="extension_key_highlights_title">ハイライト</string>
+    <string name="extension_key_hotkeys_description">例えば絵文字やシンボル、メールアドレスなど、入力時にあなたがよく使うモノを並べた列を追加しましょう。</string>
+    <string name="extension_key_hotkeys_title">ホットキー</string>
+    <string name="extension_key_imoji_description">Fleksy なら Imoji のステッカーを直接送れます。特定の Imoji を検索したり、人気や流行りの画像を見て探すこともできますよ！+ をタップすれば、あなたの Imoji　アカウントに同期して、コレクションにできます。</string>
+    <string name="extension_key_imoji_title">ステッカー</string>
+    <string name="extension_key_invisible_description">キーボードを見えなくできます！下スワイプ＆ホールドでオンに、上スワイプ＆ホールドでオフにできます。</string>
+    <string name="extension_key_invisible_title">透明キーボード</string>
+    <string name="extension_key_launcher_description">お気に入りのアプリをセットしましょう。一番上の列で上スワイプすると、エクステンションが有効になります。+をタップで現在のアプリを追加、タップ＆ホールドで削除できます。</string>
+    <string name="extension_key_launcher_title">ラウンチャー</string>
+    <string name="extension_key_numbers_description">Fleksy の一番上の列数字列を追加します。一番上の列で上スワイプすると、エクステンションが有効になります。</string>
+    <string name="extension_key_numbers_title">数字列</string>
+    <string name="extension_key_popcolor_description">文字キーポップの色を設定しよう！</string>
+    <string name="extension_key_popcolor_title">カラーポップ</string>
+    <string name="extension_key_rainbow_description">文字キーを虹のようにポップさせよう！</string>
+    <string name="extension_key_rainbow_title">レインボウポップ</string>
+    <string name="extension_key_shortcuts_description">Fleksy なら、あらかじめ設定した省略系を一発で非省略形に変換できます。例: すぐ -> 今すぐ行くよ！</string>
+    <string name="extension_key_shortcuts_title">ショートカット</string>
+    <string name="extension_pullup_notification">プルアップでエクステンションを表示</string>
+    <string name="extension_pushdown_notification">プッシュダウンでエクステンションを非表示</string>
+    <string name="extension_shortcuts_warning">ショートカットはFleksy Cloudと同期します</string>
+    <string name="extension_slide_notification">スライドで次のエクステンションへ</string>
+    <string name="facebook_preference_title">Facebook</string>
+    <string name="fadingIcons_always">常に表示</string>
+    <string name="fadingIcons_default">@string/fadingIcons_fade</string>
+    <string name="fadingIcons_fade">フェード</string>
+    <string name="fadingIcons_off">オフ</string>
+    <string name="failedResults">"おおっと！
+エラーが発生しました"</string>
+    <string name="fcm_fallback_notification_channel_label">その他</string>
+    <string name="fleksyNotLoaded">"インストールできませんでした。
+Fleksyをデフォルトのキーボードに設定してください。"</string>
+    <string name="followAt">Fleksy をフォロー</string>
+    <string name="forgot">削除済</string>
+    <string name="free">無料</string>
+    <string name="free_fleksy_update_notif_free_title">Fleksy がもうずっと無料！</string>
+    <string name="freefleksy_dialog_button_label">無料ロック解除</string>
+    <string name="freefleksy_dialog_desc">お友だちがギフトとして Fleksy の完全版を送ってきてくれました、$2相当のプレゼントです！その人にありがとうメッセージを送るのを忘れないでね^^</string>
+    <string name="gcm_fallback_notification_channel_label">その他</string>
+    <string name="gif_explore">explore</string>
+    <string name="gif_featured">featured</string>
+    <string name="gmail_preference_title">Gmail</string>
+    <string name="helpAndFeedback">ヘルプ &amp; フィードバック</string>
+    <string name="hideButton">非表示</string>
+    <string name="hideExtMessage">エクステンション列を非表示にしますか？</string>
+    <string name="homerow">ホーム列を表示</string>
+    <string name="hotkey">ホットキー</string>
+    <string name="hotkeys">ホットキー</string>
+    <string name="imoji_create">作成</string>
+    <string name="importContacts">連絡先をインポート</string>
+    <string name="invalid_image_toast">別の画像を選んでから、やり直してください</string>
+    <string name="invertSwipes">スワイプを反転</string>
+    <string name="kddi_attr">"%1$s &lt;br/>&lt;i>&lt;small>&lt;font color='#696969'>KDDIと共同開発&lt;/font>&lt;/small>&lt;/i>"</string>
+    <string name="keyboardFont">キーボードのフォント</string>
+    <string name="keyboardFont_FLBadges">flbadges</string>
+    <string name="keyboardFont_FLKeyboard">flicon</string>
+    <string name="keyboardFont_FLSettings">fliconsettings</string>
+    <string name="keypressVib">キー操作バイブ</string>
+    <string name="languageAvailable">が追加されました！言語リストを更新して、ダウンロードしてください。</string>
+    <string name="language_update_negative_btn">また今度</string>
+    <string name="language_update_positive_btn">すべてアップデート</string>
+    <string name="language_update_text">最新の言語パックをダウンロードすれば入力精度を上げよう</string>
+    <string name="language_update_title">言語アップデート</string>
+    <string name="languages">言語</string>
+    <string name="layoutDialogLayout">レイアウト</string>
+    <string name="learned">学習済</string>
+    <string name="legacyLayout">レガシーレイアウト</string>
+    <string name="longPressNums">長押しでシンボル &amp; 数字</string>
+    <string name="look_hint">これは要チェックだよ！</string>
+    <string name="magicBtn">マジックボタン</string>
+    <string name="magic_default">@string/icon_emoji</string>
+    <string name="makeDefault">%1$s をデフォルトにする</string>
+    <string name="migrate_get_new_fleksy_btn">新しい Flesky を入手</string>
+    <string name="migrate_maybe_later_btn">また今度</string>
+    <string name="migration_message"><Data>"
+ &lt;html>
+ &lt;style>
+ @font-face {
+ font-family: Roboto-Light;
+ src: url(\"file:///android_asset/fonts/Roboto-Light.ttf\")
+ }
+ body {
+ font-family: Roboto-Light;
+ }
+ li {
+ color:#d20050;
+ }
+ &lt;/style>
+ &lt;body>
+ &lt;p align=center>&lt;b>&lt;font size=5>新しい時代が来ちゃいました！&lt;/font>&lt;/b>&lt;/p>
+ &lt;p align=center>Fleksy がついに完全無料のアプリとなりました。なのでアプリ「Fleksy Legacy」は惜しまれつつも引退です。今後のアップデートはありません。&lt;/p>
+ &lt;p align=center>新しいFleksyを入手して、最新機能を使いましょう。:&lt;/p>
+ &lt;ul style=list-style-type:disk align=left>
+ &lt;li>&lt;span style=color:#000000>テーマビルダー&lt;/li>
+ &lt;li>&lt;span style=color:#000000>ギフトとして$8相当のアプリ内購入&lt;/li>
+ &lt;li>&lt;span style=color:#000000>今だけのExecutive Producerバッジ&lt;/li>
+ &lt;li>&lt;span style=color:#000000>すべての購入アイテム/データ/辞書/バッジを同期&lt;/li>
+ &lt;/ul>
+ &lt;/body>&lt;/html> "</Data></string>
+    <string name="muted">ミュート</string>
+    <string name="noInternet">"言語リストを更新できません。
+インターネット接続状態を確認してください。"</string>
+    <string name="noInternetMsg">インターネットに接続できません</string>
+    <string name="noLanguageDL">"%1$sをダウンロードできません。
+インターネット接続状態を確認してください。"</string>
+    <string name="noRecents">最近使った Imoji がまだありません</string>
+    <string name="noResults">検索結果なし</string>
+    <string name="no_extension_toast">設定でエクステンションを有効にする</string>
+    <string name="no_internet_toast">インターネット接続が利用できないようです。接続状態を確認してから、もう一度やり直してください。</string>
+    <string name="no_playservices_toast">Google Play Services が有効になっているか、最新であるかを確認してください。</string>
+    <string name="nothing" />
+    <string name="nothing_to_restore">購入アイテムが見つかりません</string>
+    <string name="ok">ＯＫ</string>
+    <string name="personBtn">Google でサインイン</string>
+    <string name="personalize">パーソナライズ</string>
+    <string name="pp">プライバシーポリシー</string>
+    <string name="preference_default_summary">タップしてパーソナライズ</string>
+    <string name="preference_updated_summary">パーソナライズを無事実行しました</string>
+    <string name="preference_working_summary">パーソナライズ中…</string>
+    <string name="preparing_theme">テーマを準備中</string>
+    <string name="privacyPolicy">プライバシーポリシー</string>
+    <string name="refreshDialogRefreshBtn">更新</string>
+    <string name="reinstallFleksy">今すぐ再インストール</string>
+    <string name="removedShortcut">ショートカットを削除しました</string>
+    <string name="removedWord">単語を削除しました</string>
+    <string name="reply_with_fleksy">Fleksy で返信</string>
+    <string name="resotred_purchases">%1$d の購入をリストアしました</string>
+    <string name="restorePurchases">購入履歴をリストア</string>
+    <string name="restore_error">エラーが発生しました… もう一度やり直してください</string>
+    <string name="restore_purchases_toast">購入をリストア中…</string>
+    <string name="same_shortcut_toast">すでに使用しているショートカット</string>
+    <string name="save_theme_dialog_negative_btn_text">削除</string>
+    <string name="save_theme_dialog_positive_btn_text">保存</string>
+    <string name="save_theme_dialog_title">テーマを保存しますか？</string>
+    <string name="search_menu_title">検索</string>
+    <string name="settings">設定</string>
+    <string name="shareFailedMsg">エラーが発生しました。もう一度やり直してください</string>
+    <string name="share_with">シェアする:</string>
+    <string name="shortcutBtn">ショートカットを追加</string>
+    <string name="shortcuts">ショートカット</string>
+    <string name="showCandies">サジェストを表示</string>
+    <string name="showExtMessage">一番上の列を上スワイプでもう一度表示</string>
+    <string name="signIn">サインイン</string>
+    <string name="signOut">サインアウト</string>
+    <string name="smartSpacing">スマートスペーシング</string>
+    <string name="sms_preference_title">SMS</string>
+    <string name="something_went_wrong_toast">エラーが発生しました… もう一度やり直してください</string>
+    <string name="soundAndVibration">サウンド &amp; バイブ</string>
+    <string name="spaceInfo">スペースバーに情報</string>
+    <string name="spacebarVib">スペースバーバイブ</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="subLearning">学習中</string>
+    <string name="subTyping">文字入力</string>
+    <string name="summary_collapsed_preference_list">%1$s、%2$s</string>
+    <string name="swapEnterDelete">入力/消去ボタンを入れ替え</string>
+    <string name="swipeChangeLanguage">スペースキーにスワイプすると入力モードの切り替えができます</string>
+    <string name="swipeDownTutor">下スワイプでこの単語を選択</string>
+    <string name="swipeLeftTutor">左スワイプですばやく削除</string>
+    <string name="swipeLength">スワイプの長さ</string>
+    <string name="syncNow">今すぐ同期</string>
+    <string name="syncToast">"サインインして、単語や
+テーマ、バッジなどを同期させよう！"</string>
+    <string name="sync_now_toast">同期中…</string>
+    <string name="tabExtensions">エクステンション</string>
+    <string name="tabGifStickers">GIF画像 &amp; ステッカー</string>
+    <string name="tabSize">サイズ</string>
+    <string name="tabTheme">テーマ</string>
+    <string name="tapNHoldDelay">タップ &amp; ホールド ディレイ時間</string>
+    <string name="tap_to_share_link_toast">文字フィールドをタップして、テーマのダウンロードリンクをシェアしよう</string>
+    <string name="themeBuilder">テーマビルダー</string>
+    <string name="theme_share_text_generic">Fleksy キーボードのテーマを自分好みにカスタマイズしてみた！無料で楽しくデザインできるよ ➡ fleksy.com/download​</string>
+    <string name="trial_expired">お使いになっていた Fleksy のお試し版は有効期限が終わりました。</string>
+    <string name="trial_extended_notification_text">\"お帰り\" ギフト</string>
+    <string name="trial_extended_notification_title">トライアル期間延長: +5日間！</string>
+    <string name="tutor_beginHint">タップして開始</string>
+    <string name="tutor_changeUpHint">2本指上スワイプ！</string>
+    <string name="tutor_change_large1">打ちたかったのはこの単語ではない？&lt;br /></string>
+    <string name="tutor_change_large2">"&lt;b>
+ &lt;font color='#34A0C2'>下スワイプ&lt;/font>&lt;/b> でサジェストワードが 
+ 順に出ます"</string>
+    <string name="tutor_change_title">変更</string>
+    <string name="tutor_change_watch1">"正しくないですか？ &lt;b>&lt;font color='#34A0C2'>
+ 下スワイプ&lt;/font>&lt;/b>"</string>
+    <string name="tutor_change_watch2" />
+    <string name="tutor_defaultHint">これは要チェックだよ！</string>
+    <string name="tutor_defaultName">友だち</string>
+    <string name="tutor_delete_large1">"&lt;b>&lt;font color='#34A0C2'>左スワイプ&lt;/font>&lt;/b> で &lt;b>
+ &lt;font color='#34A0C2'>単語消去&lt;/font>&lt;/b>&lt;br />&lt;b>&lt;font color='#34A0C2'>バックスペース
+ &lt;/font>&lt;/b> で &lt;b>&lt;font color='#34A0C2'>文字ごとに消去&lt;/font>&lt;/b>"</string>
+    <string name="tutor_delete_large2">&lt;br />すべての文字を消してみましょう</string>
+    <string name="tutor_delete_title">消去</string>
+    <string name="tutor_delete_watch1">"&lt;b>&lt;font color='#34A0C2'>左スワイプ&lt;/font>&lt;/b> で &lt;b>
+ &lt;font color='#34A0C2'>消去&lt;/font>&lt;/b>"</string>
+    <string name="tutor_delete_watch2">すべての文字を消してみましょう</string>
+    <string name="tutor_dict_large1">"&lt;b>&lt;font color='#34A0C2'>上スワイプ&lt;/font>&lt;/b> で訂正を取り消し
+ &lt;br />"</string>
+    <string name="tutor_dict_large2">"上スワイプ繰り返しで &lt;b>&lt;font color='#34A0C2'>辞書&lt;/font>&lt;/b> から &lt;b>
+ &lt;font color='#34A0C2'>追加&lt;/font>&lt;/b> または削除"</string>
+    <string name="tutor_dict_title">辞書</string>
+    <string name="tutor_dict_watch1">"&lt;b>&lt;font color='#34A0C2'>上スワイプ&lt;/font>&lt;/b> で訂正を再度戻します。"</string>
+    <string name="tutor_dict_watch2">"もう一度で &lt;b>
+ &lt;font color='#34A0C2'>学習&lt;/font>&lt;/b>"</string>
+    <string name="tutor_done">完了</string>
+    <string name="tutor_ext2_large1">"文字入力中に &lt;b>&lt;font color='#34A0C2'>絵文字&lt;/font>&lt;/b>,
+ &lt;b>&lt;font color='#34A0C2'>ステッカー&lt;/font>&lt;/b> &amp;
+ &lt;b>&lt;font color='#34A0C2'>GIF画像&lt;/font>&lt;/b> のサジェストが出ます！！&lt;br />"</string>
+    <string name="tutor_ext2_large2">"&lt;b>&lt;font color='#34A0C2'>#Awesome&lt;/font>&lt;/b> をタップ"</string>
+    <string name="tutor_ext2_title">ビジュアル</string>
+    <string name="tutor_ext_large1">"文字入力中に &lt;b>&lt;font color='#34A0C2'>絵文字&lt;/font>&lt;/b>,
+ &lt;b>&lt;font color='#34A0C2'>ステッカー&lt;/font>&lt;/b> &amp;
+ &lt;b>&lt;font color='#34A0C2'>GIF画像&lt;/font>&lt;/b> のサジェストが出ます！！&lt;br />"</string>
+    <string name="tutor_ext_large2">"一番上の列で &lt;b>&lt;font color='#34A0C2'>上スワイプ&lt;/font>&lt;/b> でエクステンションへアクセス"</string>
+    <string name="tutor_ext_title">ビジュアル</string>
+    <string name="tutor_finish_large1">これでもうあなたも Fleksy!&lt;br /> の達人です！</string>
+    <string name="tutor_finish_large2">"スペースバーを非表示にするには &lt;b>&lt;font color='#34A0C2'>
+ 2本指下スワイプ&lt;/font>&lt;/b>&lt;br />"</string>
+    <string name="tutor_finish_title">"&lt;font color='#34A0C2'>Fleksy のエキスパートだ！&lt;/font>"</string>
+    <string name="tutor_finish_watch1">"これでもうあなたも &lt;b>&lt;font color='#34A0C2'>Fleksy&lt;/font>&lt;/b> の達人です！"</string>
+    <string name="tutor_finish_watch2">"&lt;b>&lt;font color='#34A0C2'>ホーム&lt;/font>&lt;/b> をタップして文字入力開始！"</string>
+    <string name="tutor_hide_watch1">"&lt;b>&lt;font color='#34A0C2'>下スワイプ&lt;/font>&lt;/b> を &lt;b>&lt;font color='#34A0C2'>
+ 2本指&lt;/font>&lt;/b> ですると非表示"</string>
+    <string name="tutor_hide_watch2" />
+    <string name="tutor_intro_large1">"ワタシは &lt;b>&lt;font color='#34A0C2'>Fleksy&lt;/font>&lt;/b>
+ あなたの文字入力をラクラクにするお手伝いをします。&lt;br />"</string>
+    <string name="tutor_intro_large2">"最初から 
+ うまくできなくても大丈夫です、&lt;br />ワタシは &lt;b>&lt;font color='#34A0C2'>
+ とっても心が広いので&lt;/font>&lt;/b>"</string>
+    <string name="tutor_intro_title">どうも %1$s さん！</string>
+    <string name="tutor_intro_watch1">"どうも！ワタシは &lt;b>&lt;font color='#34A0C2'>
+ Fleksy&lt;/font>&lt;/b>, あなたのキーボードですよ"</string>
+    <string name="tutor_intro_watch2" />
+    <string name="tutor_punct_large1">"&lt;b>&lt;font color='#34A0C2'>もう一度スペースキー&lt;/font>&lt;/b> で句読点を入力"</string>
+    <string name="tutor_punct_large2">&lt;br /></string>
+    <string name="tutor_punct_title">句読点</string>
+    <string name="tutor_punct_watch1">"&lt;b>&lt;font color='#34A0C2'>もう一度右スワイプ&lt;/font>&lt;/b> で &lt;b>
+ &lt;font color='#34A0C2'>句読点&lt;/font>&lt;/b>"</string>
+    <string name="tutor_punct_watch2" />
+    <string name="tutor_shift_watch1">"&lt;b>&lt;font color='#34A0C2'>上スワイプ&lt;/font>&lt;/b> を &lt;b>&lt;font color='#34A0C2'>
+ 2本指&lt;/font>&lt;/b> ですると &lt;b>&lt;font color='#34A0C2'>シフト（大文字小文字切り替え）&lt;/font>&lt;/b>"</string>
+    <string name="tutor_shift_watch2" />
+    <string name="tutor_space_large1">"スペースキーを打つ段階になったら &lt;b>&lt;font color='#34A0C2'>
+ 右スワイプ&lt;/font>&lt;/b>&lt;br />"</string>
+    <string name="tutor_space_large2">"(または &lt;b>&lt;font color=
+ '#34A0C2'>スペースバー&lt;/font>&lt;/b>) を押す"</string>
+    <string name="tutor_space_title">スペース</string>
+    <string name="tutor_space_watch1">"スペースを入れるなら、 &lt;b>&lt;font color='#34A0C2'>右スワイプ&lt;/font>&lt;/b>"</string>
+    <string name="tutor_space_watch2" />
+    <string name="tutor_toggle_watch1">"&lt;b>&lt;font color='#34A0C2'>2本指タップ&lt;/font>&lt;/b> で &lt;b>
+ &lt;font color='#34A0C2'>シンボル&lt;/font>&lt;/b> を切り替え"</string>
+    <string name="tutor_toggle_watch2" />
+    <string name="tutorial">チュートリアル</string>
+    <string name="tw__composer_hint">いまどうしてる?</string>
+    <string name="tw__login_btn_txt">Twitterにログイン</string>
+    <string name="tw__max_tweet_chars">140</string>
+    <string name="tw__post_tweet">ツイート</string>
+    <string name="twitter_preference_title">Twitter</string>
+    <string name="typingEff">文字入力効率</string>
+    <string name="typingSounds">入力音</string>
+    <string name="typingStrokes">キーストロークを保存しました</string>
+    <string name="typingTypos">打ち間違いを修正しました</string>
+    <string name="underDev">"は現在開発中！
+リクエストで得票数の多い言語は早くリリースとなる予定です！"</string>
+    <string name="undoBtn">取り消す</string>
+    <string name="unlockForFree">今すぐ Fleksy をロック解除！</string>
+    <string name="unlockThemesSlotsFree">テーマ10種類と3つのスロットをロック解除</string>
+    <string name="unpacking_theme">テーマを解凍中</string>
+    <string name="update_to_keyboard_rewards_confirmation_share_button">みんなに教えてあげよう</string>
+    <string name="update_to_keyboard_rewards_confirmation_share_text">\@fleksy がどうしてお気に入りのキーボードなのか、ついに明かす時が来た！しかも無料になったなんて！http://fleksy.com/free</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_body">Fleksy が無料アプリとなりました！日頃のご愛顧への感謝として、Executive Producer パックとバッジを皆さんに無料でご提供します、$8相当の無料ギフトです！</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_body_partner">お持ちの %1$s 用に Fleksy を選んでいただきありがとうございます！テーマ19種類を無料で差し上げます、$15相当の無料ギフトです！</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_partner_title">$15相当の無料ギフト！</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_title">$8相当の無料ギフト！</string>
+    <string name="update_to_keyboard_rewards_confirmation_unlock_button">ふとっぱら！</string>
+    <string name="upgradeBtn">アップグレード</string>
+    <string name="upgrade_free">無料アップグレード</string>
+    <string name="upgrade_no">また今度</string>
+    <string name="upgrade_now">&lt;br/>今すぐ無制限版にアップグレードして&lt;br/>楽しいタイピングを！&lt;br/></string>
+    <string name="upgrade_yes">今すぐアップグレード</string>
+    <string name="user_dictionary_preference_title">デバイス</string>
+    <string name="v7_preference_off">OFF</string>
+    <string name="v7_preference_on">ON</string>
+    <string name="verNumber">version%1$s</string>
+    <string name="voiceFeedback">ボイスフィードバック</string>
+    <string name="voteForLang">追加リクエスト:</string>
+    <string name="wallet_buy_button_place_holder">Googleで購入</string>
+    <string name="weHaveExpired">Fleksy のお試し期間は終了しました</string>
+    <string name="web_store_string_extensions_activation_limit_message">これ以上このエクステンションのコピーはアクティベートできません。</string>
+    <string name="web_store_string_extensions_add_extension_button">追加</string>
+    <string name="web_store_string_extensions_extensions_full_message">スロットがいっぱいです。どれかエクステンションを削除して空きを作ってください。</string>
+    <string name="web_store_string_extensions_remove_extension_button">削除</string>
+    <string name="web_store_string_extensions_setup_extension_button">セットアップ</string>
+    <string name="web_store_string_extensions_tutorial_dismiss_button">了解</string>
+    <string name="web_store_string_extensions_tutorial_text">エクステンションカードをドラッグ＆ドロップで、楽しい機能を追加/削除できます。<b>詳しい情報を見たい場合はカードをタップ</b>。</string>
+    <string name="web_store_string_extensions_tutorial_title">エクステンション</string>
+    <string name="web_store_string_extensions_tweet_button">他のエクステンションをリクエスト</string>
+    <string name="web_store_string_extensions_tweet_text">最近は @Fleksy のキーボードがお気に入り！もっと他にもたくさんの#FleksyExtensionsが欲しい！https://fleksy.io/DtVPWT4SkL</string>
+    <string name="web_store_string_size_Large">大</string>
+    <string name="web_store_string_size_minimal">非表示</string>
+    <string name="web_store_string_size_spacebar">スペースバー</string>
+    <string name="web_store_string_themes_bundle_buy_button">購入</string>
+    <string name="web_store_string_themes_free_button">無料</string>
+    <string name="web_store_string_themes_free_theme_callout">無料のテーマを選んでください</string>
+    <string name="web_store_string_themes_free_theme_unlock" formatted="false">%theme_name% のテーマをロック解除</string>
+    <string name="web_store_string_themes_tweet_button">他のテーマをリクエスト</string>
+    <string name="web_store_string_themes_tweet_text">最近は @Fleksy のキーボードがお気に入り！もっと他にもたくさんの #FleksyThemes が欲しい！https://fleksy.io/DtVPWT4SkL</string>
+    <string name="web_store_string_themes_unlock_label">ロック解除</string>
+    <string name="web_store_string_themes_upgrade">アップグレード</string>
+    <string name="worksOnlyOn4_0">Fleksy は Android 4.0+ でのみ正常に動作します</string>
+</resources>

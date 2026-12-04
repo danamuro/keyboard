@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge style="@style/app_icon_view"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/icon" android:layout_width="@dimen/app_icon_size" android:layout_height="@dimen/app_icon_size" />
+    <androidx.emoji.widget.EmojiTextView android:textSize="12.0sp" android:textColor="@color/outer_space" android:gravity="center" android:layout_gravity="bottom" android:id="@id/name" android:layout_width="match_parent" android:layout_height="@dimen/app_icon_name_height" android:fontFamily="@font/fakt" />
+</merge>

@@ -1,0 +1,117 @@
+.class final Lm5/f;
+.super Lkotlin/jvm/internal/k;
+.source "WebSearchApp.kt"
+
+# interfaces
+.implements Ls7/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/k;",
+        "Ls7/a<",
+        "Lco/thingthing/fleksyapps/base/e;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic f:Lm5/j;
+
+
+# direct methods
+.method constructor <init>(Lm5/j;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lm5/f;->f:Lm5/j;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x0
+
+    .line 4
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/k;-><init>(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 7
+
+    .line 1
+    new-instance v6, Lco/thingthing/fleksyapps/base/e;
+
+    .line 2
+    .line 3
+    const-string v1, "Videos"
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lm5/f;->f:Lm5/j;
+
+    .line 6
+    .line 7
+    invoke-virtual {v0}, Le5/f;->G()LX0/h;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v2
+
+    .line 11
+    const-string v3, "news"
+
+    .line 12
+    invoke-virtual {v0}, Lm5/j;->C()Lco/thingthing/fleksyapps/base/t;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    if-eqz v0, :cond_0
+
+    .line 17
+    .line 18
+    invoke-virtual {v0}, Lco/thingthing/fleksyapps/base/t;->a()Landroid/graphics/Typeface;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
+    goto :goto_0
+
+    .line 23
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 24
+    :goto_0
+    move-object v4, v0
+
+    .line 25
+    const/16 v5, 0xc
+
+    .line 26
+    .line 27
+    move-object v0, v6
+
+    .line 28
+    invoke-direct/range {v0 .. v5}, Lco/thingthing/fleksyapps/base/e;-><init>(Ljava/lang/String;LX0/h;Ljava/lang/String;Landroid/graphics/Typeface;I)V
+
+    .line 29
+    .line 30
+    .line 31
+    return-object v6
+.end method

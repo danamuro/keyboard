@@ -1,0 +1,227 @@
+0:46 com.github.bumptech.glide:disklrucache Simplified BSD License
+47:46 com.github.bumptech.glide:disklrucache The Apache Software License, Version 2.0
+94:46 androidx.lifecycle:lifecycle-common
+141:46 androidx.lifecycle:lifecycle-livedata
+188:46 androidx.localbroadcastmanager:localbroadcastmanager
+235:46 androidx.emoji:emoji-bundled The Apache Software License, Version 2.0
+282:59 androidx.emoji:emoji-bundled SIL Open Font License, Version 1.1
+342:45 androidx.emoji:emoji-bundled Unicode, Inc. License
+388:49 org.reactivestreams:reactive-streams
+438:46 com.github.bumptech.glide:glide Simplified BSD License
+485:46 com.github.bumptech.glide:glide The Apache Software License, Version 2.0
+532:46 androidx.legacy:legacy-support-v13
+579:54 com.twitter.sdk.android:twitter-core
+634:46 androidx.arch.core:core-common
+681:46 androidx.startup:startup-runtime
+728:46 androidx.media:media
+775:46 androidx.savedstate:savedstate
+822:46 androidx.documentfile:documentfile
+869:46 io.reactivex.rxjava2:rxandroid
+916:46 androidx.vectordrawable:vectordrawable-animated
+963:46 androidx.preference:preference
+1010:54 com.twitter.sdk.android:tweet-composer
+1065:46 androidx.lifecycle:lifecycle-viewmodel
+1112:46 androidx.versionedparcelable:versionedparcelable
+1159:46 androidx.multidex:multidex
+1206:46 androidx.core:core
+1253:46 androidx.drawerlayout:drawerlayout
+1300:46 androidx.fragment:fragment
+1347:46 com.google.android.material:material
+1394:46 androidx.emoji:emoji-appcompat
+1441:46 androidx.vectordrawable:vectordrawable
+1488:46 androidx.loader:loader
+1535:46 androidx.appcompat:appcompat-resources
+1582:46 androidx.cursoradapter:cursoradapter
+1629:46 androidx.constraintlayout:constraintlayout
+1676:46 com.github.bumptech.glide:annotations Simplified BSD License
+1723:46 com.github.bumptech.glide:annotations The Apache Software License, Version 2.0
+1770:46 androidx.appcompat:appcompat
+1817:46 androidx.legacy:legacy-support-core-utils
+1864:46 androidx.collection:collection
+1911:46 io.reactivex.rxjava2:rxjava
+1958:46 javax.inject:javax.inject
+2005:46 androidx.cardview:cardview
+2052:46 androidx.lifecycle:lifecycle-livedata-core
+2099:46 org.jetbrains:annotations
+2146:47 org.jetbrains.kotlinx:kotlinx-coroutines-android
+2194:46 androidx.constraintlayout:constraintlayout-solver
+2241:46 androidx.print:print
+2288:46 androidx.activity:activity
+2335:46 androidx.annotation:annotation
+2382:46 androidx.arch.core:core-runtime
+2429:47 org.jetbrains.kotlinx:kotlinx-coroutines-core
+2477:46 androidx.interpolator:interpolator
+2524:46 androidx.slidingpanelayout:slidingpanelayout
+2571:46 androidx.legacy:legacy-support-v4
+2618:46 de.hdodenhof:circleimageview
+2665:46 androidx.lifecycle:lifecycle-runtime
+2712:46 org.jetbrains.kotlin:kotlin-stdlib-jdk8
+2759:47 com.android.installreferrer:installreferrer
+2807:60 com.airbnb.android:lottie
+2868:46 androidx.work:work-runtime
+2915:46 androidx.viewpager:viewpager
+2962:46 androidx.work:work-runtime-ktx
+3009:46 androidx.work:work-gcm
+3056:46 com.twitter:twitter-text
+3103:46 com.github.bumptech.glide:gifdecoder Simplified BSD License
+3150:46 com.github.bumptech.glide:gifdecoder The Apache Software License, Version 2.0
+3197:46 androidx.customview:customview
+3244:46 androidx.recyclerview:recyclerview
+3291:46 androidx.swiperefreshlayout:swiperefreshlayout
+3338:46 androidx.transition:transition
+3385:46 org.jetbrains.kotlin:kotlin-stdlib
+3432:46 com.google.code.findbugs:jsr305
+3479:46 androidx.emoji:emoji The Apache Software License, Version 2.0
+3526:59 androidx.emoji:emoji SIL Open Font License, Version 1.1
+3586:45 androidx.emoji:emoji Unicode, Inc. License
+3632:46 androidx.browser:browser
+3679:26 com.amazonaws:aws-android-sdk-cognito
+3706:46 androidx.coordinatorlayout:coordinatorlayout
+3753:46 org.jetbrains.kotlin:kotlin-android-extensions-runtime
+3800:46 org.jetbrains.kotlin:kotlin-stdlib-jdk7
+3847:46 androidx.legacy:legacy-preference-v14
+3894:46 com.larswerkman:HoloColorPicker
+3941:46 org.jetbrains.kotlin:kotlin-stdlib-common
+3988:46 androidx.legacy:legacy-support-core-ui
+4035:46 androidx.annotation:annotation-experimental
+4082:46 androidx.asynclayoutinflater:asynclayoutinflater
+4129:47 com.google.dagger:dagger
+4177:46 io.opencensus:opencensus-api
+4224:42 io.grpc:grpc-protobuf-lite
+4267:46 com.google.android.datatransport:transport-backend-cct
+4314:26 com.instabug.library:instabug-survey
+4341:47 com.google.android.gms:play-services-base
+4389:21000 ICU4C
+25390:1602 JSR 305
+26993:1732 Protobuf Nano
+28726:680 STL
+29407:731 UTF
+30139:11342 flatbuffers
+41482:11358 safeparcel
+52841:26 com.instabug.library:instabug-features-request
+52868:47 com.google.firebase:protolite-well-known-types
+52916:1581 protocol buffers [lite]
+54498:11360 CCTZ
+65859:3184 PCRE
+69044:1560 RE2
+70605:1481 darts_clone
+72087:2502 zlib
+74590:46 com.google.android.datatransport:transport-runtime
+74637:46 com.google.firebase:firebase-installations-interop
+74684:47 com.google.android.gms:play-services-basement
+74732:11358 JSR 250
+86091:11365 absl
+97457:46 com.google.android.datatransport:transport-api
+97504:46 com.google.firebase:firebase-crashlytics
+97551:11361 Tape
+108913:1735 Protocol Buffers
+110649:47 org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm
+110697:42 com.google.android:annotations
+110740:42 io.grpc:grpc-stub
+110783:46 com.google.firebase:firebase-inappmessaging
+110830:47 com.google.android.gms:play-services-stats
+110878:47 com.google.firebase:firebase-messaging
+110926:10695 AndroidX document file library.
+121622:10695 AndroidX print library.
+132318:10695 AndroidX versioned parcelable library.
+143014:1846 Checker Framework Annotations
+144861:11353 Firebase Common
+156215:11342 FlatBuffers
+167558:26 com.instabug.library:instabug-chat
+167585:50 org.checkerframework:checker-compat-qual GNU General Public License, version 2 (GPL2), with the classpath exception
+167636:34 org.checkerframework:checker-compat-qual The MIT License
+167671:46 com.google.firebase:firebase-encoders-json
+167718:47 com.google.android.gms:play-services-auth
+167766:47 com.google.android.gms:play-services-gcm
+167814:47 com.google.firebase:firebase-iid-interop
+167862:26 com.instabug.library:instabug-crash
+167889:46 com.google.firebase:firebase-installations
+167936:42 io.grpc:grpc-core
+167979:46 com.google.firebase:firebase-abt
+168026:46 com.google.firebase:firebase-config
+168073:42 io.grpc:grpc-context
+168116:47 com.google.android.gms:play-services-oss-licenses
+168164:46 com.google.errorprone:error_prone_annotations
+168211:47 com.google.android.gms:play-services-auth-api-phone
+168259:47 com.google.firebase:firebase-iid
+168307:16013 Android SDK
+184321:10695 AndroidX activity library
+195017:10695 AndroidX annotation library
+205713:10694 AndroidX architecture core library
+216408:10694 AndroidX architecture library
+227103:10695 AndroidX asynclayoutinflater library
+237799:10693 AndroidX collection library
+248493:10695 AndroidX concurrent futures library
+259189:10693 AndroidX coordinatorlayout library
+269883:10695 AndroidX core library
+280579:10695 AndroidX cursoradapter library
+291275:10693 AndroidX customview library
+301969:10695 AndroidX documentfile library
+312665:10695 AndroidX drawerlayout library
+323361:10695 AndroidX fragment library
+334057:10693 AndroidX interpolator library
+344751:10695 AndroidX legacy coreui library
+355447:10691 AndroidX legacy coreutils library
+366139:10695 AndroidX legacy v4 library
+376835:10694 AndroidX lifecycle common library
+387530:10694 AndroidX lifecycle livedatacore library
+398225:10694 AndroidX lifecycle runtime library
+408920:10694 AndroidX lifecycle viewmodel library
+419615:10694 AndroidX lifecycle viewmodel savedstate library
+430310:10693 AndroidX loader library
+441004:10693 AndroidX localbroadcastmanager library
+451698:10691 AndroidX media base library
+462390:10695 AndroidX print library
+473086:10695 AndroidX savedstate library
+483782:10695 AndroidX slidingpanelayout library
+494478:10695 AndroidX swiperefreshlayout library
+505174:10695 AndroidX versionedparcelable library
+515870:10695 AndroidX viewpager library
+526566:1096 Animal Sniffer
+527663:11357 Error Prone
+539021:11357 Firebase
+550379:11358 Google Auto
+561738:11358 Guava JDK5
+573097:11362 Guava JDK7
+584460:11358 J2ObjC
+595819:11307 JsInterop Annotations
+607127:11358 SafeParcelable library
+618486:47 com.google.android.gms:play-services-auth-base
+618534:46 com.squareup.picasso:picasso
+618581:46 com.google.firebase:firebase-inappmessaging-display
+618628:46 com.google.firebase:firebase-datatransport
+618675:47 com.google.android.gms:play-services-tasks
+618723:46 com.google.firebase:firebase-components
+618770:46 com.google.firebase:firebase-common
+618817:46 io.opencensus:opencensus-contrib-grpc-metrics
+618864:46 androidx.exifinterface:exifinterface
+618911:26 com.instabug.library:instabug
+618938:46 com.google.j2objc:j2objc-annotations
+618985:26 com.instabug.library:instabug-core
+619012:47 com.google.android.gms:play-services-iid
+619060:42 io.grpc:grpc-okhttp
+619103:26 com.instabug.library:instabug-bug
+619130:42 io.grpc:grpc-api
+619173:47 com.google.firebase:firebase-measurement-connector
+619221:46 androidx.palette:palette
+619268:47 com.google.android.gms:play-services-measurement-sdk
+619316:11365 JSR 330
+630682:47 com.google.android.gms:play-services-ads-identifier
+630730:46 androidx.lifecycle:lifecycle-service
+630777:47 com.google.android.gms:play-services-measurement-impl
+630825:46 androidx.sqlite:sqlite
+630872:46 androidx.tracing:tracing
+630919:47 com.google.android.gms:play-services-measurement-sdk-api
+630967:47 com.google.firebase:firebase-analytics
+631015:46 androidx.room:room-common
+631062:47 com.google.android.gms:play-services-wallet
+631110:46 com.google.maps.android:android-maps-utils
+631157:46 androidx.sqlite:sqlite-framework
+631204:46 androidx.dynamicanimation:dynamicanimation
+631251:47 com.google.android.gms:play-services-measurement
+631299:46 androidx.room:room-runtime
+631346:47 com.google.android.gms:play-services-maps
+631394:47 com.google.android.gms:play-services-identity
+631442:46 com.jakewharton.timber:timber
+631489:47 com.google.android.gms:play-services-measurement-api
+631537:47 com.google.android.gms:play-services-measurement-base

@@ -1,0 +1,187 @@
+{
+  "com.whatsapp": {
+    "colors": [
+      "#075e55"
+    ]
+  },
+  "com.android.vending": {
+    "colors": [
+      "#455a64"
+    ]
+  },
+  "com.viber.voip": {
+    "colors": [
+      "#774f99"
+    ]
+  },
+  "com.syntellia.fleksy.kb": {
+    "colors": [
+      "#6ec3b9"
+    ]
+  },
+  "com.syntellia.fleksy.keyboard": {
+    "colors": [
+      "#6ec3b9"
+    ]
+  },
+  "com.syntellia.fleksy.amazon.keyboard": {
+    "colors": [
+      "#6ec3b9"
+    ]
+  },
+  "com.syntellia.fleksy.samsung.gifts.keyboard": {
+    "colors": [
+      "#6ec3b9"
+    ]
+  },
+  "com.syntellia.fleksy.samsung.keyboard": {
+    "colors": [
+      "#6ec3b9"
+    ]
+  },
+  "com.google.android.apps.inbox": {
+    "colors": [
+      "#4285f4"
+    ]
+  },
+  "com.instagram.android": {
+    "colors": [
+      "#2d5b81"
+    ]
+  },
+  "com.google.android.googlequicksearchbox": {
+    "colors": [
+      "#e1e1e1"
+    ]
+  },
+  "com.android.keep": {
+    "colors": [
+      "#f3b60c"
+    ]
+  },
+  "com.underwood.calendar_beta": {
+    "colors": [
+      "#3f51b5"
+    ]
+  },
+  "com.klinker.android.twitter_l": {
+    "colors": [
+      "#5677fc"
+    ]
+  },
+  "com.nianticproject.ingress": {
+    "colors": [
+      "#28d4e8"
+    ]
+  },
+  "com.cutepeer.csbrowser": {
+    "colors": [
+      "#89c54b"
+    ]
+  },
+  "com.google.android.apps.genie.geniewidget": {
+    "colors": [
+      "#e1e1e1"
+    ]
+  },
+  "com.p1.chompsms": {
+    "colors": [
+      "#0097a7"
+    ]
+  },
+  "org.mozilla.firefox": {
+    "colors": [
+      "#ff9500"
+    ]
+  },
+  "com.google.android.browser": {
+    "colors": [
+      "#151515"
+    ]
+  },
+  "com.android.email": {
+    "colors": [
+      "#e7790d"
+    ]
+  },
+  "com.google.android.gm": {
+    "colors": [
+      "#da4336"
+    ]
+  },
+  "com.klinker.android.evolve_sms": {
+    "colors": [
+      "#ff9800"
+    ]
+  },
+  "com.jb.gosms": {
+    "colors": [
+      "#5d95ee"
+    ]
+  },
+  "com.android.calendar": {
+    "colors": [
+      "#dddddd"
+    ]
+  },
+  "jp.naver.line.android": {
+    "colors": [
+      "#323c52"
+    ]
+  },
+  "com.tencent.mm": {
+    "colors": [
+      "#22292c"
+    ]
+  },
+  "com.anttek.explorer": {
+    "colors": [
+      "#1d1d1d"
+    ]
+  },
+  "com.anttek.explorerex": {
+    "colors": [
+      "#dddddd"
+    ]
+  },
+  "com.android.mms": {
+    "colors": [
+      "#151515"
+    ]
+  },
+  "com.android.chrome": {
+    "colors": [
+      "#dddddd"
+    ]
+  },
+  "com.chrome.beta": {
+    "colors": [
+      "#dddddd"
+    ]
+  },
+  "jp.forkhub": {
+    "colors": [
+      "#2f729b"
+    ]
+  },
+  "com.Slack": {
+    "colors": [
+      "#f8f9fa"
+    ]
+  },
+  "com.mobisystems.office": {
+    "colors": [
+      "#f4f4f4"
+    ]
+  },
+  "com.mobisystems.editor.office": {
+    "colors": [
+      "#f4f4f4"
+    ]
+  },
+  "com.razerzone.comms": {
+    "colors": [
+      "#111111"
+    ]
+  }
+}

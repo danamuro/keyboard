@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageButton android:id="@id/huggg_small_control_home" android:layout_width="@dimen/huggg_control_view_icons_size" android:layout_height="@dimen/huggg_control_view_icons_size" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_huggg_home_on_icon" />
+    <androidx.appcompat.widget.AppCompatImageButton android:id="@id/huggg_small_control_map" android:layout_width="@dimen/huggg_control_view_icons_size" android:layout_height="@dimen/huggg_control_view_icons_size" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/huggg_small_control_home" app:srcCompat="@drawable/ic_huggg_nav_off_icon" />
+    <androidx.appcompat.widget.AppCompatImageButton android:id="@id/huggg_small_faq" android:layout_width="@dimen/huggg_control_view_icons_size" android:layout_height="@dimen/huggg_control_view_icons_size" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/huggg_small_control_map" app:srcCompat="@drawable/ic_faq_off" />
+</merge>

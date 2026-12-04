@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ACT">Включить</string>
+    <string name="ENA">Выбрать</string>
+    <string name="abc_action_bar_home_description">Перейти на главный экран</string>
+    <string name="abc_action_bar_up_description">Перейти вверх</string>
+    <string name="abc_action_menu_overflow_description">Ещё</string>
+    <string name="abc_action_mode_done">Готово</string>
+    <string name="abc_activity_chooser_view_see_all">Показать все</string>
+    <string name="abc_activitychooserview_choose_application">Выберите приложение</string>
+    <string name="abc_capital_off">ВЫКЛ</string>
+    <string name="abc_capital_on">ВКЛ</string>
+    <string name="abc_menu_alt_shortcut_label">Alt +</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl +</string>
+    <string name="abc_menu_delete_shortcut_label">Delete</string>
+    <string name="abc_menu_enter_shortcut_label">Ввод</string>
+    <string name="abc_menu_function_shortcut_label">Fn +</string>
+    <string name="abc_menu_meta_shortcut_label">Meta +</string>
+    <string name="abc_menu_shift_shortcut_label">Shift +</string>
+    <string name="abc_menu_space_shortcut_label">Пробел</string>
+    <string name="abc_menu_sym_shortcut_label">Sym +</string>
+    <string name="abc_prepend_shortcut_label">Меню +</string>
+    <string name="abc_search_hint">Введите запрос</string>
+    <string name="abc_searchview_description_clear">Удалить запрос</string>
+    <string name="abc_searchview_description_query">Поисковый запрос</string>
+    <string name="abc_searchview_description_search">Поиск</string>
+    <string name="abc_searchview_description_submit">Отправить запрос</string>
+    <string name="abc_searchview_description_voice">Голосовой поиск</string>
+    <string name="abc_shareactionprovider_share_with">Поделиться с помощью</string>
+    <string name="abc_shareactionprovider_share_with_application">Поделиться с помощью %s</string>
+    <string name="abc_toolbar_collapse_description">Свернуть</string>
+    <string name="account_picker_negative_label">Позже</string>
+    <string name="account_picker_positive_label">Войти</string>
+    <string name="add_Languages">Добавить языки</string>
+    <string name="addedToFavs">Добавлено в избранное</string>
+    <string name="advanced">Дополнительно</string>
+    <string name="app_update_notification_text">Требуется обновить языковой пакет. Коснитесь, чтобы установить!</string>
+    <string name="app_update_notification_title">Главные улучшения!</string>
+    <string name="autoCaps">Автопреобр. в верх. регистр</string>
+    <string name="autoCorrectErrors">Автоматически исправлять ошибки</string>
+    <string name="autoCorrectPunct">Автоматически исправлять пунктуацию</string>
+    <string name="autoLearnWords">Автозапоминание слов</string>
+    <string name="badgeMuted">Звук уведомления о значках отключен</string>
+    <string name="badgesAndStats">Значки и статистика</string>
+    <string name="caseSensitiveLayout">Раскладка, чувствительная к регистру</string>
+    <string name="chameleon_hint">Приятного печатания!</string>
+    <string name="cl_hint">Древний секрет Fleksy?</string>
+    <string name="cloud_sync_title">Синхр. с Облаком Fleksy</string>
+    <string name="color_pop_dialog_negative">Отмена</string>
+    <string name="color_pop_dialog_positive">Установить</string>
+    <string name="common_google_play_services_enable_button">Включить</string>
+    <string name="common_google_play_services_enable_text">Для работы приложения \"%1$s\" требуется включить сервисы Google Play.</string>
+    <string name="common_google_play_services_enable_title">Включите сервисы Google Play</string>
+    <string name="common_google_play_services_install_button">Установить</string>
+    <string name="common_google_play_services_install_text">Для работы приложения \"%1$s\" требуется установить сервисы Google Play.</string>
+    <string name="common_google_play_services_install_title">Установите сервисы Google Play</string>
+    <string name="common_google_play_services_notification_channel_name">Доступность сервисов Google Play</string>
+    <string name="common_google_play_services_notification_ticker">Ошибка сервисов Google Play</string>
+    <string name="common_google_play_services_unknown_issue">Приложению \"%1$s\" не удается подключиться к сервисам Google Play. Повторите попытку.</string>
+    <string name="common_google_play_services_unsupported_text">Для работы с приложением \"%1$s\" требуются сервисы Google Play. Они не поддерживаются на вашем устройстве.</string>
+    <string name="common_google_play_services_update_button">Обновить</string>
+    <string name="common_google_play_services_update_text">Чтобы запустить приложение \"%1$s\", обновите сервисы Google Play.</string>
+    <string name="common_google_play_services_update_title">Обновите сервисы Google Play</string>
+    <string name="common_google_play_services_updating_text">Сервисы Google Play, необходимые для работы приложения \"%1$s\", в настоящий момент обновляются.</string>
+    <string name="common_google_play_services_wear_update_text">Версия сервисов Google Play устарела. Они автоматически обновятся в ближайшее время.</string>
+    <string name="common_open_on_phone">Открыть на телефоне</string>
+    <string name="common_signin_button_text">Войти</string>
+    <string name="common_signin_button_text_long">Войти через аккаунт Google</string>
+    <string name="content_emoji">Смайлики</string>
+    <string name="content_gif">GIF</string>
+    <string name="content_search">Поиск в Интернете</string>
+    <string name="content_stickers">Imoji</string>
+    <string name="corruptLibrary">При установке произошла ошибка. Повторите установку</string>
+    <string name="crop__cancel">ОТМЕНА</string>
+    <string name="crop__done">ГОТОВО</string>
+    <string name="crop__pick_error">Нет доступных изображений</string>
+    <string name="crop__saving">Изображение сохраняется…</string>
+    <string name="crop__wait">Пожалуйста, подождите…</string>
+    <string name="debug">debug</string>
+    <string name="defaultBtn">ПО УМОЛЧАНИЮ</string>
+    <string name="defaultUs">Необходимо установить %1$s как способ ввода по умолчанию.</string>
+    <string name="delete_dialog_negative_label">Отмена</string>
+    <string name="delete_dialog_personalization_message">При удалении все слова, добавленные с ресурсов персонализации, будут удалены с устройства и из облака.</string>
+    <string name="delete_dialog_personalization_title">Удалить персонализацию</string>
+    <string name="delete_dialog_positive_label">Удалить</string>
+    <string name="delete_dialog_words_message">При удалении словарь и автоматически выученные слова будут удалены с устройства и из облака.</string>
+    <string name="delete_dialog_words_title">Удалить словарь</string>
+    <string name="dictionary">Словарь</string>
+    <string name="dictionaryBtn">ДОБАВИТЬ В СЛОВАРЬ</string>
+    <string name="doubleTapSpacing">Дважды нажать пробел — знак препинания</string>
+    <string name="downloading">Загрузка</string>
+    <string name="email_list_warning">Получать сообщения о Fleksy</string>
+    <string name="enable">"Вам нужно включить %1$s в настройках языка и ввода.
+
+После этого нажмите кнопку Назад."</string>
+    <string name="enableUs">Включите %1$s</string>
+    <string name="enabled">Включен</string>
+    <string name="enterNewPhrase">Введите фразу</string>
+    <string name="enterNewShortcut">на моем пути</string>
+    <string name="enterNewWord">Введите новое слово</string>
+    <string name="exampleShortcut">нмп</string>
+    <string name="expand_button_title">Дополнительно</string>
+    <string name="expiresOn">Срок вашей пробной версии Fleksy истечет через %1$s дн.</string>
+    <string name="extensionToggle">Проведите, чтобы скрыть расширения</string>
+    <string name="extension_highlight_hint">Поиск в рекомендуемом</string>
+    <string name="extension_hotkeys_warning">Добавьте расширения сочетаний клавиш, чтобы добавить новые сочетания</string>
+    <string name="extension_key_editor_description">Вырезайте, копируйте, вставляйте фрагменты и перетаскивайте курсор. Проведите вверх по верхнему ряду, чтобы включить расширение.</string>
+    <string name="extension_key_editor_title">Редактор</string>
+    <string name="extension_key_gif_description">Отправляйте GIF-ки прямо из Fleksy! Находите подходящие GIF-ки или просматривайте самые модные и популярные. Проведите вверх по верхнему ряду, чтобы включить расширение.</string>
+    <string name="extension_key_gif_title">GIF-клавиатура</string>
+    <string name="extension_key_heartpops_description">Пусть клавиши всплывают в виде бьющегося сердца!</string>
+    <string name="extension_key_heartpops_title">Клавиши в виде сердца</string>
+    <string name="extension_key_highlights_description">Получайте рекомендуемые GIF-ки, наклейки и смайлики прямо во время ввода! Коснитесь #awesome, чтобы посмотреть классное содержимое.</string>
+    <string name="extension_key_highlights_title">GIF-ки, наклейки и смайлики</string>
+    <string name="extension_key_hotkeys_description">Добавьте ряд клавиш для часто используемых элементов — смайликов, символов и электронных адресов.</string>
+    <string name="extension_key_hotkeys_title">Сочетания клавиш</string>
+    <string name="extension_key_imoji_description">Отправляйте наклейки Imoji прямо из Fleksy! Находите подходящие Imoji или просматривайте самые модные и популярные. Коснитесь значка +, чтобы синхронизировать свой аккаунт Imoji со своей личной коллекцией.</string>
+    <string name="extension_key_imoji_title">Наклейки</string>
+    <string name="extension_key_invisible_description">Сделайте клавиатуру прозрачной! Проведите вниз и удерживайте, чтобы включить расширение, или проведите вверх и удерживайте, чтобы отключить его.</string>
+    <string name="extension_key_invisible_title">Невидимая клавиатура</string>
+    <string name="extension_key_launcher_description">Запускайте любимые приложения. Проведите вверх по верхнему ряду, чтобы включить расширение. Коснитесь значка +, чтобы добавить текущее приложение, коснитесь и удерживайте, чтобы удалить.</string>
+    <string name="extension_key_launcher_title">Средство запуска</string>
+    <string name="extension_key_numbers_description">Добавьте строку чисел над Fleksy. Проведите вверх по верхнему ряду, чтобы включить расширение.</string>
+    <string name="extension_key_numbers_title">Строка чисел</string>
+    <string name="extension_key_popcolor_description">Установите цвет всплывающих клавиш.</string>
+    <string name="extension_key_popcolor_title">Цветные клавиши</string>
+    <string name="extension_key_rainbow_description">Пусть клавиши всплывают, как радуга!</string>
+    <string name="extension_key_rainbow_title">Радужные клавиши</string>
+    <string name="extension_key_shortcuts_description">Позвольте Fleksy исправлять предварительно заданные фрагменты на более длинные слова. Например, вп -> в пути!</string>
+    <string name="extension_key_shortcuts_title">Ярлыки</string>
+    <string name="extension_pullup_notification">Потяните вверх, чтобы открыть расширения</string>
+    <string name="extension_pushdown_notification">Потяните вниз, чтобы скрыть расширения</string>
+    <string name="extension_shortcuts_warning">Ярлыки синхронизируются с Облаком Fleksy</string>
+    <string name="extension_slide_notification">Скользните по экрану, чтобы посмотреть следующее расширение</string>
+    <string name="facebook_preference_title">Facebook</string>
+    <string name="fadingIcons_always">Всегда</string>
+    <string name="fadingIcons_default">@string/fadingIcons_fade</string>
+    <string name="fadingIcons_fade">Исчезание</string>
+    <string name="fadingIcons_off">Выкл.</string>
+    <string name="failedResults">"Ой!
+Ошибочка"</string>
+    <string name="fcm_fallback_notification_channel_label">Другое</string>
+    <string name="fleksyNotLoaded">"Ошибка при установке.
+Установите Fleksy клавиатурой по умолчанию."</string>
+    <string name="followAt">Читать @Fleksy</string>
+    <string name="forgot">Забыто</string>
+    <string name="free">БЕСПЛАТНО</string>
+    <string name="freefleksy_dialog_button_label">Бесплатное открытие</string>
+    <string name="freefleksy_dialog_desc">Друг подарил вам полную версию Fleksy стоимостью в 2$! Не забудьте его поблагодарить :D</string>
+    <string name="gcm_fallback_notification_channel_label">Другое</string>
+    <string name="gif_explore">explore</string>
+    <string name="gif_featured">featured</string>
+    <string name="gmail_preference_title">Gmail</string>
+    <string name="helpAndFeedback">Справка и отзывы</string>
+    <string name="homerow">Показать средний ряд</string>
+    <string name="hotkey">Сочетание клавиш</string>
+    <string name="hotkeys">Сочетания клавиш</string>
+    <string name="imoji_create">Создать</string>
+    <string name="importContacts">Импортировать контакты</string>
+    <string name="invertSwipes">Обратить жесты проведения по экрану</string>
+    <string name="keyboardFont">Шрифт клавиатуры</string>
+    <string name="keyboardFont_FLBadges">flbadges</string>
+    <string name="keyboardFont_FLKeyboard">flicon</string>
+    <string name="keyboardFont_FLSettings">fliconsettings</string>
+    <string name="keypressVib">Вибрация клавиатуры</string>
+    <string name="languageAvailable">уже доступен! Обновите список языков, чтобы загрузить его.</string>
+    <string name="language_connection_error">Не могу загрузить %1$s прямо сейчас. Попробуйте позже.</string>
+    <string name="language_error_already_downloading">Подождите, пока язык %1$s не будет загружен</string>
+    <string name="language_update_negative_btn">возможно, позже</string>
+    <string name="language_update_positive_btn">обновить все</string>
+    <string name="language_update_text">Скачайте последнюю, более точную языковую версию</string>
+    <string name="language_update_title">Обновление языков</string>
+    <string name="languages">Языки</string>
+    <string name="languages_allow_inverted_swipes">Разрешить перевернутые пролистывания</string>
+    <string name="languages_connection_error">Языки не могут быть загружены, проверьте соединение и попробуйте снова</string>
+    <string name="languages_delete_button">УДАЛЯТЬ</string>
+    <string name="languages_error_close">БЛИЗКО</string>
+    <string name="languages_error_try_again">ПОВТОР</string>
+    <string name="languages_header_more_languages">Больше языков</string>
+    <string name="languages_header_recommended_languages">Рекомендуемые языки</string>
+    <string name="languages_header_your_languages">Ваши языки</string>
+    <string name="languages_tap_to_update">Нажмите, чтобы обновить</string>
+    <string name="launcher_step1_title">Активировать %1$s</string>
+    <string name="launcher_step2_title">Выбрать %1$s</string>
+    <string name="layoutDialogLayout">Раскладка</string>
+    <string name="learned">Выучено</string>
+    <string name="legacyLayout">Устаревший макет</string>
+    <string name="look_hint">Попробуйте!</string>
+    <string name="magicBtn">Волшебная кнопка</string>
+    <string name="magic_default">@string/icon_emoji</string>
+    <string name="makeDefault">Установить %1$s по умолчанию</string>
+    <string name="migrate_get_new_fleksy_btn">получить новую fleksy</string>
+    <string name="migrate_maybe_later_btn">возможно, позже</string>
+    <string name="migration_message"><Data>"&lt;html>
+ &lt;style>
+ @font-face {
+ font-family: Roboto-Light;
+ src: url(\"file:///android_asset/fonts/Roboto-Light.ttf\")
+ }
+ body {
+ font-family: Roboto-Light;
+ }
+ li {
+ color:#d20050;
+ }
+ &lt;/style>
+ &lt;body>
+ &lt;p align=center>&lt;b>&lt;font size=5>Пришло время для рывка!&lt;/font>&lt;/b>&lt;/p>
+ &lt;p align=center>Теперь Fleksy — единое, совершенно бесплатное приложение. Пора отбросить устаревшую версию Fleksy, которая больше не будет обновляться.&lt;/p>
+ &lt;p align=center>Скачайте новую версию Fleksy, чтобы пользоваться новейшими функциями, такими как:&lt;/p>
+ &lt;ul style=list-style-type:disk align=left>
+ &lt;li>&lt;span style=color:#000000>конструктор тем&lt;/li>
+ &lt;li>&lt;span style=color:#000000>подарочный сертификат на покупки в приложении на сумму 8$&lt;/li>
+ &lt;li>&lt;span style=color:#000000>эксклюзивный значок Executive Producer&lt;/li>
+ &lt;li>&lt;span style=color:#000000>синхронизация ВСЕХ покупок/статистических данных/словарей/значков.&lt;/li>
+ &lt;/ul>
+ &lt;/body>&lt;/html> "</Data></string>
+    <string name="muted">Звук отключен</string>
+    <string name="noInternet">"Не удалось обновить список языков.
+Проверьте подключение к Интернету."</string>
+    <string name="noLanguageDL">"Не удалось загрузить %1$s.
+Проверьте подключение к Интернету."</string>
+    <string name="noRecents">Нет недавно отправленных imoji</string>
+    <string name="noResults">Ничего не найдено</string>
+    <string name="no_extension_toast">Включите расширения в настройках</string>
+    <string name="no_internet_toast">Нет доступных интернет-подключений. Проверьте подключение и повторите попытку.</string>
+    <string name="nothing" />
+    <string name="nothing_to_restore">Покупки не найдены</string>
+    <string name="ok">ОК</string>
+    <string name="onboarding_activity_customization_subtitle">"Make Fleksy yours: change
+the theme, adjust the size,
+possibilities are endless!"</string>
+    <string name="onboarding_activity_customization_title">настройка</string>
+    <string name="onboarding_activity_fapps_subtitle">Откройте для себя целый мир контента с помощью наших fleksyapps и веб-поиска</string>
+    <string name="onboarding_activity_fapps_subtitle_b">Откройте для себя мир контента через наши mini-apps</string>
+    <string name="onboarding_activity_fapps_title">Fleksyapps</string>
+    <string name="onboarding_activity_gesture_left_subtitle_b">Проведите пальцем влево, чтобы быстро стереть слова</string>
+    <string name="onboarding_activity_gesture_left_subtitle_c">Проведите пальцем влево, чтобы быстро стереть слова</string>
+    <string name="onboarding_activity_gesture_sides_subtitle_b">Проведите по сторонам по пробелу для переключения между языками</string>
+    <string name="onboarding_activity_gesture_sides_subtitle_c">Проведите по пробелу для переключения между языками</string>
+    <string name="onboarding_activity_gesture_subtitle">Введите быстрее, чем когда-либо, попробуйте провести пальцем влево, чтобы удалить слова</string>
+    <string name="onboarding_activity_gesture_title">Умные жесты</string>
+    <string name="onboarding_activity_gesture_up_subtitle">Проведите пальцем вверх, чтобы добавить новые слова в словарь</string>
+    <string name="onboarding_done">Готово</string>
+    <string name="onboarding_skip">Пропускать</string>
+    <string name="personBtn">Войти через Google</string>
+    <string name="personalize">Персонализация</string>
+    <string name="pp">Политика конфиденц-ти</string>
+    <string name="preference_default_summary">Коснитесь для персонализации</string>
+    <string name="preference_updated_summary">Персонализация завершена.</string>
+    <string name="preference_working_summary">Персонализация…</string>
+    <string name="preparing_theme">Подготовка темы</string>
+    <string name="privacyPolicy">Политика конфиденц-ти</string>
+    <string name="refreshDialogRefreshBtn">Обновить</string>
+    <string name="reinstallFleksy">Переустановить</string>
+    <string name="removedShortcut">Удаленный ярлык</string>
+    <string name="removedWord">Удаленное слово</string>
+    <string name="resotred_purchases">Восстановлены покупки: %1$d</string>
+    <string name="restorePurchases">Восстановить покупки</string>
+    <string name="restore_error">Произошла ошибка… Повторите попытку позже</string>
+    <string name="restore_purchases_toast">Восстановление покупок…</string>
+    <string name="same_shortcut_toast">Этот ярлык уже используется</string>
+    <string name="search_menu_title">Поиск</string>
+    <string name="setting_tab_button">НАСТРОИТЬ FLEKSY</string>
+    <string name="setting_tab_explaination">Настройки переместились внутрь вашей клавиатуры</string>
+    <string name="settings">Настройки</string>
+    <string name="settings_dictionnary_auto_capitalization">Автокапитализация</string>
+    <string name="settings_dictionnary_auto_learn_words">Автозапоминание слов</string>
+    <string name="settings_dictionnary_autocorrection">Автозамена</string>
+    <string name="settings_dictionnary_autocorrection_punctuation">Автозамена после знака препинания</string>
+    <string name="settings_dictionnary_hint_strip">Отображать строку подсказок</string>
+    <string name="settings_dictionnary_next_word_predictions">Предикативный ввод</string>
+    <string name="settings_explaination_indentation">Добавить пользовательский отступ</string>
+    <string name="settings_font_label">Шрифт клавиатуры</string>
+    <string name="settings_indentation_bottom">Низ</string>
+    <string name="settings_indentation_sides">Стороны</string>
+    <string name="settings_keyboard_size_large">Большая</string>
+    <string name="settings_keyboard_size_medium">Средняя</string>
+    <string name="settings_keyboard_size_small">Малая</string>
+    <string name="settings_keypress_popup_shape">Форма всплыв. симв. при нажатии клавиши</string>
+    <string name="settings_keypress_popup_shape_circle">Круг</string>
+    <string name="settings_keypress_popup_shape_fireworks">Фейерверк</string>
+    <string name="settings_keypress_popup_shape_heart">Сердце</string>
+    <string name="settings_keypress_popup_shape_rainbow">Радуга</string>
+    <string name="settings_keypress_vibration">Интенсивность вибрации при нажатии клавиш</string>
+    <string name="settings_label_emoji_skin_tone">Оттенок кожи эмодзи</string>
+    <string name="settings_label_homerow">Показать средний ряд</string>
+    <string name="settings_label_homerow_shimmer">Эффект мерцания среднего ряда</string>
+    <string name="settings_label_indentation">Размер отступов на клавиатуре</string>
+    <string name="settings_label_indentation_subtitle">Рекомендовано для безрамочных телефонов</string>
+    <string name="settings_label_keyboard_size">Высота клавиатуры</string>
+    <string name="settings_label_language_space_bar">Отображать язык на пробеле</string>
+    <string name="settings_label_magic_button">Специальная клавиша</string>
+    <string name="settings_label_swipe_enabled">Fleksywave</string>
+    <string name="settings_magic_button_autocorrection">автозамена</string>
+    <string name="settings_magic_button_comma">запятая</string>
+    <string name="settings_magic_button_emoji">Эмодзи</string>
+    <string name="settings_magic_button_languages">языки</string>
+    <string name="settings_magic_button_microphone">микрофон</string>
+    <string name="settings_magic_button_settings">настройки</string>
+    <string name="settings_menu_dictionary">Словарь</string>
+    <string name="settings_menu_gesture">Жесты</string>
+    <string name="settings_menu_languages">языки</string>
+    <string name="settings_menu_look">Вид</string>
+    <string name="settings_menu_sound">Звук</string>
+    <string name="settings_menu_typing">Ввод</string>
+    <string name="settings_minimal_mode_label">Минимальный режим</string>
+    <string name="settings_minimal_mode_sublabel">Скрывает пробел</string>
+    <string name="settings_number_row_label">Цифровой ряд</string>
+    <string name="settings_show_language_on_space_bar_label">Отображать язык на пробеле</string>
+    <string name="settings_skin_tone_dark">темный</string>
+    <string name="settings_skin_tone_default">Очень светлый</string>
+    <string name="settings_skin_tone_light">светлый</string>
+    <string name="settings_skin_tone_medium">средний</string>
+    <string name="settings_skin_tone_medium_dark">средне-темный</string>
+    <string name="settings_skin_tone_medium_light">средне-светлый</string>
+    <string name="settings_sound_type">Тип звука</string>
+    <string name="settings_sound_volume">Громкость звука при нажатии клавиши</string>
+    <string name="settings_swipe_length">Длина свайпа</string>
+    <string name="settings_swipe_right_space">Провести вправо для добавления пробела</string>
+    <string name="settings_tap_and_hold_delay">Время долгого нажатия для спец. символов</string>
+    <string name="settings_typing_case_sensitive_layout">Раскладка с учетом регистра</string>
+    <string name="settings_typing_double_space_period">Точка при двойном нажатии пробела</string>
+    <string name="settings_typing_longpress_symbols">Долгое нажатие для цифр и символов</string>
+    <string name="settings_typing_punctuation_space">Автопробел после знака препинания</string>
+    <string name="settings_voice_feedback">Озвучка набранного текста</string>
+    <string name="shareFailedMsg">Произошла ошибка. Повторите попытку</string>
+    <string name="shortcutBtn">ДОБАВИТЬ ЯРЛЫК</string>
+    <string name="shortcuts">Ярлыки</string>
+    <string name="showCandies">Показывать варианты</string>
+    <string name="signIn">Войти</string>
+    <string name="signOut">Выйти</string>
+    <string name="smartSpacing">Автопробел</string>
+    <string name="sms_preference_title">SMS</string>
+    <string name="something_went_wrong_toast">Что-то пошло не так… Повторите попытку позже</string>
+    <string name="soundAndVibration">Звук и вибрация</string>
+    <string name="spaceInfo">Информация на пробеле</string>
+    <string name="spacebarVib">Вибрация пробела</string>
+    <string name="status_bar_notification_info_overflow">>999</string>
+    <string name="subLearning">Тренировка</string>
+    <string name="subTyping">Ввод</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="swapEnterDelete">Поменять местами кнопки ввода/удаления</string>
+    <string name="swipeDownTutor">Проведите вниз, чтобы выбрать это слово</string>
+    <string name="swipeLeftTutor">Проведите влево для быстрого удаления</string>
+    <string name="swipeLength">Длина проведения по экрану</string>
+    <string name="syncNow">Синхрониз-ть</string>
+    <string name="syncToast">"Войдите, чтобы синхронизировать слова,
+темы и значки"</string>
+    <string name="sync_now_toast">Идет синхронизация…</string>
+    <string name="tabExtensions">РАСШИРЕНИЯ</string>
+    <string name="tabSize">РАЗМЕР</string>
+    <string name="tabTheme">ТЕМА</string>
+    <string name="tapNHoldDelay">Задержка касания с удержанием</string>
+    <string name="themeBuilder">Конструктор тем</string>
+    <string name="theme_share_text">Зацени мою пользовательскую тему для клавиатуры Fleksy!</string>
+    <string name="trial_expired">Срок вашей пробной версии Fleksy истек.</string>
+    <string name="trial_extended_notification_text">Приветственный подарок</string>
+    <string name="trial_extended_notification_title">Срок действия пробной версии продлен на 5 дней!</string>
+    <string name="tutor_beginHint">Коснитесь, чтобы начать</string>
+    <string name="tutor_changeUpHint">Дважды проведите вверх!</string>
+    <string name="tutor_change_large1">Неправильное слово?&lt;br /></string>
+    <string name="tutor_change_large2">"&lt;b>
+ &lt;font color='#34A0C2'>Проведите вниз,&lt;/font>&lt;/b> чтобы посмотреть 
+ варианты"</string>
+    <string name="tutor_change_title">Изменения</string>
+    <string name="tutor_change_watch1">"Неправильно? &lt;b>&lt;font color='#34A0C2'>
+Проведите вниз&lt;/font>&lt;/b>"</string>
+    <string name="tutor_change_watch2" />
+    <string name="tutor_defaultHint">Попробуйте!</string>
+    <string name="tutor_defaultName">Друг</string>
+    <string name="tutor_delete_large1">"&lt;b>&lt;font color='#34A0C2'>Проведите влево,&lt;/font>&lt;/b> чтобы удалить &lt;b>
+ &lt;font color='#34A0C2'>слова&lt;/font>&lt;/b>&lt;br />&lt;b>&lt;font color='#34A0C2'>Для символов —
+ &lt;/font>&lt;/b>&lt;b>&lt;font color='#34A0C2'>Backspace&lt;/font>&lt;/b>"</string>
+    <string name="tutor_delete_large2">&lt;br />Попробуйте очистить весь текст</string>
+    <string name="tutor_delete_title">Удалить</string>
+    <string name="tutor_delete_watch1">"&lt;b>&lt;font color='#34A0C2'>Проведите влево,&lt;/font>&lt;/b> чтобы &lt;b>
+ &lt;font color='#34A0C2'>удалить&lt;/font>&lt;/b>"</string>
+    <string name="tutor_delete_watch2">Попробуйте очистить весь текст</string>
+    <string name="tutor_dict_large1">"&lt;b>&lt;font color='#34A0C2'>Проведите вверх,&lt;/font>&lt;/b> чтобы отменить исправление
+ &lt;br />"</string>
+    <string name="tutor_dict_large2">"Повторите действие, чтобы &lt;b>&lt;font color='#34A0C2'>добавить&lt;/font>&lt;/b> или удалить слово в &lt;b>
+ &lt;font color='#34A0C2'>словаре&lt;/font>&lt;/b>"</string>
+    <string name="tutor_dict_title">Словарь</string>
+    <string name="tutor_dict_watch1">"&lt;b>&lt;font color='#34A0C2'>Проведите вверх,&lt;/font>&lt;/b> чтобы отменить исправление."</string>
+    <string name="tutor_dict_watch2">"Повторите действие, чтобы &lt;b>
+ &lt;font color='#34A0C2'>выучить&lt;/font>&lt;/b>"</string>
+    <string name="tutor_done">Готово</string>
+    <string name="tutor_finish_large1">Вы только что попробовали Fleksy!&lt;br /></string>
+    <string name="tutor_finish_large2">"Чтобы скрыть пробел, &lt;b>&lt;font color='#34A0C2'>
+ проведите двумя пальцами вниз&lt;/font>&lt;/b>&lt;br />"</string>
+    <string name="tutor_finish_title">"&lt;font color='#34A0C2'>Эксперт Fleksy!&lt;/font>"</string>
+    <string name="tutor_finish_watch1">"Вы только что попробовали &lt;b>&lt;font color='#34A0C2'>Fleksy!&lt;/font>&lt;/b>"</string>
+    <string name="tutor_finish_watch2">"Коснитесь &lt;b>&lt;font color='#34A0C2'>Главная,&lt;/font>&lt;/b> чтобы начать ввод!"</string>
+    <string name="tutor_hide_watch1">"&lt;b>&lt;font color='#34A0C2'>Проведите вниз&lt;/font>&lt;/b>&lt;b>&lt;font color='#34A0C2'>
+ двумя пальцами,&lt;/font>&lt;/b> чтобы скрыть"</string>
+    <string name="tutor_hide_watch2" />
+    <string name="tutor_intro_large1">"Я &lt;b>&lt;font color='#34A0C2'>Fleksy&lt;/font>&lt;/b>
+, ваш помощник по вводу.&lt;br />"</string>
+    <string name="tutor_intro_large2">"Не переживайте 
+ о точности,&lt;br />я &lt;b>&lt;font color='#34A0C2'>
+ прощаю ошибки&lt;/font>&lt;/b>"</string>
+    <string name="tutor_intro_title">Привет, %1$s!</string>
+    <string name="tutor_intro_watch1">"Привет! Я &lt;b>&lt;font color='#34A0C2'>
+ Fleksy&lt;/font>&lt;/b>, ваша клавиатура"</string>
+    <string name="tutor_intro_watch2" />
+    <string name="tutor_punct_large1">"&lt;b>&lt;font color='#34A0C2'>Еще раз нажмите пробел,&lt;/font>&lt;/b> чтобы поставить точку"</string>
+    <string name="tutor_punct_large2">&lt;br /></string>
+    <string name="tutor_punct_title">Пунктуация</string>
+    <string name="tutor_punct_watch1">"&lt;b>&lt;font color='#34A0C2'>Еще раз проведите вправо,&lt;/font>&lt;/b> чтобы &lt;b>
+ &lt;font color='#34A0C2'>поставить точку&lt;/font>&lt;/b>"</string>
+    <string name="tutor_punct_watch2" />
+    <string name="tutor_shift_watch1">"&lt;b>&lt;font color='#34A0C2'>Проведите вверх двумя пальцами,&lt;/font>&lt;/b>&lt;b>&lt;font color='#34A0C2'>
+ &lt;/font>&lt;/b>чтобы включить &lt;b>&lt;font color='#34A0C2'>верхний регистр&lt;/font>&lt;/b>"</string>
+    <string name="tutor_shift_watch2" />
+    <string name="tutor_space_large1">"Чтобы вставить пробел, &lt;b>&lt;font color='#34A0C2'>
+ проведите вправо&lt;/font>&lt;/b>&lt;br />"</string>
+    <string name="tutor_space_large2">"(или нажмите &lt;b>&lt;font color=
+ '#34A0C2'>Пробел&lt;/font>&lt;/b>)"</string>
+    <string name="tutor_space_title">Пробел</string>
+    <string name="tutor_space_watch1">"Чтобы поставить пробел, &lt;b>&lt;font color='#34A0C2'>проведите вправо&lt;/font>&lt;/b>"</string>
+    <string name="tutor_space_watch2" />
+    <string name="tutor_toggle_watch1">"&lt;b>&lt;font color='#34A0C2'>Касание двумя пальцами&lt;/font>&lt;/b> переключает &lt;b>
+ &lt;font color='#34A0C2'>символы&lt;/font>&lt;/b>"</string>
+    <string name="tutor_toggle_watch2" />
+    <string name="tutorial">Руководство</string>
+    <string name="tw__composer_hint">Что нового?</string>
+    <string name="tw__login_btn_txt">Войти с учётной записью Твиттера</string>
+    <string name="tw__max_tweet_chars">140</string>
+    <string name="tw__post_tweet">Твитнуть</string>
+    <string name="twitter_preference_title">Twitter</string>
+    <string name="typingEff">Эффективность набора</string>
+    <string name="typingSounds">Звуки ввода</string>
+    <string name="typingStrokes">Сэкономлено нажатий</string>
+    <string name="typingTypos">Исправлено опечаток</string>
+    <string name="underDev">"уже в разработке!
+Языковые версии, которые набрали больше всего голосов, выйдут быстрее!"</string>
+    <string name="undoBtn">ОТМЕНА</string>
+    <string name="unlockForFree">Откройте Fleksy прямо сейчас!</string>
+    <string name="unlockThemesSlotsFree">Откройте 10 тем и 3 слота</string>
+    <string name="unpacking_theme">Распаковка темы</string>
+    <string name="update_to_keyboard_rewards_confirmation_share_button">РАССКАЗАТЬ ДРУЗЬЯМ</string>
+    <string name="update_to_keyboard_rewards_confirmation_share_text">Пришло время узнать, почему @fleksy — моя любимая клавиатура! Теперь ее можно скачать БЕСПЛАТНО! http://fleksy.com/free</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_body">Приложение Fleksy теперь бесплатное! В благодарность за вашу поддержку мы предлагаем вам пакет и значок Executive Producer БЕСПЛАТНО. Подарок стоимостью в $8!</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_body_partner">Спасибо, что установили Fleksy на свое устройство %1$s! Предлагаем вам 19 дополнительных тем БЕСПЛАТНО. Подарок стоимостью в $15!</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_partner_title">ПОДАРОК на $15!</string>
+    <string name="update_to_keyboard_rewards_confirmation_text_title">ПОДАРОК на $8!</string>
+    <string name="update_to_keyboard_rewards_confirmation_unlock_button">ПРЕВОСХОДНО!</string>
+    <string name="upgradeBtn">ОБНОВИТЬ</string>
+    <string name="upgrade_free">Бесплатное обновление</string>
+    <string name="upgrade_no">Позже</string>
+    <string name="upgrade_now">&lt;br/>Перейти на неограниченную версию&lt;br/>Приятного печатания!&lt;br/></string>
+    <string name="upgrade_yes">Обновить</string>
+    <string name="user_dictionary_preference_title">Устройство</string>
+    <string name="v7_preference_off">ВЫКЛ.</string>
+    <string name="v7_preference_on">ВКЛ.</string>
+    <string name="verNumber">version %1$s</string>
+    <string name="voiceFeedback">Речевая обратная связь</string>
+    <string name="voteForLang">Проголосовать за</string>
+    <string name="wallet_buy_button_place_holder">Купить через Google</string>
+    <string name="weHaveExpired">Срок действия пробной версии Fleksy истек</string>
+    <string name="web_store_string_extensions_activation_limit_message">Не удалось активировать дополнительные копии этого расширения.</string>
+    <string name="web_store_string_extensions_add_extension_button">Добавить</string>
+    <string name="web_store_string_extensions_extensions_full_message">Все места заняты. Удалите расширение, чтобы освободить место.</string>
+    <string name="web_store_string_extensions_remove_extension_button">Удалить</string>
+    <string name="web_store_string_extensions_setup_extension_button">Настройка</string>
+    <string name="web_store_string_extensions_tutorial_dismiss_button">Понятно</string>
+    <string name="web_store_string_extensions_tutorial_text">Перетаскивайте карточки расширений, чтобы добавлять и удалять нужные функции. <b>Коснитесь карточки, чтобы просмотреть подробные сведения</b>.</string>
+    <string name="web_store_string_extensions_tutorial_title">Расширения</string>
+    <string name="web_store_string_extensions_tweet_button">Запросить другие расширения</string>
+    <string name="web_store_string_extensions_tweet_text">Обожаю свою клавиатуру @Fleksy! Хочу посмотреть еще больше расширений #FleksyExtensions! https://fleksy.io/DtVPWT4SkL</string>
+    <string name="web_store_string_size_Large">Большая</string>
+    <string name="web_store_string_size_Original">Оригинал</string>
+    <string name="web_store_string_size_Small">Маленькая</string>
+    <string name="web_store_string_size_Tiny">Очень маленькая</string>
+    <string name="web_store_string_size_minimal">Минимальная</string>
+    <string name="web_store_string_size_spacebar">Пробел</string>
+    <string name="web_store_string_themes_bundle_buy_button">КУПИТЬ</string>
+    <string name="web_store_string_themes_free_button">БЕСПЛАТНО</string>
+    <string name="web_store_string_themes_free_theme_callout">Выберите бесплатную тему</string>
+    <string name="web_store_string_themes_free_theme_unlock" formatted="false">Откройте тему %theme_name%</string>
+    <string name="web_store_string_themes_tweet_button">Запросить другие темы</string>
+    <string name="web_store_string_themes_tweet_text">Обожаю свою клавиатуру @Fleksy! Хочу посмотреть еще больше тем #FleksyThemes! https://fleksy.io/DtVPWT4SkL</string>
+    <string name="web_store_string_themes_unlock_label">Открыть</string>
+    <string name="web_store_string_themes_upgrade">ОБНОВИТЬ</string>
+    <string name="welcome_activity_button">Попробуй Fleksy</string>
+    <string name="welcome_activity_label">Добро пожаловать!</string>
+    <string name="welcome_activity_sublabel">Вы можете начать использовать Fleksy в любом приложении</string>
+    <string name="worksOnlyOn4_0">Fleksy подходит только для устройств Android 4.0+</string>
+</resources>

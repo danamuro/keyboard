@@ -1,0 +1,143 @@
+{
+  "extensions": [
+    {
+      "key": "extension_key_highlights",
+      "title": "extension_key_highlights_title",
+      "description": "extension_key_highlights_description",
+      "design": {
+        "icon": "",
+        "icon_class": "icon_ext_highlights3",
+        "color": "#4dd0e1"
+      },
+      "bar": true,
+      "public": true,
+      "slot_cost": 2,
+      "isPinned": true
+    },
+    {
+      "key": "extension_key_numbers",
+      "title": "extension_key_numbers_title",
+      "description": "extension_key_numbers_description",
+      "design": {
+        "icon": "",
+        "icon_class": "icon_numbers",
+        "color": "#00CCB2"
+      },
+      "bar": true,
+      "slot_cost": 1
+    },
+    {
+      "key": "extension_key_launcher",
+      "title": "extension_key_launcher_title",
+      "description": "extension_key_launcher_description",
+      "design": {
+        "icon": "",
+        "icon_class": "icon_done2",
+        "color": "#F46321"
+      },
+      "bar": true,
+      "slot_cost": 1,
+      "allows_multiples": true
+    },
+    {
+      "key": "extension_key_hotkeys",
+      "title": "extension_key_hotkeys_title",
+      "description": "extension_key_hotkeys_description",
+      "design": {
+        "icon": "",
+        "icon_class": "icon_hot",
+        "color": "#FFAF00"
+      },
+      "bar": true,
+      "slot_cost": 1,
+      "settings": true,
+      "allows_multiples": true
+    },
+    {
+      "key": "extension_key_shortcuts",
+      "title": "extension_key_shortcuts_title",
+      "description": "extension_key_shortcuts_description",
+      "design": {
+        "icon": "",
+        "icon_class": "icon_ext_shortcuts",
+        "color": "#89D8DD"
+      },
+      "bar": false,
+      "slot_cost": 1,
+      "settings": true
+    },
+    {
+      "key": "extension_key_rainbow",
+      "title": "extension_key_rainbow_title",
+      "description": "extension_key_rainbow_description",
+      "design": {
+        "icon": "",
+        "icon_class": "icon_ext_rainbow",
+        "color": "#322659"
+      },
+      "bar": false,
+      "slot_cost": 1
+    },
+    {
+      "key": "extension_key_editor",
+      "title": "extension_key_editor_title",
+      "description": "extension_key_editor_description",
+      "design": {
+        "icon": "",
+        "icon_class": "icon_ext_editor",
+        "color": "#96ED7C"
+      },
+      "bar": true,
+      "slot_cost": 1
+    },
+    {
+      "key": "extension_key_invisible",
+      "title": "extension_key_invisible_title",
+      "description": "extension_key_invisible_description",
+      "design": {
+        "icon": "",
+        "icon_class": "icon_ext_invisible",
+        "color": "#626262"
+      },
+      "bar": false,
+      "slot_cost": 1
+    },
+    {
+      "key": "extension_key_heartpops",
+      "title": "extension_key_heartpops_title",
+      "description": "extension_key_heartpops_description",
+      "design": {
+        "icon": "",
+        "icon_class": "icon_heart_pop",
+        "color": "#FF6DA8"
+      },
+      "bar": false,
+      "slot_cost": 1
+    },
+    {
+      "key": "extension_key_popcolor",
+      "title": "extension_key_popcolor_title",
+      "description": "extension_key_popcolor_description",
+      "design": {
+        "icon": "",
+        "icon_class": "icon_color_pops",
+        "color": "#F44966"
+      },
+      "bar": false,
+      "slot_cost": 1,
+      "settings": true
+    },
+    {
+      "key": "extension_key_fireworks",
+      "title": "extension_key_fireworks_title",
+      "description": "extension_key_fireworks_description",
+      "design": {
+        "icon": "",
+        "icon_class": "icon_fireworks_05",
+        "color": "#B579BF"
+      },
+      "bar": false,
+      "slot_cost": 1
+    }
+  ]
+}

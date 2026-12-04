@@ -1,0 +1,20 @@
+<li class="dragend-page">
+	<div class="controls">
+		<div class="background-stops">
+			<% if ( theme.background && theme.background.gradient ) { %>
+			<% for ( var i = 0; i < theme.background.gradient.length; i++ ) { %>
+			<div class="control-wrap">
+				<div class="control control-picker" data-action="backgroundColor">
+					<p class="control-name">Background Color</p>
+
+					<span class="control-color" style="background-color: <%= tinycolor(theme.background.gradient[i]).toRgbString() %>"></span>
+				</div>
+				<span class="control-remove">&times;</span>
+			</div>
+		<% } %>
+		<% } %>
+		</div>
+
+		<a class="btn add-background-color" href="#">Add Background Color</a>
+	</div>
+</li>

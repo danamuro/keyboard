@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<input-method android:icon="@mipmap/fleksy_icon" android:isDefault="true" android:settingsActivity="com.syntellia.fleksy.settings.activities.MainActivity"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <subtype android:label="@string/label_subtype_generic" android:imeSubtypeMode="keyboard" android:imeSubtypeExtraValue="EmojiCapable,AsciiCapable,TrySuppressingImeSwitcher" android:overridesImplicitlyEnabledSubtype="true" />
+    <subtype android:imeSubtypeLocale="en_US" android:imeSubtypeMode="keyboard" android:imeSubtypeExtraValue="AsciiCapable" android:isAsciiCapable="true" />
+</input-method>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/search_pop_1" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" layout="@layout/search_pop" />
+    <include android:id="@id/search_pop_2" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" layout="@layout/search_pop" />
+    <include android:id="@id/search_pop_3" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" layout="@layout/search_pop" />
+    <include android:id="@id/search_pop_4" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" layout="@layout/search_pop" />
+</LinearLayout>

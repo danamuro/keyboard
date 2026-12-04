@@ -1,0 +1,855 @@
+{
+  "inventory": [
+    {
+      "key": "bundle0018",
+      "name": "Executive Producer +3 Slots",
+      "kind_of_box": "theme bundle",
+      "price": "free",
+      "unlocks_keys": [
+        "bundle0017",
+        "bundle0016",
+        "bundle0015",
+        "slot0021",
+        "slot0022",
+        "slot0023"
+      ],
+      "design": {
+        "background": "#FFddf2f3",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "unlock greatness.",
+          "text_color": "#404040"
+        },
+        "image": "file://previews/executive-producer.png",
+        "discount": {
+          "text": "<s> $8 </s> FREE",
+          "text_color": "#FFFFFF",
+          "background": "#e74c3c"
+        }
+      }
+    },
+    {
+      "key": "bundle0041",
+      "name": "Fleksy Geometry",
+      "kind_of_box": "theme bundle",
+      "price": "free",
+      "unlocks_keys": [
+        "FG01",
+        "FG02",
+        "FG03",
+        "FG04"
+      ],
+      "design": {
+        "background": "#FF8eec8c",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "unlock Fleksy Geometry",
+          "text_color": "#8eec8c"
+        },
+        "image": "file://previews/fg_shapes_background.png"
+      }
+    },
+    {
+      "key": "bundle0042",
+      "name": "Fleksy Plain",
+      "kind_of_box": "theme bundle",
+      "price": "free",
+      "unlocks_keys": [
+        "FP01",
+        "FP02",
+        "FP03",
+        "FP04",
+        "FP05"
+      ],
+      "design": {
+        "background": "#FF14a2aa",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "unlock Fleksy Plain",
+          "text_color": "#14a2aa"
+        }
+      }
+    },
+    {
+      "key": "bundle0091",
+      "name": "Valentine's day",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "VAL01",
+        "VAL02",
+        "VAL04",
+        "VAL05",
+        "VAL03"
+      ],
+      "design": {
+        "background": "#FFb3e5fc",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "unlock Love",
+          "text_color": "#3d6283"
+        },
+        "image": "file://previews/valentines2016.png"
+      }
+    },
+    {
+      "key": "bundle0092",
+      "name": "Winter sports",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "WS01",
+        "WS02",
+        "WS03"
+      ],
+      "design": {
+        "background": "#FFb3e5fc",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "unlock Love",
+          "text_color": "#3d6283"
+        },
+        "image": "file://previews/xmas6.png"
+      }
+    },
+    {
+      "key": "bundle0022",
+      "name": "Community (Limited Edition)",
+      "kind_of_box": "theme bundle",
+      "price": "free",
+      "unlocks_keys": [
+        "True Material Dark",
+        "Stardust",
+        "Hexsy",
+        "Shine",
+        "Playful"
+      ],
+      "design": {
+        "background": "#FFddf2f3",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "unlock greatness.",
+          "text_color": "#404040"
+        },
+        "image": "file://previews/hexsy.png"
+      }
+    },
+    {
+      "key": "bundle0090",
+      "name": "Festive Winter 2017",
+      "kind_of_box": "theme bundle",
+      "price": "free",
+      "unlocks_keys": [
+        "Xmas1",
+        "Xmas2",
+        "Xmas3",
+        "Xmas4",
+        "Xmas5"
+      ],
+      "design": {
+        "background": "#80CFD8DC",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "Unlock themes",
+          "text_color": "#404040"
+        },
+        "image": "file://previews/xmas6.png"
+      }
+    },
+    {
+      "key": "bundle0024",
+      "name": "Festive Winter",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Snowman",
+        "Rudolf",
+        "Fireworks"
+      ],
+      "design": {
+        "background": "#FFb3e5fc",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "unlock Cheer",
+          "text_color": "#404040"
+        },
+        "image": "file://previews/winter-festive.png"
+      }
+    },
+    {
+      "key": "bundle0025",
+      "name": "Valentine's 2016",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "TValentine",
+        "Valentine"
+      ],
+      "design": {
+        "background": "#FFb3e5fc",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "unlock Love",
+          "text_color": "#3d6283"
+        },
+        "image": "file://previews/valentines2016.png"
+      }
+    },
+    {
+      "key": "bundle0017",
+      "name": "Shards",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Prism",
+        "Cracked"
+      ],
+      "design": {
+        "background": "#FFfab69a",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "unlock Shards pack",
+          "text_color": "#404040"
+        }
+      }
+    },
+    {
+      "key": "bundle0016",
+      "name": "Arcade",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Outrun",
+        "Grid",
+        "Material Dream"
+      ],
+      "design": {
+        "background": "#FFaf376d",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "unlock Arcade pack",
+          "text_color": "#404040"
+        }
+      }
+    },
+    {
+      "key": "bundle0015",
+      "name": "Pastel",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Material Purple",
+        "Earth Brown",
+        "Pastel Pink",
+        "Yellow Flower",
+        "Paper Blue"
+      ],
+      "design": {
+        "background": "#FFe7d7ce",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "unlock Pastel pack",
+          "text_color": "#404040"
+        }
+      }
+    },
+    {
+      "key": "bundle0014",
+      "name": "Timelapse",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Colorwheel",
+        "Pinwheel"
+      ],
+      "design": {
+        "background": "#80CFD8DC",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "unlock themes",
+          "text_color": "#404040"
+        },
+        "image": "file://previews/timelapse.png"
+      }
+    },
+    {
+      "key": "bundle0013",
+      "name": "Luck of the Irish",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Shamrock",
+        "Rainbow Mist"
+      ],
+      "design": {
+        "background": "#4D0e7b00",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "unlock themes",
+          "text_color": "#404040"
+        }
+      }
+    },
+    {
+      "key": "bundle0004",
+      "name": "Chameleon",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Chameleon"
+      ],
+      "design": {
+        "background": "#CC78909c",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "Changes color to match app!",
+          "text_color": "#404040"
+        }
+      }
+    },
+    {
+      "key": "bundle0009",
+      "name": "Material",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Material Dark",
+        "Material Light",
+        "Material Teal",
+        "Material Dream",
+        "Material Purple"
+      ],
+      "design": {
+        "background": "#804DB6AC",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "Unlock themes",
+          "text_color": "#404040"
+        }
+      }
+    },
+    {
+      "key": "bundle0008",
+      "name": "Vibrant",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Blue Journey",
+        "Emerald",
+        "Candyland",
+        "Spring"
+      ],
+      "design": {
+        "background": "#80BBDEFB",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "Unlock themes",
+          "text_color": "#404040"
+        }
+      }
+    },
+    {
+      "key": "bundle0000",
+      "name": "Modern",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Purple Haze",
+        "Liquid Sky",
+        "Sun Kiss",
+        "Blood Red"
+      ],
+      "design": {
+        "background": "#809575CD",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "Unlock themes",
+          "text_color": "#404040"
+        }
+      }
+    },
+    {
+      "key": "bundle0011",
+      "name": "True B&W",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "True Black",
+        "Meizu White"
+      ],
+      "design": {
+        "background": "#80CFD8DC",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "Unlock themes",
+          "text_color": "#404040"
+        }
+      }
+    },
+    {
+      "key": "bundle0019",
+      "name": "Finding Nemo",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Finding Nemo"
+      ],
+      "discount": {
+        "text": "NEW!",
+        "text_color": "#FFFFFF",
+        "background": "#e74c3c"
+      },
+      "branded_info": {
+        "brand_id": "Disney",
+        "customer_facing_name": "Finding Nemo",
+        "id": "findingnemo_001",
+        "price_in_currency": 1.99,
+        "currency_code": "USD"
+      }
+    },
+    {
+      "key": "bundle0020",
+      "name": "Big Hero 6",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Big Hero 6"
+      ],
+      "discount": {
+        "text": "NEW!",
+        "text_color": "#FFFFFF",
+        "background": "#e74c3c"
+      },
+      "branded_info": {
+        "brand_id": "Disney",
+        "customer_facing_name": "Big Hero 6",
+        "id": "bighero6_001",
+        "price_in_currency": 1.99,
+        "currency_code": "USD"
+      }
+    },
+    {
+      "key": "bundle0021",
+      "name": "Om Nom",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Om Nom"
+      ],
+      "discount": {
+        "text": "NEW!",
+        "text_color": "#FFFFFF",
+        "background": "#e74c3c"
+      },
+      "branded_info": {
+        "brand_id": "Cut the Rope",
+        "customer_facing_name": "Om Nom",
+        "id": "omnom_001",
+        "price_in_currency": 0.99,
+        "currency_code": "USD"
+      }
+    },
+    {
+      "key": "bundle0001",
+      "name": "Frozen",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Frozen1",
+        "Frozen2"
+      ],
+      "discount": {
+        "text": "NEW!",
+        "text_color": "#FFFFFF",
+        "background": "#e74c3c"
+      },
+      "branded_info": {
+        "brand_id": "Disney",
+        "customer_facing_name": "Frozen",
+        "id": "frozen_001",
+        "price_in_currency": 3.99,
+        "currency_code": "USD"
+      }
+    },
+    {
+      "key": "bundle0012",
+      "name": "Let it go!",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Frozen2"
+      ],
+      "discount": {
+        "text": "NEW!",
+        "text_color": "#FFFFFF",
+        "background": "#e74c3c"
+      },
+      "branded_info": {
+        "brand_id": "Disney",
+        "customer_facing_name": "Let it go!",
+        "id": "frozen_002",
+        "price_in_currency": 1.99,
+        "currency_code": "USD"
+      }
+    },
+    {
+      "key": "bundle0002",
+      "name": "Mockingjay",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "HungerGames1"
+      ],
+      "discount": {
+        "text": "NEW!",
+        "text_color": "#FFFFFF",
+        "background": "#e74c3c"
+      },
+      "branded_info": {
+        "brand_id": "lionsGate",
+        "customer_facing_name": "Mockingjay",
+        "id": "hungerGames_003",
+        "price_in_currency": 1.99,
+        "currency_code": "USD"
+      }
+    },
+    {
+      "key": "bundle0010",
+      "name": "Katniss Everdeen",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "HungerGames3"
+      ],
+      "discount": {
+        "text": "NEW!",
+        "text_color": "#FFFFFF",
+        "background": "#e74c3c"
+      },
+      "branded_info": {
+        "brand_id": "lionsGate",
+        "customer_facing_name": "Katniss Everdeen",
+        "id": "hungerGames_001",
+        "price_in_currency": 1.99,
+        "currency_code": "USD"
+      }
+    },
+    {
+      "key": "bundle0003",
+      "name": "Snoopy",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Peanuts1",
+        "Peanuts2"
+      ],
+      "discount": {
+        "text": "NEW!",
+        "text_color": "#FFFFFF",
+        "background": "#e74c3c"
+      },
+      "branded_info": {
+        "brand_id": "Peanuts",
+        "customer_facing_name": "Snoopy",
+        "id": "Snoopy_01",
+        "price_in_currency": 1.99,
+        "currency_code": "USD"
+      }
+    },
+    {
+      "key": "bundle0005",
+      "name": "Gold",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Gold Member"
+      ],
+      "design": {
+        "background": "#80e3cb95",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "The legendary Gold theme",
+          "text_color": "#404040"
+        }
+      }
+    },
+    {
+      "key": "bundle0006",
+      "name": "Classic Dark",
+      "kind_of_box": "theme bundle",
+      "price": "free",
+      "unlocks_keys": [
+        "Darkside",
+        "Blueberry",
+        "Forrest Green"
+      ],
+      "design": {
+        "background": "#80CFD8DC",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "Unlock themes",
+          "text_color": "#404040"
+        }
+      }
+    },
+    {
+      "key": "bundle0007",
+      "name": "Classic Light",
+      "kind_of_box": "theme bundle",
+      "price": "free",
+      "unlocks_keys": [
+        "Teal Dream",
+        "Red Snapper",
+        "Lightside"
+      ],
+      "design": {
+        "background": "#80CFD8DC",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "Unlock themes",
+          "text_color": "#404040"
+        }
+      }
+    },
+    {
+      "key": "theme1",
+      "name": "Liquid Sky",
+      "kind_of_box": "theme",
+      "type": "theme",
+      "unlocks_keys": [
+        "Liquid Sky",
+        "bundle_themes_premium"
+      ]
+    },
+    {
+      "key": "theme2",
+      "name": "Deep Blue",
+      "kind_of_box": "theme",
+      "unlocks_keys": [
+        "Deep Blue",
+        "bundle_themes_premium"
+      ]
+    },
+    {
+      "key": "theme3",
+      "name": "Hot Pink",
+      "kind_of_box": "theme",
+      "unlocks_keys": [
+        "Hot Pink",
+        "bundle_themes_premium"
+      ]
+    },
+    {
+      "key": "theme4",
+      "name": "Purple Haze",
+      "kind_of_box": "theme",
+      "unlocks_keys": [
+        "Purple Haze",
+        "bundle_themes_premium"
+      ]
+    },
+    {
+      "key": "theme5",
+      "name": "New Light",
+      "kind_of_box": "theme",
+      "unlocks_keys": [
+        "New Light",
+        "bundle_themes_premium"
+      ]
+    },
+    {
+      "key": "theme6",
+      "name": "Key Lime",
+      "kind_of_box": "theme",
+      "unlocks_keys": [
+        "Key Lime",
+        "bundle_themes_premium"
+      ]
+    },
+    {
+      "key": "theme7",
+      "name": "Sun Kiss",
+      "kind_of_box": "theme",
+      "unlocks_keys": [
+        "Sun Kiss",
+        "bundle_themes_premium"
+      ]
+    },
+    {
+      "key": "theme8",
+      "name": "Sunflower",
+      "kind_of_box": "theme",
+      "unlocks_keys": [
+        "Sunflower",
+        "bundle_themes_premium"
+      ]
+    },
+    {
+      "key": "theme9",
+      "name": "Blood Red",
+      "kind_of_box": "theme",
+      "unlocks_keys": [
+        "Blood Red",
+        "bundle_themes_premium"
+      ]
+    },
+    {
+      "key": "theme10",
+      "name": "True Black",
+      "kind_of_box": "theme",
+      "unlocks_keys": [
+        "True Black",
+        "bundle_themes_premium"
+      ]
+    },
+    {
+      "key": "fleksy",
+      "name": "Fleksy",
+      "kind_of_box": "application",
+      "unlocks_keys": [
+        "purchasedFleksy",
+        "Gold Member"
+      ]
+    },
+    {
+      "key": "bundle_themes_premium",
+      "name": "10 Premium Themes",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "True Black",
+        "Blood Red",
+        "Sunflower",
+        "Sun Kiss",
+        "Key Lime",
+        "New Light",
+        "Purple Haze",
+        "Hot Pink",
+        "Deep Blue",
+        "Liquid Sky"
+      ]
+    },
+    {
+      "key": "meizu",
+      "name": "Meizu",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Meizu White"
+      ]
+    },
+    {
+      "key": "slot0001",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0002",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0003",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0004",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0005",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0006",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0007",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0008",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0009",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0010",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0011",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0012",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0013",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0014",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0015",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0016",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0017",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0018",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0019",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0020",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0021",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0022",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    },
+    {
+      "key": "slot0023",
+      "name": "Extension Slot",
+      "kind_of_box": "extension slot",
+      "unlocks_keys": []
+    }
+  ]
+}

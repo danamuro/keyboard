@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordinator" android:background="@color/flwhite_true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.legacy.widget.Space android:id="@id/coordinator_space" android:layout_width="match_parent" android:layout_height="0.0dp" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler" android:paddingLeft="@dimen/settings_padding" android:paddingRight="@dimen/settings_padding" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <com.google.android.material.appbar.AppBarLayout android:id="@id/appbar" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:layout_width="match_parent" android:layout_height="?actionBarSize" />
+            <FrameLayout android:id="@id/toolbar_content" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </com.google.android.material.appbar.AppBarLayout>
+        <FrameLayout android:layout_gravity="bottom" android:id="@id/extra_bar" android:background="@color/flwhite_true" android:visibility="gone" android:layout_width="match_parent" android:layout_height="?actionBarSize">
+            <TextView android:gravity="center" android:id="@id/extra_text" android:background="@null" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="@dimen/abc_edit_text_inset_horizontal_material" />
+        </FrameLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</RelativeLayout>

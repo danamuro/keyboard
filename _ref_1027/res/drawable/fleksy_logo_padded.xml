@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list android:paddingLeft="@dimen/fleksy_logo_search_padding" android:paddingTop="@dimen/fleksy_logo_search_padding" android:paddingRight="@dimen/fleksy_logo_search_padding" android:paddingBottom="@dimen/fleksy_logo_search_padding"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <bitmap android:src="@drawable/fleksy_logo" />
+    </item>
+</layer-list>

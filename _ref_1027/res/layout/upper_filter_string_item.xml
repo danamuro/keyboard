@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.emoji.widget.EmojiTextView android:textSize="11.0sp" android:textColor="@color/filter_not_selected" android:gravity="center" android:layout_gravity="center" android:id="@id/label" android:background="@drawable/upper_filter_string_background" android:layout_width="wrap_content" android:layout_height="@dimen/filter_string_height" android:layout_marginLeft="@dimen/app_filter_label_space" android:layout_marginRight="@dimen/app_filter_label_space" android:textAllCaps="true" android:fontFamily="@font/fakt_pro_semi"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

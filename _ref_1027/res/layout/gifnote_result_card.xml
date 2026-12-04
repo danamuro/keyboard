@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/gifnote_container" android:layout_width="wrap_content" android:layout_height="match_parent" app:cardCornerRadius="@dimen/card_radius_large"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <co.thingthing.framework.ui.FixedHeightImageView android:id="@id/gifnote_gif" android:layout_width="wrap_content" android:layout_height="match_parent" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+    <ImageView android:layout_gravity="center" android:id="@id/gifnote_gifball" android:visibility="gone" android:layout_width="@dimen/progress_size" android:layout_height="@dimen/progress_size" android:src="@drawable/fleksyball" />
+    <TextView android:textColor="@color/white" android:ellipsize="marquee" android:layout_gravity="bottom" android:id="@id/gifnote_lyrics" android:background="@color/outer_space" android:padding="@dimen/spacing_xx_small" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollHorizontally="true" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" />
+</androidx.cardview.widget.CardView>
