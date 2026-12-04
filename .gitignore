@@ -1,5 +1,4 @@
-# Compilados locales
-dist/*.apk
+# Firmas temporales
 *.idsig
 
 # Temporales de trabajo / comparación
