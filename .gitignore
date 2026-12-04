@@ -3,5 +3,4 @@ dist/*.apk
 *.idsig
 
 # Temporales de trabajo / comparación
-tmp/
 _ref_*/
