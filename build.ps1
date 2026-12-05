@@ -14,7 +14,7 @@ if ($LASTEXITCODE -ne 0) {
 }
 
 Write-Host "[2/2] Firmando APK con uber-apk-signer..." -ForegroundColor Cyan
-java -jar tools\uber-apk-signer.jar -a $unsignedApk --overwrite --allowResign
+java -jar tools\uber-apk-signer.jar -a $unsignedApk --ks tools\debug.keystore --ksAlias androiddebugkey --ksPass android --ksKeyPass android --overwrite --allowResign
 if ($LASTEXITCODE -ne 0) {
     Write-Error "Error al firmar el APK."
     exit 1

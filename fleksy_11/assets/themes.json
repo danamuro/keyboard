@@ -728,23 +728,22 @@
     "color": "red",
     "style": "colorchanging",
     "colors": {
-      "homerow": "#18404040",
+      "homerow": "#18000000",
       "outer_btn": "#73F5F5F5",
       "inner_btn": "#00000000",
       "press_btn": "#73666666",
       "shade_btn": "#00666666",
-      "letters": "#404040",
+      "letters": "#000000",
       "tile": "#F5F5F5",
-      "dimmed": "#80404040",
-      "candy": "#80404040",
-      "candyfocus": "#404040",
+      "dimmed": "#80000000",
+      "candy": "#80000000",
+      "candyfocus": "#000000",
       "swipe": "#1d888888",
       "swipe_caps": "#1d888888"
     },
     "background": {
       "gradient": [
-        "#405555",
-        "#555555"
+        "#000000"
       ]
     }
   },
@@ -770,8 +769,7 @@
     },
     "background": {
       "gradient": [
-        "#555555",
-        "#555555"
+        "#FFFFFF"
       ]
     }
   },

@@ -250,12 +250,12 @@
     .line 72
     invoke-virtual {p1}, Lcom/syntellia/fleksy/hostpage/themes/models/CategoryViewModel;->getName()Ljava/lang/String;
 
-    .line 73
-    .line 74
-    .line 75
     move-result-object v1
 
-    .line 76
+    invoke-static {v1}, Lcom/syntellia/fleksy/hostpage/themes/ThemeLocaleHelper;->translate(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 77
@@ -437,10 +437,35 @@
     .line 167
     invoke-static {v0}, Landroid/graphics/BitmapFactory;->decodeFile(Ljava/lang/String;)Landroid/graphics/Bitmap;
 
-    .line 168
-    .line 169
-    .line 170
     move-result-object v0
+
+    if-nez v0, :cond_cat_done
+
+    :try_start_0
+    iget-object v2, p0, Lcom/syntellia/fleksy/hostpage/themes/gallery/viewholder/CategoryViewHolder;->holder:Landroid/view/View;
+
+    invoke-virtual {v2}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v1}, Landroid/content/res/AssetManager;->open(Ljava/lang/String;)Ljava/io/InputStream;
+
+    move-result-object v2
+
+    invoke-static {v2}, Landroid/graphics/BitmapFactory;->decodeStream(Ljava/io/InputStream;)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+
+    invoke-virtual {v2}, Ljava/io/InputStream;->close()V
+    :try_end_0
+    .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_cat_done
 
     .line 171
     iget-object v1, p0, Lcom/syntellia/fleksy/hostpage/themes/gallery/viewholder/CategoryViewHolder;->holder:Landroid/view/View;

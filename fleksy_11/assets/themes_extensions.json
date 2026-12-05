@@ -92,14 +92,5 @@
       ]
     }
   },
-  "pack_previews": {
-    "bundle0051": "previews/artist_mariapicasso.png",
-    "bundle0040": "previews/artist_mariapicasso.png",
-    "bundle0043": "previews/artist_mariapicasso.png",
-    "bundle0052": "previews/artist_daviddura.png",
-    "bundle0044": "previews/artist_daviddura.png",
-    "bundle0050": "previews/artist_maruceballos.png",
-    "bundle0046": "previews/artist_theomass.png",
-    "bundle0045": "previews/artist_cynthiaorensztajn.png"
-  }
+  "pack_previews": {}
 }

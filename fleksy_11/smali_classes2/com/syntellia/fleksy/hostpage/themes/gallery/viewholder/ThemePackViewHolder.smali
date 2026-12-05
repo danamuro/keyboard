@@ -781,12 +781,12 @@
     .line 16
     invoke-virtual {p1}, Lcom/syntellia/fleksy/hostpage/themes/models/PackViewModel;->getName()Ljava/lang/String;
 
-    .line 17
-    .line 18
-    .line 19
     move-result-object v1
 
-    .line 20
+    invoke-static {v1}, Lcom/syntellia/fleksy/hostpage/themes/ThemeLocaleHelper;->translate(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 21

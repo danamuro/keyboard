@@ -276,12 +276,61 @@
 .method public final getThemePurchasedTime(Ljava/lang/String;)Ljava/lang/Long;
     .locals 3
 
-    .line 1
     const-string v0, "themeKey"
 
-    .line 2
-    .line 3
     invoke-static {p1, v0}, Lkotlin/jvm/internal/j;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "Chameleon"
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const-wide v0, 0x7fffffffffffffffL
+
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_0
+    const-string v0, "Colorwheel"
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    const-wide v0, 0x7ffffffffffffffeL
+
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_1
+    const-string v0, "Pinwheel"
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    const-wide v0, 0x7ffffffffffffffdL
+
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_2
 
     .line 4
     .line 5
@@ -483,7 +532,7 @@
 .end method
 
 .method public final getUnlockedThemeIds()Ljava/util/List;
-    .locals 5
+    .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -493,367 +542,38 @@
         }
     .end annotation
 
-    .line 1
     iget-object v0, p0, Lcom/syntellia/fleksy/hostpage/themes/ThemesStorage;->themesProvider:Lcom/syntellia/fleksy/hostpage/themes/ThemesProvider;
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Lcom/syntellia/fleksy/hostpage/themes/ThemesProvider;->getPacks()Ljava/util/Map;
+    invoke-virtual {v0}, Lcom/syntellia/fleksy/hostpage/themes/ThemesProvider;->getThemesPreviews()Ljava/util/Map;
 
-    .line 4
-    .line 5
-    .line 6
     move-result-object v0
 
-    .line 7
-    if-nez v0, :cond_0
+    if-eqz v0, :cond_0
 
-    .line 8
-    .line 9
-    sget-object v0, Li7/o;->f:Li7/o;
+    invoke-interface {v0}, Ljava/util/Map;->keySet()Ljava/util/Set;
 
-    .line 10
-    .line 11
-    return-object v0
-
-    .line 12
-    :cond_0
-    invoke-virtual {p0}, Lcom/syntellia/fleksy/hostpage/themes/ThemesStorage;->getUnlockedPacksIds()Ljava/util/List;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object v1
-
-    .line 16
-    new-instance v2, Ljava/util/LinkedHashMap;
-
-    .line 17
-    .line 18
-    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
-
-    .line 19
-    .line 20
-    .line 21
-    invoke-interface {v0}, Ljava/util/Map;->entrySet()Ljava/util/Set;
-
-    .line 22
-    .line 23
-    .line 24
     move-result-object v0
 
-    .line 25
-    invoke-interface {v0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+    if-eqz v0, :cond_0
 
-    .line 26
-    .line 27
-    .line 28
-    move-result-object v0
-
-    .line 29
-    :cond_1
-    :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 30
-    .line 31
-    .line 32
-    move-result v3
-
-    .line 33
-    if-eqz v3, :cond_3
-
-    .line 34
-    .line 35
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object v3
-
-    .line 39
-    check-cast v3, Ljava/util/Map$Entry;
-
-    .line 40
-    .line 41
-    invoke-interface {v3}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object v4
-
-    .line 45
-    check-cast v4, Lcom/syntellia/fleksy/hostpage/themes/models/PackViewModel;
-
-    .line 46
-    .line 47
-    if-eqz v1, :cond_2
-
-    .line 48
-    .line 49
-    invoke-virtual {v4}, Lcom/syntellia/fleksy/hostpage/themes/models/PackViewModel;->getId()Ljava/lang/String;
-
-    .line 50
-    .line 51
-    .line 52
-    move-result-object v4
-
-    .line 53
-    invoke-interface {v1, v4}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
-
-    .line 54
-    .line 55
-    .line 56
-    move-result v4
-
-    .line 57
-    goto :goto_1
-
-    .line 58
-    :cond_2
-    const/4 v4, 0x0
-
-    .line 59
-    :goto_1
-    if-eqz v4, :cond_1
-
-    .line 60
-    .line 61
-    invoke-interface {v3}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
-
-    .line 62
-    .line 63
-    .line 64
-    move-result-object v4
-
-    .line 65
-    invoke-interface {v3}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
-    .line 66
-    .line 67
-    .line 68
-    move-result-object v3
-
-    .line 69
-    invoke-virtual {v2, v4, v3}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 70
-    .line 71
-    .line 72
-    goto :goto_0
-
-    .line 73
-    :cond_3
-    invoke-virtual {v2}, Ljava/util/LinkedHashMap;->values()Ljava/util/Collection;
-
-    .line 74
-    .line 75
-    .line 76
-    move-result-object v0
-
-    .line 77
-    check-cast v0, Ljava/lang/Iterable;
-
-    .line 78
-    .line 79
     new-instance v1, Ljava/util/ArrayList;
 
-    .line 80
-    .line 81
-    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v1, v0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
-    .line 82
-    .line 83
-    .line 84
-    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+    return-object v1
 
-    .line 85
-    .line 86
-    .line 87
-    move-result-object v0
+    :cond_0
+    sget-object v0, Lcom/syntellia/fleksy/hostpage/themes/ThemesStorage;->DEFAULT_UNLOCKED_PACKS:Ljava/util/List;
 
-    .line 88
-    :goto_2
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 89
-    .line 90
-    .line 91
-    move-result v2
-
-    .line 92
-    if-eqz v2, :cond_4
-
-    .line 93
-    .line 94
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 95
-    .line 96
-    .line 97
-    move-result-object v2
-
-    .line 98
-    check-cast v2, Lcom/syntellia/fleksy/hostpage/themes/models/PackViewModel;
-
-    .line 99
-    .line 100
-    invoke-virtual {v2}, Lcom/syntellia/fleksy/hostpage/themes/models/PackViewModel;->getThemes()Ljava/util/List;
-
-    .line 101
-    .line 102
-    .line 103
-    move-result-object v2
-
-    .line 104
-    check-cast v2, Ljava/lang/Iterable;
-
-    .line 105
-    .line 106
-    invoke-static {v2, v1}, Li7/h;->l(Ljava/lang/Iterable;Ljava/util/AbstractCollection;)V
-
-    .line 107
-    .line 108
-    .line 109
-    goto :goto_2
-
-    .line 110
-    :cond_4
-    new-instance v0, Ljava/util/ArrayList;
-
-    .line 111
-    .line 112
-    const/16 v2, 0xa
-
-    .line 113
-    .line 114
-    invoke-static {v1, v2}, Li7/h;->n(Ljava/lang/Iterable;I)I
-
-    .line 115
-    .line 116
-    .line 117
-    move-result v2
-
-    .line 118
-    invoke-direct {v0, v2}, Ljava/util/ArrayList;-><init>(I)V
-
-    .line 119
-    .line 120
-    .line 121
-    invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-
-    .line 122
-    .line 123
-    .line 124
-    move-result-object v1
-
-    .line 125
-    :goto_3
-    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 126
-    .line 127
-    .line 128
-    move-result v2
-
-    .line 129
-    if-eqz v2, :cond_5
-
-    .line 130
-    .line 131
-    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 132
-    .line 133
-    .line 134
-    move-result-object v2
-
-    .line 135
-    check-cast v2, Lcom/syntellia/fleksy/hostpage/themes/models/ThemePreviewModel;
-
-    .line 136
-    .line 137
-    invoke-virtual {v2}, Lcom/syntellia/fleksy/hostpage/themes/models/ThemePreviewModel;->getThemeId()Ljava/lang/String;
-
-    .line 138
-    .line 139
-    .line 140
-    move-result-object v2
-
-    .line 141
-    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 142
-    .line 143
-    .line 144
-    goto :goto_3
-
-    .line 145
-    :cond_5
-    invoke-static {v0}, Li7/h;->O(Ljava/util/Collection;)Ljava/util/ArrayList;
-
-    .line 146
-    .line 147
-    .line 148
-    move-result-object v0
-
-    .line 149
-    sget-object v1, Lcom/syntellia/fleksy/hostpage/themes/ThemesStorage;->DEFAULT_UNLOCKED_PACKS:Ljava/util/List;
-
-    .line 150
-    .line 151
-    check-cast v1, Ljava/util/Collection;
-
-    .line 152
-    .line 153
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
-
-    .line 154
-    .line 155
-    .line 156
-    invoke-static {v0}, Li7/h;->N(Ljava/lang/Iterable;)Ljava/util/List;
-
-    .line 157
-    .line 158
-    .line 159
-    move-result-object v0
-
-    .line 160
     return-object v0
 .end method
 
 .method public final isThemeUnlocked(Ljava/lang/String;)Z
     .locals 1
 
-    .line 1
-    const-string v0, "themeId"
+    const/4 v0, 0x1
 
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/j;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p0}, Lcom/syntellia/fleksy/hostpage/themes/ThemesStorage;->getUnlockedThemeIds()Ljava/util/List;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object v0
-
-    .line 10
-    invoke-interface {v0, p1}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
-
-    .line 11
-    .line 12
-    .line 13
-    move-result p1
-
-    .line 14
-    return p1
+    return v0
 .end method
 
 .method public final unlockPack(Lcom/syntellia/fleksy/hostpage/themes/models/PackViewModel;)V

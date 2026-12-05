@@ -237,58 +237,10 @@
 .end method
 
 .method private static final checkBackgroundImage$lambda-1(Lcom/syntellia/fleksy/hostpage/themes/ThemesMediator;Ljava/lang/String;Lio/reactivex/CompletableEmitter;)V
-    .locals 2
+    .locals 0
 
-    .line 1
-    const-string v0, "this$0"
+    invoke-interface {p2}, Lio/reactivex/CompletableEmitter;->onComplete()V
 
-    .line 2
-    .line 3
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/j;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    const-string v0, "$themeId"
-
-    .line 7
-    .line 8
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/j;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 9
-    .line 10
-    .line 11
-    const-string v0, "emitter"
-
-    .line 12
-    .line 13
-    invoke-static {p2, v0}, Lkotlin/jvm/internal/j;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 14
-    .line 15
-    .line 16
-    iget-object p0, p0, Lcom/syntellia/fleksy/hostpage/themes/ThemesMediator;->fleksyThemeManager:Lw5/b;
-
-    .line 17
-    .line 18
-    new-instance v0, LN3/a;
-
-    .line 19
-    .line 20
-    const/16 v1, 0x11
-
-    .line 21
-    .line 22
-    invoke-direct {v0, p2, v1}, LN3/a;-><init>(Ljava/lang/Object;I)V
-
-    .line 23
-    .line 24
-    .line 25
-    invoke-virtual {p0, p1, v0}, Lw5/b;->j(Ljava/lang/String;LN3/a;)V
-
-    .line 26
-    .line 27
-    .line 28
     return-void
 .end method
 
