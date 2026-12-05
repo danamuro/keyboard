@@ -16,7 +16,7 @@
           "text": "unlock Xmas by Maria Picassó",
           "text_color": "#404040"
         },
-         "image":"file://previews/mariapicasso_xmas_themepackbg.png"
+        "image": "file://previews/mariapicasso_xmas_themepackbg.png"
       }
     },
     {
@@ -37,7 +37,7 @@
           "text": "unlock Future Mist by David Durà",
           "text_color": "#404040"
         },
-         "image":"file://previews/daviddura_futuremist_themepackbg.png"
+        "image": "file://previews/daviddura_futuremist_themepackbg.png"
       }
     },
     {
@@ -57,7 +57,7 @@
           "text": "unlock Bloody winter",
           "text_color": "#404040"
         },
-         "image":"file://previews/maruceballos_themepackbg.png"
+        "image": "file://previews/maruceballos_themepackbg.png"
       }
     },
     {
@@ -1006,6 +1006,56 @@
       "name": "Extension Slot",
       "kind_of_box": "extension slot",
       "unlocks_keys": []
+    },
+    {
+      "key": "bundle9901",
+      "name": "Movies",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Finding Nemo",
+        "Om Nom",
+        "Big Hero 6",
+        "Peanuts1",
+        "Peanuts2",
+        "HungerGames1",
+        "HungerGames2",
+        "HungerGames3",
+        "Frozen1",
+        "Frozen2"
+      ],
+      "design": {
+        "background": "#80E0E0E0",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "Unlock themes",
+          "text_color": "#404040"
+        }
+      }
+    },
+    {
+      "key": "bundle9902",
+      "name": "Basics",
+      "kind_of_box": "theme bundle",
+      "unlocks_keys": [
+        "Fresh",
+        "Tutorial",
+        "Jet Black",
+        "Classical",
+        "Specialty",
+        "Deep Blue",
+        "Key Lime",
+        "Hot Pink",
+        "New Light",
+        "Sunflower"
+      ],
+      "design": {
+        "background": "#80E0E0E0",
+        "bundle_name_color": "#404040",
+        "byline": {
+          "text": "Unlock themes",
+          "text_color": "#404040"
+        }
+      }
     }
   ]
 }

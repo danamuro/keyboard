@@ -129,6 +129,14 @@
     const-string v2, "De la comunidad (edici\u00f3n limitada)"
     invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
+    const-string v1, "Movies"
+    const-string v2, "Pel\u00edculas"
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string v1, "Basics"
+    const-string v2, "B\u00e1sicos"
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
     new-instance v0, Ljava/util/HashMap;
     invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
     sput-object v0, Lcom/syntellia/fleksy/hostpage/themes/ThemeLocaleHelper;->EN_MAP:Ljava/util/HashMap;
@@ -179,4 +187,50 @@
 
     :cond_2
     return-object p0
+.end method
+
+.method public static extractImageIfMissing(Landroid/content/Context;Ljava/lang/String;Ljava/io/File;)V
+    .locals 4
+
+    invoke-virtual {p2}, Ljava/io/File;->exists()Z
+    move-result v0
+    if-eqz v0, :cond_0
+    return-void
+
+    :cond_0
+    :try_start_0
+    invoke-virtual {p2}, Ljava/io/File;->getParentFile()Ljava/io/File;
+    move-result-object v0
+    if-eqz v0, :cond_1
+    invoke-virtual {v0}, Ljava/io/File;->mkdirs()Z
+
+    :cond_1
+    const-string v0, "WebStore/images/"
+    invoke-virtual {v0, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v0
+    invoke-virtual {p0}, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
+    move-result-object v1
+    invoke-virtual {v1, v0}, Landroid/content/res/AssetManager;->open(Ljava/lang/String;)Ljava/io/InputStream;
+    move-result-object v0
+    new-instance v1, Ljava/io/FileOutputStream;
+    invoke-direct {v1, p2}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;)V
+    const/16 v2, 0x1000
+    new-array v2, v2, [B
+
+    :goto_0
+    invoke-virtual {v0, v2}, Ljava/io/InputStream;->read([B)I
+    move-result v3
+    if-lez v3, :cond_2
+    const/4 p0, 0x0
+    invoke-virtual {v1, v2, p0, v3}, Ljava/io/FileOutputStream;->write([BII)V
+    goto :goto_0
+
+    :cond_2
+    invoke-virtual {v1}, Ljava/io/FileOutputStream;->close()V
+    invoke-virtual {v0}, Ljava/io/InputStream;->close()V
+    :try_end_0
+    .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
 .end method

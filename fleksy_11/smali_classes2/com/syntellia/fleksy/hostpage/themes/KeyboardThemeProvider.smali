@@ -238,15 +238,16 @@
 .end method
 
 .method private final existingImage(Ljava/lang/String;)Ljava/io/File;
-    .locals 1
+    .locals 2
 
     .line 1
     invoke-direct {p0, p1}, Lcom/syntellia/fleksy/hostpage/themes/KeyboardThemeProvider;->imagePath(Ljava/lang/String;)Ljava/io/File;
 
-    .line 2
-    .line 3
-    .line 4
     move-result-object v0
+
+    iget-object v1, p0, Lcom/syntellia/fleksy/hostpage/themes/KeyboardThemeProvider;->context:Landroid/content/Context;
+
+    invoke-static {v1, p1, v0}, Lcom/syntellia/fleksy/hostpage/themes/ThemeLocaleHelper;->extractImageIfMissing(Landroid/content/Context;Ljava/lang/String;Ljava/io/File;)V
 
     .line 5
     invoke-direct {p0, v0}, Lcom/syntellia/fleksy/hostpage/themes/KeyboardThemeProvider;->imageFile(Ljava/io/File;)Ljava/io/File;
